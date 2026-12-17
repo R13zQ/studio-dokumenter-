@@ -1,0 +1,43 @@
+# Studio binary, dependencies, exports & large per-project media
+# Menjaga repo GitHub tetap ringan (< 50 MB) dan 100% aman dari file berat/berhak cipta
+
+# Windows binaries & Python cache
+00-setup/bin/
+**/__pycache__/
+*.py[cod]
+
+# Node & Remotion build artifacts
+00-setup/engine/node_modules/
+00-setup/engine/.remotion/
+00-setup/engine/dist/
+00-setup/engine/build/
+00-setup/engine/out/
+.chunks_*/
+
+# Heavy per-video public folders (prints, mix.wav), keep shared textures & SFX
+00-setup/engine/public/*/
+!00-setup/engine/public/sfx/
+
+# Keep shared sfx WAVs, ignore all other media/exports synced via Anti Gravity Cloud
+*.mp4
+*.mkv
+*.mov
+*.zip
+*.wav
+!00-setup/engine/public/sfx/*.wav
+*.mp3
+*.m4a
+
+# Final exports & raw project binaries live in Google Drive (Anti Gravity Cloud)
+99-exports/
+01-assets/bgm/
+02-videos/*/assets_raw/
+02-videos/*/in/
+02-videos/*/bgm/
+02-videos/*/vo/
+02-videos/*/prints/
+
+# Local secrets & rclone credentials (NEVER commit!)
+rclone.conf
+*.env
+.env*

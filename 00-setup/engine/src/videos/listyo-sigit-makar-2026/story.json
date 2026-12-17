@@ -1,0 +1,2780 @@
+{
+ "fps": 15,
+ "duration": 1131.75,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 1 - Tiga Halaman",
+   "start": 0.0,
+   "duration": 97.531,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 10.54,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 10.88,
+     "x": 1605,
+     "y": 630,
+     "z": 0.72,
+     "r": -1.6
+    },
+    {
+     "t": 11.29,
+     "x": 2250,
+     "y": 720,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 18.54,
+     "x": 2250,
+     "y": 720,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 18.88,
+     "x": 2700,
+     "y": 770,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 19.29,
+     "x": 3150,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 20.54,
+     "x": 3150,
+     "y": 820,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 20.88,
+     "x": 3700,
+     "y": 800,
+     "z": 0.648,
+     "r": -1.2
+    },
+    {
+     "t": 21.29,
+     "x": 4250,
+     "y": 780,
+     "z": 0.9,
+     "r": 0
+    },
+    {
+     "t": 97.531,
+     "x": 4250,
+     "y": 775,
+     "z": 0.95,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    15.04
+   ],
+   "flashes": [
+    0.05
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "30 NOVEMBER",
+     "yearFrom": 2021,
+     "yearTo": 2026,
+     "yearT": 0.7,
+     "yearT2": 1.5
+    }
+   ],
+   "prints": [
+    {
+     "id": "p01",
+     "src": "listyo-sigit-makar-2026/01_surat_tulisan_tangan.jpg",
+     "aspect": 1.6146,
+     "w": 980,
+     "keys": [
+      {
+       "t": 18.09,
+       "x": 2250,
+       "y": 720,
+       "s": 1,
+       "r": -2.0
+      },
+      {
+       "t": 18.94,
+       "x": 1980,
+       "y": 620,
+       "s": 0.54,
+       "r": -6
+      }
+     ],
+     "t0": 11.04,
+     "from": [
+      -140,
+      220,
+      8
+     ],
+     "labels": [
+      {
+       "text": "RUTAN MAKO BRIMOB",
+       "t": 11.389999999999999,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "SURAT 3 HALAMAN",
+       "t": 12.139999999999999,
+       "pos": "topStack",
+       "stackIdx": 1
+      },
+      {
+       "text": "\"BUKAN PENGKHIANAT\"",
+       "t": 15.04,
+       "pos": "topRightRed",
+       "cps": 20
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.52,
+      "cyFrac": 0.56,
+      "rxFrac": 0.36,
+      "ryFrac": 0.15,
+      "t": 15.239999999999998,
+      "dur": 0.55,
+      "seed": 3
+     }
+    },
+    {
+     "id": "p02",
+     "src": "listyo-sigit-makar-2026/02_mako_brimob_depok.jpg",
+     "aspect": 1.0,
+     "w": 860,
+     "keys": [
+      {
+       "t": 19.04,
+       "x": 3150,
+       "y": 820,
+       "s": 1,
+       "r": 1.8
+      }
+     ],
+     "t0": 19.04,
+     "from": [
+      280,
+      -80,
+      9
+     ],
+     "labels": [
+      {
+       "text": "KELAPA DUA, DEPOK",
+       "t": 19.439999999999998,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p03",
+     "src": "listyo-sigit-makar-2026/03_listyo_portrait_kapolri.jpg",
+     "aspect": 0.8333,
+     "w": 620,
+     "keys": [
+      {
+       "t": 21.04,
+       "x": 4250,
+       "y": 740,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 21.04,
+     "from": [
+      160,
+      180,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "CASE NO. 2026-LSP",
+       "t": 21.34,
+       "pos": "topRightRed"
+      },
+      {
+       "text": "LISTYO SIGIT PRABOWO",
+       "t": 21.939999999999998,
+       "pos": "bottom",
+       "stackIdx": 0
+      },
+      {
+       "text": "KAPOLRI KE-25 (2021-2026)",
+       "t": 22.84,
+       "pos": "bottom",
+       "stackIdx": 1
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TERSANGKA",
+     "t": 24.24,
+     "x": 4460,
+     "y": 980,
+     "rot": -9,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 2 - Anak Ambon",
+   "start": 97.531,
+   "duration": 102.509,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 4.2,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 4.58,
+     "x": 2333,
+     "y": 1231,
+     "z": 0.72,
+     "r": -2.0
+    },
+    {
+     "t": 5.05,
+     "x": 3705.9,
+     "y": 1921.8,
+     "z": 1.25,
+     "r": 0
+    },
+    {
+     "t": 11.5,
+     "x": 3705.9,
+     "y": 1921.8,
+     "z": 1.352,
+     "r": 0
+    },
+    {
+     "t": 11.86,
+     "x": 4203,
+     "y": 1411,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 12.3,
+     "x": 4700,
+     "y": 900,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 23.5,
+     "x": 4700,
+     "y": 900,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 23.84,
+     "x": 5175,
+     "y": 920,
+     "z": 0.734,
+     "r": -1.2
+    },
+    {
+     "t": 24.25,
+     "x": 5650,
+     "y": 940,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 102.509,
+     "x": 5650,
+     "y": 940,
+     "z": 1.08,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "5 MEI",
+     "yearFrom": 1960,
+     "yearTo": 1969,
+     "yearT": 0.65,
+     "yearT2": 1.45
+    }
+   ],
+   "maps": [
+    {
+     "which": "id",
+     "x": 1900,
+     "y": 1300,
+     "s": 0.65,
+     "focusT": 4.6,
+     "markers": [
+      {
+       "lon": 128.18,
+       "lat": -3.7,
+       "label": "AMBON",
+       "t": 5.0
+      }
+     ],
+     "labels": [
+      {
+       "lon": 114.0,
+       "lat": -1.0,
+       "text": "INDONESIA",
+       "size": 40
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p04",
+     "src": "listyo-sigit-makar-2026/04_ambon_pelabuhan.jpg",
+     "aspect": 1.7503,
+     "w": 720,
+     "keys": [
+      {
+       "t": 6.0,
+       "x": 3415.9,
+       "y": 1881.8,
+       "s": 1,
+       "r": -2.5
+      }
+     ],
+     "t0": 6.0,
+     "from": [
+      -120,
+      180,
+      6
+     ],
+     "labels": [
+      {
+       "text": "AMBON, MALUKU",
+       "t": 6.5,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p05",
+     "src": "listyo-sigit-makar-2026/05_akpol_semarang.jpg",
+     "aspect": 1.7773,
+     "w": 840,
+     "keys": [
+      {
+       "t": 23.05,
+       "x": 4700,
+       "y": 900,
+       "s": 1,
+       "r": 1.5
+      },
+      {
+       "t": 23.9,
+       "x": 4520,
+       "y": 820,
+       "s": 0.58,
+       "r": -5
+      }
+     ],
+     "t0": 12.0,
+     "from": [
+      180,
+      -100,
+      8
+     ],
+     "labels": [
+      {
+       "text": "AKPOL SEMARANG (1991)",
+       "t": 12.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PTIK 1998 · SESPIM 2006 · UI 2008",
+       "t": 17.0,
+       "pos": "bottom",
+       "cps": 26
+      }
+     ]
+    },
+    {
+     "id": "p06",
+     "src": "listyo-sigit-makar-2026/06_c_kantor_polisi_2000an.jpg",
+     "aspect": 1.4911,
+     "w": 820,
+     "keys": [
+      {
+       "t": 24.0,
+       "x": 5650,
+       "y": 940,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 24.0,
+     "from": [
+      240,
+      120,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "TANGERANG → DUREN SAWIT → TAMBORA",
+       "t": 24.5,
+       "pos": "bottom",
+       "cps": 26
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p05",
+     "toPrint": "p06",
+     "t": 24.4,
+     "dur": 0.45,
+     "sag": 55
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 3 - Dari Solo ke Istana",
+   "start": 200.04,
+   "duration": 88.24,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1850,
+     "y": 1050,
+     "z": 0.85
+    },
+    {
+     "t": 7.5,
+     "x": 2100,
+     "y": 1150,
+     "z": 1.08,
+     "r": 0
+    },
+    {
+     "t": 7.6,
+     "x": 2100,
+     "y": 1150,
+     "z": 1.123,
+     "r": 0
+    },
+    {
+     "t": 7.96,
+     "x": 2850,
+     "y": 955,
+     "z": 0.691,
+     "r": 1.6
+    },
+    {
+     "t": 8.4,
+     "x": 3600,
+     "y": 760,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 44.96,
+     "x": 3600,
+     "y": 760,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 45.3,
+     "x": 4275,
+     "y": 790,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 45.71,
+     "x": 4950,
+     "y": 820,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 60.74,
+     "x": 4950,
+     "y": 820,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 61.08,
+     "x": 5350,
+     "y": 870,
+     "z": 0.72,
+     "r": 1.2
+    },
+    {
+     "t": 61.49,
+     "x": 5750,
+     "y": 920,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 88.24,
+     "x": 5750,
+     "y": 920,
+     "z": 1.06,
+     "r": 0
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 600,
+     "y": 400,
+     "s": 0.65,
+     "focusT": 0.6,
+     "markers": [
+      {
+       "lon": 111.04,
+       "lat": -6.75,
+       "label": "PATI (2009)",
+       "t": 1.0
+      },
+      {
+       "lon": 110.82,
+       "lat": -7.58,
+       "label": "SOLO (2011)",
+       "t": 5.0
+      },
+      {
+       "lon": 106.82,
+       "lat": -6.17,
+       "label": "JAKARTA",
+       "t": 10.0
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         111.04,
+         -6.75
+        ],
+        [
+         110.82,
+         -7.58
+        ],
+        [
+         106.82,
+         -6.17
+        ]
+       ],
+       "t": 2.0,
+       "dur": 8.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p07",
+     "src": "listyo-sigit-makar-2026/07_listyo_kapolresta_solo.jpg",
+     "aspect": 0.73,
+     "w": 620,
+     "keys": [
+      {
+       "t": 8.0,
+       "x": 3220,
+       "y": 760,
+       "s": 1,
+       "r": -2.4
+      }
+     ],
+     "t0": 8.0,
+     "from": [
+      -180,
+      120,
+      8
+     ],
+     "labels": [
+      {
+       "text": "KAPOLRESTA SURAKARTA (2011)",
+       "t": 8.4,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p08",
+     "src": "listyo-sigit-makar-2026/08_jokowi_walikota_solo.jpg",
+     "aspect": 1.7773,
+     "w": 640,
+     "keys": [
+      {
+       "t": 19.02,
+       "x": 4000,
+       "y": 780,
+       "s": 1,
+       "r": 2.2
+      }
+     ],
+     "t0": 19.02,
+     "from": [
+      180,
+      120,
+      -8
+     ],
+     "labels": [
+      {
+       "text": "WALI KOTA SOLO",
+       "t": 19.419999999999998,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p09",
+     "src": "listyo-sigit-makar-2026/09_listyo_ajudan_presiden.jpg",
+     "aspect": 1.506,
+     "w": 780,
+     "keys": [
+      {
+       "t": 60.19,
+       "x": 4950,
+       "y": 820,
+       "s": 1,
+       "r": -1.8
+      },
+      {
+       "t": 61.04,
+       "x": 4720,
+       "y": 760,
+       "s": 0.56,
+       "r": -5
+      }
+     ],
+     "t0": 45.46,
+     "from": [
+      0,
+      220,
+      7
+     ],
+     "labels": [
+      {
+       "text": "AJUDAN PRESIDEN (2014-2016)",
+       "t": 45.86,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p10",
+     "src": "listyo-sigit-makar-2026/10_istana_merdeka.jpg",
+     "aspect": 1.4881,
+     "w": 840,
+     "keys": [
+      {
+       "t": 61.14,
+       "x": 5750,
+       "y": 920,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 61.14,
+     "from": [
+      240,
+      -60,
+      6
+     ],
+     "labels": [
+      {
+       "text": "ISTANA MERDEKA, JAKARTA",
+       "t": 61.54,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p07",
+     "toPrint": "p08",
+     "t": 19.82,
+     "dur": 0.4,
+     "sag": 50
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 4 - Tangga Bintang",
+   "start": 288.28,
+   "duration": 95.15,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 640,
+     "z": 1.0
+    },
+    {
+     "t": 11.5,
+     "x": 960,
+     "y": 640,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 11.84,
+     "x": 1505,
+     "y": 700,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 12.25,
+     "x": 2050,
+     "y": 760,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 19.6,
+     "x": 2050,
+     "y": 760,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 19.94,
+     "x": 2650,
+     "y": 730,
+     "z": 0.72,
+     "r": -1.6
+    },
+    {
+     "t": 20.35,
+     "x": 3250,
+     "y": 700,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 66.8,
+     "x": 3250,
+     "y": 700,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 67.16,
+     "x": 3950,
+     "y": 760,
+     "z": 0.677,
+     "r": 1.2
+    },
+    {
+     "t": 67.6,
+     "x": 4650,
+     "y": 820,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 95.15,
+     "x": 4720,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 3250,
+     "y": 700,
+     "t": 19.8,
+     "day": "27 JANUARI",
+     "yearFrom": 2016,
+     "yearTo": 2021,
+     "yearT": 20.3,
+     "yearT2": 21.0
+    }
+   ],
+   "prints": [
+    {
+     "id": "p11",
+     "src": "listyo-sigit-makar-2026/11_mabes_polri_gedung.jpg",
+     "aspect": 1.3333,
+     "w": 840,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 960,
+       "y": 640,
+       "s": 1,
+       "r": -1.8
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      -120,
+      180,
+      7
+     ],
+     "labels": [
+      {
+       "text": "KAPOLDA BANTEN (2016)",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KADIV PROPAM (2018) · KABARESKRIM (2019)",
+       "t": 6.0,
+       "pos": "bottom",
+       "cps": 26
+      }
+     ]
+    },
+    {
+     "id": "p12",
+     "src": "listyo-sigit-makar-2026/12_listyo_djoko_tjandra.jpg",
+     "aspect": 1.7773,
+     "w": 840,
+     "keys": [
+      {
+       "t": 12.0,
+       "x": 2050,
+       "y": 760,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 12.0,
+     "from": [
+      200,
+      100,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "DJOKO TJANDRA & NOVEL BASWEDAN",
+       "t": 12.5,
+       "pos": "bottom",
+       "cps": 24
+      }
+     ]
+    },
+    {
+     "id": "p13",
+     "src": "listyo-sigit-makar-2026/13_pelantikan_kapolri_2021.jpg",
+     "aspect": 1.7815,
+     "w": 780,
+     "keys": [
+      {
+       "t": 67.2,
+       "x": 4350,
+       "y": 820,
+       "s": 1,
+       "r": -1.6
+      }
+     ],
+     "t0": 67.2,
+     "from": [
+      -160,
+      140,
+      8
+     ],
+     "labels": [
+      {
+       "text": "KAPOLRI KE-25 · USIA 51 TAHUN",
+       "t": 67.7,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p14",
+     "src": "listyo-sigit-makar-2026/14_idham_azis.jpg",
+     "aspect": 1.3263,
+     "w": 540,
+     "keys": [
+      {
+       "t": 69.2,
+       "x": 5150,
+       "y": 860,
+       "s": 1,
+       "r": 2.6
+      }
+     ],
+     "t0": 69.2,
+     "from": [
+      220,
+      -60,
+      9
+     ],
+     "labels": [
+      {
+       "text": "MENGGANTIKAN JEND. IDHAM AZIS",
+       "t": 69.60000000000001,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p11",
+     "toPrint": "p12",
+     "t": 12.3,
+     "dur": 0.45,
+     "sag": 65
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 5 - Turun Panggung",
+   "start": 383.43,
+   "duration": 60.118,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.5,
+     "x": 960,
+     "y": 540,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 3.84,
+     "x": 1680,
+     "y": 650,
+     "z": 0.691,
+     "r": -1.5
+    },
+    {
+     "t": 4.25,
+     "x": 2400,
+     "y": 760,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 48.92,
+     "x": 2400,
+     "y": 760,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 49.3,
+     "x": 3075,
+     "y": 790,
+     "z": 0.734,
+     "r": 1.8
+    },
+    {
+     "t": 49.77,
+     "x": 3750,
+     "y": 820,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 60.118,
+     "x": 3750,
+     "y": 820,
+     "z": 1.12,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "1 OKTOBER",
+     "yearFrom": 2021,
+     "yearTo": 2026,
+     "yearT": 0.8,
+     "yearT2": 1.6
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3750,
+     "y": 820,
+     "w": 820,
+     "h": 420,
+     "t": 49.12,
+     "rot": -1.0,
+     "header": "DUGAAN PENYIDIK // DI BALIK LAYAR",
+     "lines": [
+      {
+       "text": "SISTEM: LIMS",
+       "t": 49.919999999999995,
+       "red": true
+      },
+      {
+       "text": "LAWFUL INTERCEPTION MANAGEMENT SYSTEM",
+       "t": 50.62
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p15",
+     "src": "listyo-sigit-makar-2026/15_suyudi_ario_seto.jpg",
+     "aspect": 0.8253,
+     "w": 540,
+     "keys": [
+      {
+       "t": 4.0,
+       "x": 2000,
+       "y": 760,
+       "s": 1,
+       "r": -2.2
+      }
+     ],
+     "t0": 4.0,
+     "from": [
+      -180,
+      140,
+      9
+     ],
+     "labels": [
+      {
+       "text": "KOMJEN SUYUDI ARIO SETO",
+       "t": 4.4,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p16",
+     "src": "listyo-sigit-makar-2026/16_serah_terima_kapolri_2026.jpg",
+     "aspect": 1.5,
+     "w": 800,
+     "keys": [
+      {
+       "t": 6.0,
+       "x": 2780,
+       "y": 780,
+       "s": 1,
+       "r": 1.8
+      }
+     ],
+     "t0": 6.0,
+     "from": [
+      200,
+      120,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "PURNATUGAS 1 OKTOBER 2026",
+       "t": 6.4,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 6 - Mesin Bernama LIMS",
+   "start": 443.548,
+   "duration": 96.022,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 660,
+     "z": 1.0
+    },
+    {
+     "t": 26.85,
+     "x": 960,
+     "y": 660,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 27.19,
+     "x": 1530,
+     "y": 700,
+     "z": 0.749,
+     "r": 1.4
+    },
+    {
+     "t": 27.6,
+     "x": 2100,
+     "y": 740,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 36.23,
+     "x": 2100,
+     "y": 740,
+     "z": 1.123,
+     "r": 0
+    },
+    {
+     "t": 36.59,
+     "x": 2825,
+     "y": 780,
+     "z": 0.662,
+     "r": -1.6
+    },
+    {
+     "t": 37.03,
+     "x": 3550,
+     "y": 820,
+     "z": 0.92,
+     "r": 0
+    },
+    {
+     "t": 96.022,
+     "x": 3550,
+     "y": 820,
+     "z": 0.98,
+     "r": 0
+    }
+   ],
+   "prints": [
+    {
+     "id": "p17",
+     "src": "listyo-sigit-makar-2026/17_c_ruang_server_gelap.jpg",
+     "aspect": 1.4911,
+     "w": 900,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 960,
+       "y": 660,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      0,
+      180,
+      6
+     ],
+     "labels": [
+      {
+       "text": "LIMS // 2025 - OKTOBER 2026",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TANPA VERIFIKASI & SURAT PENYIDIK",
+       "t": 6.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p19",
+     "src": "listyo-sigit-makar-2026/19_c_tangan_ponsel_gelap.jpg",
+     "aspect": 1.4911,
+     "w": 840,
+     "keys": [
+      {
+       "t": 27.35,
+       "x": 2100,
+       "y": 740,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 27.35,
+     "from": [
+      200,
+      -100,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "PENYADAPAN ILEGAL",
+       "t": 27.85,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.5,
+      "cyFrac": 0.48,
+      "rxFrac": 0.24,
+      "ryFrac": 0.3,
+      "t": 28.55,
+      "dur": 0.5
+     }
+    },
+    {
+     "id": "p18",
+     "src": "listyo-sigit-makar-2026/18_prabowo_potret_resmi.jpg",
+     "aspect": 0.792,
+     "w": 640,
+     "keys": [
+      {
+       "t": 36.73,
+       "x": 3550,
+       "y": 820,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 36.73,
+     "from": [
+      0,
+      220,
+      8
+     ],
+     "labels": [
+      {
+       "text": "PRESIDEN PRABOWO SUBIANTO",
+       "t": 37.23,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 2950,
+     "y": 480,
+     "w": 430,
+     "h": 180,
+     "t": 39.23,
+     "rot": -3,
+     "header": "TARGET 01",
+     "lines": [
+      {
+       "text": "PEJABAT NEGARA",
+       "t": 39.43
+      }
+     ]
+    },
+    {
+     "x": 4150,
+     "y": 480,
+     "w": 430,
+     "h": 180,
+     "t": 40.529999999999994,
+     "rot": 2.5,
+     "header": "TARGET 02",
+     "lines": [
+      {
+       "text": "TOKOH POLITIK & ORMAS",
+       "t": 40.73
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      3550,
+      560
+     ],
+     "b": [
+      2950,
+      480
+     ],
+     "t": 39.73,
+     "dur": 0.4,
+     "sag": 40
+    },
+    {
+     "a": [
+      3550,
+      560
+     ],
+     "b": [
+      4150,
+      480
+     ],
+     "t": 41.029999999999994,
+     "dur": 0.4,
+     "sag": 40
+    }
+   ],
+   "stamps": [
+    {
+     "text": "DUGAAN",
+     "t": 49.01,
+     "x": 3550,
+     "y": 1020,
+     "rot": -7,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 7 - Perintah di Grup WhatsApp",
+   "start": 539.57,
+   "duration": 88.19,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 580,
+     "z": 1.0
+    },
+    {
+     "t": 11.2,
+     "x": 960,
+     "y": 580,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 11.56,
+     "x": 1705,
+     "y": 660,
+     "z": 0.605,
+     "r": -1.4
+    },
+    {
+     "t": 12.0,
+     "x": 2450,
+     "y": 740,
+     "z": 0.84,
+     "r": 0
+    },
+    {
+     "t": 49.19,
+     "x": 2450,
+     "y": 740,
+     "z": 0.915,
+     "r": 0
+    },
+    {
+     "t": 49.53,
+     "x": 3200,
+     "y": 750,
+     "z": 0.634,
+     "r": 1.6
+    },
+    {
+     "t": 49.94,
+     "x": 3950,
+     "y": 760,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 88.19,
+     "x": 3950,
+     "y": 760,
+     "z": 1.08,
+     "r": 0
+    }
+   ],
+   "docCards": [
+    {
+     "x": 960,
+     "y": 580,
+     "w": 860,
+     "h": 480,
+     "t": 0.3,
+     "rot": -1.2,
+     "header": "PROSEDUR PENYADAPAN",
+     "lines": [
+      {
+       "text": "SURAT PERMOHONAN RESMI PENYIDIK",
+       "t": 1.2,
+       "strikeAt": 4.5
+      },
+      {
+       "text": "PERINTAH LISAN / GRUP KOORDINASI CHAT",
+       "t": 5.2,
+       "red": true
+      },
+      {
+       "text": "TANPA DOKUMEN PERTANGGUNGJAWABAN",
+       "t": 9.0
+      }
+     ]
+    },
+    {
+     "x": 3950,
+     "y": 760,
+     "w": 860,
+     "h": 460,
+     "t": 49.49,
+     "rot": 1.5,
+     "header": "PERTENGAHAN OKTOBER 2026",
+     "lines": [
+      {
+       "text": "BUBARKAN GRUP KOORDINASI",
+       "t": 49.69,
+       "strikeAt": 52.29
+      },
+      {
+       "text": "HAPUS BERKAS & DATA REKAMAN",
+       "t": 50.589999999999996,
+       "strikeAt": 52.99
+      },
+      {
+       "text": "JEJAK DIGITAL TERLACAK PENYIDIK",
+       "t": 53.79,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "TERBONGKAR",
+      "t": 54.99
+     }
+    }
+   ],
+   "prints": [
+    {
+     "id": "p20",
+     "src": "listyo-sigit-makar-2026/20_slamet_uliandi.jpg",
+     "aspect": 1.3321,
+     "w": 460,
+     "keys": [
+      {
+       "t": 12.0,
+       "x": 1920,
+       "y": 640,
+       "s": 1,
+       "r": -3.0
+      }
+     ],
+     "t0": 12.0,
+     "from": [
+      -160,
+      140,
+      8
+     ],
+     "labels": [
+      {
+       "text": "IRJEN SLAMET ULIANDI (KADIV TIK)",
+       "t": 12.3,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p21",
+     "src": "listyo-sigit-makar-2026/21_eko_hadi_santoso.jpg",
+     "aspect": 1.2616,
+     "w": 460,
+     "keys": [
+      {
+       "t": 44.79,
+       "x": 2460,
+       "y": 840,
+       "s": 1,
+       "r": 1.5
+      }
+     ],
+     "t0": 44.79,
+     "from": [
+      0,
+      180,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "IRJEN EKO HADI (DIRTIPIDNARKOBA)",
+       "t": 45.089999999999996,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p22",
+     "src": "listyo-sigit-makar-2026/22_ahrie_sonta_nasution.jpg",
+     "aspect": 1.6376,
+     "w": 460,
+     "keys": [
+      {
+       "t": 46.79,
+       "x": 3000,
+       "y": 640,
+       "s": 1,
+       "r": 3.0
+      }
+     ],
+     "t0": 46.79,
+     "from": [
+      160,
+      140,
+      -8
+     ],
+     "labels": [
+      {
+       "text": "IRJEN AHRIE SONTA (KADIVKUM)",
+       "t": 47.089999999999996,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p20",
+     "toPrint": "p21",
+     "t": 45.39,
+     "dur": 0.4,
+     "sag": 50
+    },
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p21",
+     "toPrint": "p22",
+     "t": 47.39,
+     "dur": 0.4,
+     "sag": 50
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 8 - Laporan 30 Oktober",
+   "start": 627.76,
+   "duration": 84.82,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.4,
+     "x": 960,
+     "y": 540,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 3.74,
+     "x": 1580,
+     "y": 630,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 4.15,
+     "x": 2200,
+     "y": 720,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 5.5,
+     "x": 2200,
+     "y": 720,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 5.84,
+     "x": 2625,
+     "y": 770,
+     "z": 0.734,
+     "r": -1.6
+    },
+    {
+     "t": 6.25,
+     "x": 3050,
+     "y": 820,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 9.5,
+     "x": 3050,
+     "y": 820,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 9.84,
+     "x": 3650,
+     "y": 790,
+     "z": 0.72,
+     "r": 1.2
+    },
+    {
+     "t": 10.25,
+     "x": 4250,
+     "y": 760,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 84.82,
+     "x": 4250,
+     "y": 760,
+     "z": 1.06,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "30 OKTOBER",
+     "yearFrom": 2025,
+     "yearTo": 2026,
+     "yearT": 0.65,
+     "yearT2": 1.4
+    }
+   ],
+   "prints": [
+    {
+     "id": "p23",
+     "src": "listyo-sigit-makar-2026/23_konferensi_pers_bareskrim_nov.jpg",
+     "aspect": 1.7815,
+     "w": 900,
+     "keys": [
+      {
+       "t": 5.05,
+       "x": 2200,
+       "y": 720,
+       "s": 1,
+       "r": -1.8
+      },
+      {
+       "t": 5.9,
+       "x": 1980,
+       "y": 620,
+       "s": 0.54,
+       "r": -6
+      }
+     ],
+     "t0": 4.0,
+     "from": [
+      -140,
+      200,
+      8
+     ],
+     "labels": [
+      {
+       "text": "3-4 NOVEMBER 2026 // PENYIDIKAN",
+       "t": 4.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p25",
+     "src": "listyo-sigit-makar-2026/25_c_lorong_rutan_kosong.jpg",
+     "aspect": 1.4911,
+     "w": 860,
+     "keys": [
+      {
+       "t": 6.0,
+       "x": 3050,
+       "y": 820,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 6.0,
+     "from": [
+      240,
+      -60,
+      7
+     ],
+     "labels": [
+      {
+       "text": "RUTAN MAKO BRIMOB (4 NOV 2026)",
+       "t": 6.4,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p24",
+     "src": "listyo-sigit-makar-2026/24_prasetyo_hadi.jpg",
+     "aspect": 1.7751,
+     "w": 780,
+     "keys": [
+      {
+       "t": 10.0,
+       "x": 4250,
+       "y": 760,
+       "s": 1,
+       "r": -1.4
+      }
+     ],
+     "t0": 10.0,
+     "from": [
+      180,
+      180,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "MENSESNEG PRASETYO HADI",
+       "t": 10.4,
+       "pos": "bottom",
+       "stackIdx": 0
+      },
+      {
+       "text": "MENGARAH KE PERBUATAN MAKAR",
+       "t": 12.5,
+       "pos": "topRightRed",
+       "cps": 22
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "MAKAR?",
+     "t": 14.5,
+     "x": 4460,
+     "y": 940,
+     "rot": -8,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 9 - Empat Menjadi Enam",
+   "start": 712.58,
+   "duration": 118.49,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 580,
+     "z": 1.0
+    },
+    {
+     "t": 20.34,
+     "x": 960,
+     "y": 580,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 20.7,
+     "x": 1705,
+     "y": 670,
+     "z": 0.612,
+     "r": -1.6
+    },
+    {
+     "t": 21.14,
+     "x": 2450,
+     "y": 760,
+     "z": 0.85,
+     "r": 0
+    },
+    {
+     "t": 70.08,
+     "x": 2450,
+     "y": 760,
+     "z": 0.936,
+     "r": 0
+    },
+    {
+     "t": 70.44,
+     "x": 3300,
+     "y": 770,
+     "z": 0.648,
+     "r": 1.4
+    },
+    {
+     "t": 70.88,
+     "x": 4150,
+     "y": 780,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 118.49,
+     "x": 4150,
+     "y": 780,
+     "z": 1.06,
+     "r": 0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 960,
+     "y": 580,
+     "t": 0.2,
+     "kicker": "KLASTER PENYADAPAN → MAKAR",
+     "from": 4,
+     "to": 6,
+     "tRoll": 0.8,
+     "tRoll2": 21.94,
+     "unit": "TERSANGKA",
+     "sub": "4 PATI AWAL + 2 PENGEMBANGAN"
+    }
+   ],
+   "prints": [
+    {
+     "id": "p26",
+     "src": "listyo-sigit-makar-2026/26_asep_safrudin.jpg",
+     "aspect": 0.9733,
+     "w": 460,
+     "keys": [
+      {
+       "t": 20.94,
+       "x": 2450,
+       "y": 520,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 20.94,
+     "from": [
+      0,
+      -140,
+      7
+     ],
+     "labels": [
+      {
+       "text": "KABARESKRIM KOMJEN ASEP SAFRUDIN",
+       "t": 21.34,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p27",
+     "src": "listyo-sigit-makar-2026/27_tedjo_kusumo.jpg",
+     "aspect": 0.8,
+     "w": 460,
+     "keys": [
+      {
+       "t": 23.94,
+       "x": 1800,
+       "y": 860,
+       "s": 1,
+       "r": -3.2
+      }
+     ],
+     "t0": 23.94,
+     "from": [
+      -180,
+      120,
+      9
+     ],
+     "labels": [
+      {
+       "text": "BRIGJEN TEDJO KUSUMO (EKS DENSUS 88)",
+       "t": 24.240000000000002,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p28",
+     "src": "listyo-sigit-makar-2026/28_iman_imanuddin.jpg",
+     "aspect": 1.4925,
+     "w": 460,
+     "keys": [
+      {
+       "t": 52.84,
+       "x": 3100,
+       "y": 860,
+       "s": 1,
+       "r": 3.0
+      }
+     ],
+     "t0": 52.84,
+     "from": [
+      180,
+      120,
+      -9
+     ],
+     "labels": [
+      {
+       "text": "KOMBES IMAN IMANUDDIN (EKS DIRTIPIDUM PMJ)",
+       "t": 53.14,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p29",
+     "src": "listyo-sigit-makar-2026/29_konferensi_pers_6_tersangka.jpg",
+     "aspect": 1.7751,
+     "w": 620,
+     "keys": [
+      {
+       "t": 21.94,
+       "x": 2450,
+       "y": 1150,
+       "s": 1,
+       "r": 1.2
+      }
+     ],
+     "t0": 21.94,
+     "from": [
+      0,
+      180,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "RILIS BARESKRIM 23 NOV 2026",
+       "t": 22.34,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 4150,
+     "y": 780,
+     "w": 900,
+     "h": 500,
+     "t": 70.48,
+     "rot": -1.2,
+     "header": "PASAL MAKAR // UU NO. 1 TAHUN 2023 (KUHP BARU)",
+     "lines": [
+      {
+       "text": "PASAL 160, 191, 193, 196 KUHP",
+       "t": 70.98,
+       "red": true
+      },
+      {
+       "text": "PERMUFAKATAN JAHAT & SERANGAN PEMERINTAH SAH",
+       "t": 72.68
+      },
+      {
+       "text": "ANCAMAN MAKSIMAL: 20 TAHUN - HUKUMAN MATI",
+       "t": 75.18,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "6 TERSANGKA",
+      "t": 76.68
+     }
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p26",
+     "toPrint": "p27",
+     "t": 24.34,
+     "dur": 0.4,
+     "sag": 55
+    },
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p26",
+     "toPrint": "p28",
+     "t": 53.24,
+     "dur": 0.4,
+     "sag": 55
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "title": "Chapter 10 - Posko di Bogor",
+   "start": 831.07,
+   "duration": 97.02,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1518.8,
+     "y": 916.9,
+     "z": 0.95
+    },
+    {
+     "t": 38.89,
+     "x": 1518.8,
+     "y": 916.9,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 39.25,
+     "x": 2559,
+     "y": 838,
+     "z": 0.691,
+     "r": 1.6
+    },
+    {
+     "t": 39.69,
+     "x": 3600,
+     "y": 760,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 47.45,
+     "x": 3600,
+     "y": 760,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 47.81,
+     "x": 4275,
+     "y": 790,
+     "z": 0.691,
+     "r": -1.4
+    },
+    {
+     "t": 48.25,
+     "x": 4950,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 97.02,
+     "x": 4950,
+     "y": 820,
+     "z": 1.04,
+     "r": 0
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 700,
+     "y": 400,
+     "s": 0.72,
+     "focusT": 0.5,
+     "markers": [
+      {
+       "lon": 106.82,
+       "lat": -6.17,
+       "label": "JAKARTA",
+       "t": 1.0,
+       "dx": 85,
+       "dy": -6
+      },
+      {
+       "lon": 106.63,
+       "lat": -6.18,
+       "label": "TANGERANG",
+       "t": 2.5,
+       "dx": -110,
+       "dy": -6
+      },
+      {
+       "lon": 106.81,
+       "lat": -6.6,
+       "label": "BOGOR (5-6 TITIK)",
+       "t": 14.57,
+       "dy": 58
+      }
+     ]
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3300,
+     "y": 640,
+     "w": 600,
+     "h": 380,
+     "t": 39.29,
+     "kicker": "BARANG BUKTI SURVEILLANCE",
+     "from": 0,
+     "to": 5,
+     "tRoll": 39.49,
+     "tRoll2": 40.29,
+     "unit": "MOBIL",
+     "sub": "DITAMBAH 9 SEPEDA MOTOR"
+    }
+   ],
+   "prints": [
+    {
+     "id": "p30",
+     "src": "listyo-sigit-makar-2026/30_penggeledahan_bogor.jpg",
+     "aspect": 1.771,
+     "w": 540,
+     "keys": [
+      {
+       "t": 15.17,
+       "x": 954.9000000000001,
+       "y": 1176.9,
+       "s": 1,
+       "r": -2.5
+      }
+     ],
+     "t0": 15.17,
+     "from": [
+      -140,
+      120,
+      8
+     ],
+     "labels": [
+      {
+       "text": "PENGGELEDAHAN BOGOR",
+       "t": 15.57,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p33",
+     "src": "listyo-sigit-makar-2026/33_c_rumah_bogor_malam.jpg",
+     "aspect": 1.4911,
+     "w": 540,
+     "keys": [
+      {
+       "t": 17.57,
+       "x": 1874.9,
+       "y": 1176.9,
+       "s": 1,
+       "r": 2.4
+      }
+     ],
+     "t0": 17.57,
+     "from": [
+      140,
+      120,
+      -8
+     ],
+     "labels": [
+      {
+       "text": "TERINDIKASI POSKO",
+       "t": 17.97,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    },
+    {
+     "id": "p31",
+     "src": "listyo-sigit-makar-2026/31_kendaraan_surveillance_sitaan.jpg",
+     "aspect": 1.7773,
+     "w": 720,
+     "keys": [
+      {
+       "t": 39.99,
+       "x": 4050,
+       "y": 920,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 39.99,
+     "from": [
+      180,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "5 MOBIL & 9 MOTOR SITAAN",
+       "t": 40.690000000000005,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p32",
+     "src": "listyo-sigit-makar-2026/32_senjata_api_barang_bukti.jpg",
+     "aspect": 1.7773,
+     "w": 760,
+     "keys": [
+      {
+       "t": 50.1,
+       "x": 4950,
+       "y": 820,
+       "s": 1,
+       "r": -1.6
+      },
+      {
+       "t": 50.95,
+       "x": 4680,
+       "y": 740,
+       "s": 0.56,
+       "r": -5
+      }
+     ],
+     "t0": 48.05,
+     "from": [
+      -120,
+      200,
+      7
+     ],
+     "labels": [
+      {
+       "text": "SENJATA API // UJI PUSLABFOR",
+       "t": 48.55,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p34",
+     "src": "listyo-sigit-makar-2026/34_susatyo_purnomo_condro.jpg",
+     "aspect": 0.7967,
+     "w": 620,
+     "keys": [
+      {
+       "t": 51.05,
+       "x": 5420,
+       "y": 880,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 51.05,
+     "from": [
+      220,
+      -80,
+      9
+     ],
+     "labels": [
+      {
+       "text": "BRIGJEN SUSATYO PURNOMO CONDRO",
+       "t": 51.449999999999996,
+       "pos": "bottom",
+       "size": 20
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1414.9,
+      956.9
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "toPrint": "p30",
+     "t": 15.77,
+     "dur": 0.4,
+     "sag": 50
+    },
+    {
+     "a": [
+      1414.9,
+      956.9
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "toPrint": "p33",
+     "t": 18.07,
+     "dur": 0.4,
+     "sag": 50
+    }
+   ],
+   "stamps": [
+    {
+     "text": "DIUJI PUSLABFOR",
+     "t": 54.05,
+     "x": 5200,
+     "y": 1080,
+     "rot": -7,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "title": "Chapter 11 - Pidato di Sentul",
+   "start": 928.09,
+   "duration": 79.68,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 10.67,
+     "x": 960,
+     "y": 540,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 11.01,
+     "x": 1605,
+     "y": 640,
+     "z": 0.734,
+     "r": -1.6
+    },
+    {
+     "t": 11.42,
+     "x": 2250,
+     "y": 740,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 43.59,
+     "x": 2250,
+     "y": 740,
+     "z": 1.102,
+     "r": 0
+    },
+    {
+     "t": 43.95,
+     "x": 2900,
+     "y": 760,
+     "z": 0.706,
+     "r": 1.5
+    },
+    {
+     "t": 44.39,
+     "x": 3550,
+     "y": 780,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 79.68,
+     "x": 3550,
+     "y": 780,
+     "z": 1.04,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "29 NOVEMBER",
+     "yearFrom": 2024,
+     "yearTo": 2026,
+     "yearT": 0.65,
+     "yearT2": 1.4
+    }
+   ],
+   "prints": [
+    {
+     "id": "p35",
+     "src": "listyo-sigit-makar-2026/35_prabowo_pidato_golkar_sentul.jpg",
+     "aspect": 0.5613,
+     "w": 760,
+     "keys": [
+      {
+       "t": 11.17,
+       "x": 2250,
+       "y": 740,
+       "s": 1,
+       "r": -1.8
+      }
+     ],
+     "t0": 11.17,
+     "from": [
+      -140,
+      180,
+      7
+     ],
+     "labels": [
+      {
+       "text": "HUT KE-62 GOLKAR, SENTUL",
+       "t": 11.57,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "MENYINGGUNG ANCAMAN KESELAMATAN",
+       "t": 15.17,
+       "pos": "bottom",
+       "cps": 24
+      }
+     ]
+    },
+    {
+     "id": "p36",
+     "src": "listyo-sigit-makar-2026/36_c_podium_kosong.jpg",
+     "aspect": 1.4911,
+     "w": 780,
+     "keys": [
+      {
+       "t": 44.09,
+       "x": 3300,
+       "y": 780,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 44.09,
+     "from": [
+      200,
+      -80,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "PROSES HUKUM MASIH BERJALAN",
+       "t": 44.59,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 4150,
+     "y": 780,
+     "w": 640,
+     "h": 360,
+     "t": 45.59,
+     "rot": -1.5,
+     "header": "RENTANG WAKTU DIPERTANYAKAN",
+     "lines": [
+      {
+       "text": "OKT 2024: PELANTIKAN PRESIDEN",
+       "t": 46.09
+      },
+      {
+       "text": "2024 → OKT 2026: TETAP MENJABAT",
+       "t": 48.09,
+       "red": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "title": "Chapter 12 - Hari Pemecatan",
+   "start": 1007.77,
+   "duration": 122.976,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 640,
+     "z": 1.0
+    },
+    {
+     "t": 31.13,
+     "x": 960,
+     "y": 640,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 31.49,
+     "x": 1655,
+     "y": 700,
+     "z": 0.691,
+     "r": 1.5
+    },
+    {
+     "t": 31.93,
+     "x": 2350,
+     "y": 760,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 37.73,
+     "x": 2350,
+     "y": 760,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 38.09,
+     "x": 3175,
+     "y": 770,
+     "z": 0.662,
+     "r": -1.4
+    },
+    {
+     "t": 38.53,
+     "x": 4000,
+     "y": 780,
+     "z": 0.92,
+     "r": 0
+    },
+    {
+     "t": 122.976,
+     "x": 4000,
+     "y": 780,
+     "z": 0.98,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    4.8
+   ],
+   "prints": [
+    {
+     "id": "p37",
+     "src": "listyo-sigit-makar-2026/37_sidang_kkep.jpg",
+     "aspect": 1.8007,
+     "w": 920,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 960,
+       "y": 640,
+       "s": 1,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.3,
+     "from": [
+      0,
+      200,
+      7
+     ],
+     "labels": [
+      {
+       "text": "SIDANG KKEP IN ABSENTIA (30 NOV 2026)",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p40",
+     "src": "listyo-sigit-makar-2026/40_c_lencana_polri_meja.jpg",
+     "aspect": 1.4911,
+     "w": 720,
+     "keys": [
+      {
+       "t": 31.73,
+       "x": 2000,
+       "y": 760,
+       "s": 1,
+       "r": -2.2
+      }
+     ],
+     "t0": 31.73,
+     "from": [
+      -160,
+      120,
+      8
+     ],
+     "labels": [
+      {
+       "text": "HILANG STATUS, PANGKAT & PENSIUN",
+       "t": 32.230000000000004,
+       "pos": "bottom",
+       "size": 22
+      }
+     ]
+    },
+    {
+     "id": "p38",
+     "src": "listyo-sigit-makar-2026/38_trunoyudo_wisnu_andiko.jpg",
+     "aspect": 1.2058,
+     "w": 640,
+     "keys": [
+      {
+       "t": 34.73,
+       "x": 2820,
+       "y": 780,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 34.73,
+     "from": [
+      180,
+      -80,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "BRIGJEN TRUNOYUDO: SURAT VALID",
+       "t": 35.129999999999995,
+       "pos": "bottom",
+       "size": 22
+      }
+     ]
+    },
+    {
+     "id": "p39",
+     "src": "listyo-sigit-makar-2026/39_c_tangan_menulis_surat.jpg",
+     "aspect": 1.4911,
+     "w": 680,
+     "keys": [
+      {
+       "t": 38.23,
+       "x": 3600,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 38.23,
+     "from": [
+      -140,
+      160,
+      7
+     ],
+     "labels": [
+      {
+       "text": "DITULIS DARI RUTAN MAKO BRIMOB",
+       "t": 38.93,
+       "pos": "bottom",
+       "size": 22
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 4420,
+     "y": 780,
+     "w": 780,
+     "h": 480,
+     "t": 39.73,
+     "rot": 1.5,
+     "header": "KUTIPAN SURAT // 30 NOV 2026",
+     "lines": [
+      {
+       "text": "\"SAYA BUKAN PENGKHIANAT...\"",
+       "t": 40.73,
+       "red": true
+      },
+      {
+       "text": "\"...DOKTRIN SATYA HAPRABU\"",
+       "t": 43.73
+      },
+      {
+       "text": "TTD: LISTYO SIGIT (PECATAN POLISI)",
+       "t": 116.976,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "PTDH // FINAL",
+     "t": 4.8,
+     "x": 1120,
+     "y": 780,
+     "rot": -10,
+     "size": 56
+    }
+   ]
+  }
+ ]
+}

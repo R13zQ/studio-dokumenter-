@@ -1,0 +1,3814 @@
+{
+ "duration": 1487.64,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 01 - Tanda Tanya di Balik Kitab Bersampul Kuning-Hijau",
+   "start": 0.0,
+   "duration": 92.43,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 26.59,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 31.41,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 57.0,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 62.22,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 87.81,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 92.43,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_1_1",
+     "src": "kh-ahmad-jauhari-umar/prints/01_kitab_jawahirul_maani_cover.jpg",
+     "aspect": 0.743,
+     "w": 680,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "KITAB MANAQIB JAWAHIRUL MA'ANI",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1994",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_1_2",
+     "src": "kh-ahmad-jauhari-umar/prints/02_kh_ahmad_jauhari_umar_portrait.jpg",
+     "aspect": 1.5576,
+     "w": 860,
+     "keys": [
+      {
+       "t": 30.81,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 42.81,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 30.81,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "SYEKH KH. AHMAD JAUHARI UMAR",
+       "t": 31.16,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PASURUAN",
+       "t": 31.61,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_1_3",
+     "src": "kh-ahmad-jauhari-umar/prints/03_masjid_darussalam_tegalrejo.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 61.62,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 73.62,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 61.62,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "DARUSSALAM TEGALREJO",
+       "t": 61.97,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KEJAYAN",
+       "t": 62.42,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 31.11,
+     "fromPrint": "p_1_1",
+     "toPrint": "p_1_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 61.92,
+     "fromPrint": "p_1_2",
+     "toPrint": "p_1_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 02 - Tangis Fajar Kemerdekaan di Dukuh Nepen",
+   "start": 92.43,
+   "duration": 85.2,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 18.5,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 21.9,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 39.41,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 43.2,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 60.7,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 64.5,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.6
+    },
+    {
+     "t": 82.0,
+     "x": 4868,
+     "y": 1210,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 85.2,
+     "x": 4868,
+     "y": 1210,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 1.2,
+     "day": "PARE, KEDIRI",
+     "yearFrom": 1940,
+     "yearTo": 1945,
+     "yearT": 1.6,
+     "yearT2": 3.0
+    }
+   ],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "east_java",
+     "x": 3800,
+     "y": 2300,
+     "s": 0.42,
+     "rot": -1.2,
+     "focusT": 4.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 112.19,
+       "lat": -7.77,
+       "label": "PARE",
+       "t": 5.0
+      },
+      {
+       "lon": 112.86,
+       "lat": -7.75,
+       "label": "TEGALREJO",
+       "t": 8.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_2_1",
+     "src": "kh-ahmad-jauhari-umar/prints/04_proklamasi_1945_archive.jpg",
+     "aspect": 1.4925,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "PROKLAMASI KEMERDEKAAN",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "17 AGUSTUS 1945",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_2_2",
+     "src": "kh-ahmad-jauhari-umar/prints/05_masjid_tegalsari_ponorogo.jpg",
+     "aspect": 1.5129,
+     "w": 860,
+     "keys": [
+      {
+       "t": 21.3,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 33.3,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 21.3,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "JEJAK TEGALSARI PONOROGO",
+       "t": 21.65,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_2_3",
+     "src": "kh-ahmad-jauhari-umar/prints/06_makam_sunan_gunung_jati_cirebon.jpg",
+     "aspect": 1.5106,
+     "w": 860,
+     "keys": [
+      {
+       "t": 42.6,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 54.6,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 42.6,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SILISILAH WALI SONGO",
+       "t": 42.95,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_2_4",
+     "src": "kh-ahmad-jauhari-umar/prints/35_c_pare_wooden_house_1945.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 63.9,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 2.0
+      },
+      {
+       "t": 75.9,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.4
+      }
+     ],
+     "t0": 63.9,
+     "from": [
+      -90,
+      -100,
+      6.0
+     ],
+     "labels": [
+      {
+       "text": "DUKUH NEPEN, PARE KEDIRI",
+       "t": 64.25,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "FAJAR 1945",
+       "t": 64.7,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 21.6,
+     "fromPrint": "p_2_1",
+     "toPrint": "p_2_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 42.9,
+     "fromPrint": "p_2_2",
+     "toPrint": "p_2_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 64.2,
+     "fromPrint": "p_2_3",
+     "toPrint": "p_2_4"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 03 - Didikan Keras Sang Ayah dan Khatam Usia Sebelas Tahun",
+   "start": 177.63,
+   "duration": 82.1,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 23.66,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 27.97,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 50.63,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 55.33,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 77.99,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 82.1,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [
+    {
+     "x": 3400,
+     "y": 2100,
+     "t": 45.155,
+     "kicker": "KHATAM AL-QUR'AN",
+     "from": 1,
+     "to": 11,
+     "tRoll": 47.617999999999995,
+     "tRoll2": 53.364999999999995,
+     "unit": "TAHUN",
+     "sub": "TAHUN 1956",
+     "stamp": {
+      "text": "KHATAM",
+      "t": 55.828
+     }
+    }
+   ],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_3_1",
+     "src": "kh-ahmad-jauhari-umar/prints/36_c_child_quran_oil_lamp.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "SEBELUM FAJAR MENYINGSING",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "AL-QUR'AN",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_3_2",
+     "src": "kh-ahmad-jauhari-umar/prints/07_kitab_taqrib_fathul_qarib.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 27.37,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 39.37,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 27.37,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "MATAN TAQRIB & FIQIH",
+       "t": 27.72,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_3_3",
+     "src": "kh-ahmad-jauhari-umar/prints/37_c_pare_ricefield_dawn.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 54.73,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 66.73,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 54.73,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "KHATAM USIA 11 TAHUN",
+       "t": 55.08,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1956",
+       "t": 55.53,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 27.67,
+     "fromPrint": "p_3_1",
+     "toPrint": "p_3_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 55.03,
+     "fromPrint": "p_3_2",
+     "toPrint": "p_3_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 04 - Pengembaraan Penuh Peluh Lintas Pesantren Jawa",
+   "start": 259.73,
+   "duration": 126.72,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 11.17,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 13.27,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 23.44,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 25.94,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 36.11,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 38.62,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.6
+    },
+    {
+     "t": 48.79,
+     "x": 4868,
+     "y": 1210,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 51.29,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.54
+    },
+    {
+     "t": 61.46,
+     "x": 2168,
+     "y": 2240,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 63.96,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.51
+    },
+    {
+     "t": 74.13,
+     "x": 3368,
+     "y": 2310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 76.63,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 86.8,
+     "x": 4468,
+     "y": 2230,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 89.3,
+     "x": 1650,
+     "y": 1490,
+     "z": 0.98,
+     "r": -0.66
+    },
+    {
+     "t": 99.47,
+     "x": 1668,
+     "y": 1480,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 101.98,
+     "x": 3030,
+     "y": 1420,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 112.15,
+     "x": 3048,
+     "y": 1410,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 114.65,
+     "x": 3570,
+     "y": 1560,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 124.82,
+     "x": 3588,
+     "y": 1550,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 126.72,
+     "x": 3588,
+     "y": 1550,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "east_java",
+     "x": 2200,
+     "y": 2300,
+     "s": 0.45,
+     "rot": 0.8,
+     "focusT": 3.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 112.0,
+       "lat": -7.83,
+       "label": "LIRBOYO",
+       "t": 8.0
+      },
+      {
+       "lon": 112.23,
+       "lat": -7.6,
+       "label": "TEBUIRENG",
+       "t": 12.0
+      },
+      {
+       "lon": 112.82,
+       "lat": -7.65,
+       "label": "SIDOGIRI",
+       "t": 16.0
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.19,
+         -7.77
+        ],
+        [
+         112.0,
+         -7.83
+        ],
+        [
+         112.23,
+         -7.6
+        ],
+        [
+         112.82,
+         -7.65
+        ]
+       ],
+       "t": 9.0,
+       "dur": 7.0
+      }
+     ]
+    },
+    {
+     "which": "hijaz",
+     "x": 4500,
+     "y": 2250,
+     "s": 0.42,
+     "rot": -0.8,
+     "focusT": 91.2384,
+     "focusCountry": "Saudi Arabia",
+     "markers": [
+      {
+       "lon": 39.82,
+       "lat": 21.42,
+       "label": "MAKKAH",
+       "t": 96.3072
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_4_1",
+     "src": "kh-ahmad-jauhari-umar/prints/38_c_pesantren_bamboo_dorm_night.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "BILIK BAMBU PESANTREN",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_2",
+     "src": "kh-ahmad-jauhari-umar/prints/08_pesantren_lirboyo_kediri.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 12.67,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 24.67,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 12.67,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "LIRBOYO, KEDIRI",
+       "t": 13.02,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_3",
+     "src": "kh-ahmad-jauhari-umar/prints/09_pesantren_tebuireng_jombang.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 25.34,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 37.34,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 25.34,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "TEBUIRENG, JOMBANG",
+       "t": 25.69,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_4",
+     "src": "kh-ahmad-jauhari-umar/prints/10_pesantren_sidogiri_pasuruan.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 38.02,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 2.0
+      },
+      {
+       "t": 50.02,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.4
+      }
+     ],
+     "t0": 38.02,
+     "from": [
+      -90,
+      -100,
+      6.0
+     ],
+     "labels": [
+      {
+       "text": "SIDOGIRI, PASURUAN",
+       "t": 38.37,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_5",
+     "src": "kh-ahmad-jauhari-umar/prints/11_kh_mukhtar_syafaat_blokagung.jpg",
+     "aspect": 1.5015,
+     "w": 860,
+     "keys": [
+      {
+       "t": 50.69,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.8
+      },
+      {
+       "t": 62.69,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.26
+      }
+     ],
+     "t0": 50.69,
+     "from": [
+      90,
+      -100,
+      5.4
+     ],
+     "labels": [
+      {
+       "text": "BLOKAGUNG, BANYUWANGI",
+       "t": 51.04,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_6",
+     "src": "kh-ahmad-jauhari-umar/prints/12_kh_masum_lasem_portrait.jpg",
+     "aspect": 1.7762,
+     "w": 860,
+     "keys": [
+      {
+       "t": 63.36,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.7
+      },
+      {
+       "t": 75.36,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.19
+      }
+     ],
+     "t0": 63.36,
+     "from": [
+      -90,
+      -100,
+      -5.1
+     ],
+     "labels": [
+      {
+       "text": "KH. MA'SHUM LASEM",
+       "t": 63.71,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_7",
+     "src": "kh-ahmad-jauhari-umar/prints/13_kh_maimoen_zubair_sarang.jpg",
+     "aspect": 0.687,
+     "w": 680,
+     "keys": [
+      {
+       "t": 76.03,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 88.03,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 76.03,
+     "from": [
+      90,
+      -100,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "KH. MAIMOEN ZUBAIR",
+       "t": 76.38,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_8",
+     "src": "kh-ahmad-jauhari-umar/prints/14_kh_dalhar_watucongol.jpg",
+     "aspect": 0.701,
+     "w": 680,
+     "keys": [
+      {
+       "t": 88.7,
+       "x": 1650,
+       "y": 1490,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 100.7,
+       "x": 1662,
+       "y": 1482,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 88.7,
+     "from": [
+      -90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "KH. DALHAR WATUCONGOL",
+       "t": 89.05,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_9",
+     "src": "kh-ahmad-jauhari-umar/prints/15_kh_dimyathi_pandeglang_banten.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 101.38,
+       "x": 3030,
+       "y": 1420,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 113.38,
+       "x": 3042,
+       "y": 1412,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 101.38,
+     "from": [
+      90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "ABUYA DIMYATHI BANTEN",
+       "t": 101.73,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_10",
+     "src": "kh-ahmad-jauhari-umar/prints/16_syekh_yasin_alfadani_portrait.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 114.05,
+       "x": 3570,
+       "y": 1560,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 126.05,
+       "x": 3582,
+       "y": 1552,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 114.05,
+     "from": [
+      -90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SYEKH YASIN AL-FADANI",
+       "t": 114.4,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "MAKKAH",
+       "t": 114.85,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 12.97,
+     "fromPrint": "p_4_1",
+     "toPrint": "p_4_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 25.64,
+     "fromPrint": "p_4_2",
+     "toPrint": "p_4_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 38.32,
+     "fromPrint": "p_4_3",
+     "toPrint": "p_4_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 50.99,
+     "fromPrint": "p_4_4",
+     "toPrint": "p_4_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 63.66,
+     "fromPrint": "p_4_5",
+     "toPrint": "p_4_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 76.33,
+     "fromPrint": "p_4_6",
+     "toPrint": "p_4_7"
+    },
+    {
+     "a": [
+      4450,
+      2240
+     ],
+     "b": [
+      1650,
+      1490
+     ],
+     "t": 89.0,
+     "fromPrint": "p_4_7",
+     "toPrint": "p_4_8"
+    },
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      3030,
+      1420
+     ],
+     "t": 101.68,
+     "fromPrint": "p_4_8",
+     "toPrint": "p_4_9"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3570,
+      1560
+     ],
+     "t": 114.35,
+     "fromPrint": "p_4_9",
+     "toPrint": "p_4_10"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 05 - Fase Pergolakan Batin di Kaliwungu",
+   "start": 386.45,
+   "duration": 93.36,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 40.08,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 47.28,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 86.36,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 93.36,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "java",
+     "x": 2400,
+     "y": 2150,
+     "s": 0.44,
+     "rot": -0.7,
+     "focusT": 2.5,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 110.25,
+       "lat": -6.97,
+       "label": "KALIWUNGU",
+       "t": 4.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_5_1",
+     "src": "kh-ahmad-jauhari-umar/prints/17_kaliwungu_kendal_mosque.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "KALIWUNGU, KENDAL",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_2",
+     "src": "kh-ahmad-jauhari-umar/prints/39_c_night_contemplation_books.jpg",
+     "aspect": 1.4663,
+     "w": 860,
+     "keys": [
+      {
+       "t": 46.68,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 58.68,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 46.68,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "PERGOLAKAN BATIN & KITAB",
+       "t": 47.03,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 46.98,
+     "fromPrint": "p_5_1",
+     "toPrint": "p_5_2"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 06 - Mimpi Leluhur dan Titik Balik Bersama Para Wali",
+   "start": 479.81,
+   "duration": 101.52,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 29.16,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 34.44,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 62.6,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 68.28,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 96.44,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 101.52,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 1.0,
+     "day": "ISYARAT LELUHUR",
+     "yearFrom": 1910,
+     "yearTo": 1918,
+     "yearT": 1.4,
+     "yearT2": 2.6
+    }
+   ],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_6_1",
+     "src": "kh-ahmad-jauhari-umar/prints/40_c_dream_prayer_mat_night.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "ISYARAT MIMPI 1918",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_6_2",
+     "src": "kh-ahmad-jauhari-umar/prints/18_kh_yasin_kedunglo_kediri.jpg",
+     "aspect": 0.797,
+     "w": 680,
+     "keys": [
+      {
+       "t": 33.84,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 45.84,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 33.84,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "KH. YASIN KEDUNGLO",
+       "t": 34.19,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KEDIRI",
+       "t": 34.64,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_3",
+     "src": "kh-ahmad-jauhari-umar/prints/19_kh_abdul_hamid_pasuruan.jpg",
+     "aspect": 0.707,
+     "w": 680,
+     "keys": [
+      {
+       "t": 67.68,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 79.68,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 67.68,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MBAH HAMID PASURUAN",
+       "t": 68.03,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "AHLUS SUNNAH",
+       "t": 68.48,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 34.14,
+     "fromPrint": "p_6_1",
+     "toPrint": "p_6_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 67.98,
+     "fromPrint": "p_6_2",
+     "toPrint": "p_6_3"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "AHLUS SUNNAH",
+     "t": 71.064,
+     "x": 3850,
+     "y": 1520,
+     "rot": -7,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 07 - Merintis Pondok Pesantren Darussalam Tegalrejo",
+   "start": 581.33,
+   "duration": 99.9,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 28.71,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 33.9,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 61.61,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 67.2,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 94.91,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 99.9,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [
+    {
+     "x": 3300,
+     "y": 2200,
+     "t": 34.964999999999996,
+     "header": "PRINSIP PESANTREN",
+     "lines": [
+      {
+       "text": "PROPOSAL BANTUAN DANA",
+       "t": 37.962,
+       "strikeAt": 43.956
+      },
+      {
+       "text": "TAWAKAL & ISTIQOMAH",
+       "t": 47.952,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "TEGALREJO",
+      "t": 53.946000000000005
+     }
+    }
+   ],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_7_1",
+     "src": "kh-ahmad-jauhari-umar/prints/20_ponpes_darussalam_tegalrejo_gate.jpg",
+     "aspect": 0.8,
+     "w": 680,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "MERINTIS DARUSSALAM",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TEGALREJO",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_7_2",
+     "src": "kh-ahmad-jauhari-umar/prints/41_c_humble_kitchen_pot_wood.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 33.3,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 45.3,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 33.3,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "DAPUR SEADANYA & TAWAKAL",
+       "t": 33.65,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_7_3",
+     "src": "kh-ahmad-jauhari-umar/prints/42_c_old_wooden_surau_kejayan.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 66.6,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 78.6,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 66.6,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SURAU KAYU KEJAYAN",
+       "t": 66.95,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 33.6,
+     "fromPrint": "p_7_1",
+     "toPrint": "p_7_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 66.9,
+     "fromPrint": "p_7_2",
+     "toPrint": "p_7_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 08 - Pertemuan Penuh Rahasia di Makam Syaikhona Kholil",
+   "start": 681.23,
+   "duration": 104.46,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 30.0,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 35.42,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 64.42,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 70.24,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 99.24,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 104.46,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "hijaz",
+     "x": 4200,
+     "y": 2100,
+     "s": 0.44,
+     "rot": 0.6,
+     "focusT": 54.3192,
+     "focusCountry": "Iraq",
+     "markers": [
+      {
+       "lon": 44.36,
+       "lat": 33.31,
+       "label": "BAGHDAD",
+       "t": 58.497600000000006
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_8_1",
+     "src": "kh-ahmad-jauhari-umar/prints/43_c_pilgrim_lantern_night_grave.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "ZIARAH WALI SONGO",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_8_2",
+     "src": "kh-ahmad-jauhari-umar/prints/21_makam_syaikhona_kholil_bangkalan.jpg",
+     "aspect": 1.5129,
+     "w": 860,
+     "keys": [
+      {
+       "t": 34.82,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 46.82,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 34.82,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "SYAIKHONA KHOLIL BANGKALAN",
+       "t": 35.17,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_8_3",
+     "src": "kh-ahmad-jauhari-umar/prints/22_makam_syekh_abdul_qadir_jailani_baghdad.jpg",
+     "aspect": 0.75,
+     "w": 680,
+     "keys": [
+      {
+       "t": 69.64,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 81.64,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 69.64,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SYEKH ABDUL QADIR AL-JAILANI",
+       "t": 69.99,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "BAGHDAD",
+       "t": 70.44,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 35.12,
+     "fromPrint": "p_8_1",
+     "toPrint": "p_8_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 69.94,
+     "fromPrint": "p_8_2",
+     "toPrint": "p_8_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 09 - Tahun 1994: Lahirnya Kitab Manaqib Jawahirul Ma'ani",
+   "start": 785.69,
+   "duration": 132.58,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 37.96,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 44.79,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 81.75,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 88.99,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 125.95,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 132.58,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 0.9,
+     "day": "JAWAHIRUL MA'ANI",
+     "yearFrom": 1988,
+     "yearTo": 1994,
+     "yearT": 1.3,
+     "yearT2": 2.5
+    }
+   ],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_9_1",
+     "src": "kh-ahmad-jauhari-umar/prints/23_kitab_jawahirul_maani_open_pages.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "JAWAHIRUL MA'ANI",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1994",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_9_2",
+     "src": "kh-ahmad-jauhari-umar/prints/44_c_handwritten_manuscript_ink.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 44.19,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 56.19,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 44.19,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "PENYUSUNAN MANAQIB",
+       "t": 44.54,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_9_3",
+     "src": "kh-ahmad-jauhari-umar/prints/24_kitab_jawahirul_hikmah_pasuruan.jpg",
+     "aspect": 0.931,
+     "w": 680,
+     "keys": [
+      {
+       "t": 88.39,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 100.39,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 88.39,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "JAWAHIRUL HIKMAH",
+       "t": 88.74,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 44.49,
+     "fromPrint": "p_9_1",
+     "toPrint": "p_9_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 88.69,
+     "fromPrint": "p_9_2",
+     "toPrint": "p_9_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 10,
+   "title": "Chapter 10 - Karomah Masjid Dua Lantai dalam Seratus Sebelas Hari",
+   "start": 918.27,
+   "duration": 115.1,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 33.01,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 38.97,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 70.98,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 77.33,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 109.34,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 115.1,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [
+    69.06
+   ],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [
+    {
+     "x": 3400,
+     "y": 2150,
+     "t": 48.342,
+     "kicker": "PEMBANGUNAN MASJID 1998",
+     "from": 1,
+     "to": 111,
+     "tRoll": 51.795,
+     "tRoll2": 64.456,
+     "unit": "HARI",
+     "sub": "GOTONG ROYONG SANTRI",
+     "stamp": {
+      "text": "RAMPUNG",
+      "t": 69.05999999999999
+     }
+    }
+   ],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_10_1",
+     "src": "kh-ahmad-jauhari-umar/prints/25_mbah_mangli_magelang_portrait.jpg",
+     "aspect": 0.723,
+     "w": 680,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "MBAH MANGLI MAGELANG",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1998",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_10_2",
+     "src": "kh-ahmad-jauhari-umar/prints/45_c_santri_building_mosque_bricks.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 38.37,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 50.37,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 38.37,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "GOTONG ROYONG SANTRI",
+       "t": 38.72,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "111 HARI",
+       "t": 39.17,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_10_3",
+     "src": "kh-ahmad-jauhari-umar/prints/26_masjid_two_story_darussalam_tegalrejo.jpg",
+     "aspect": 1.5337,
+     "w": 860,
+     "keys": [
+      {
+       "t": 76.73,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 88.73,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 76.73,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MASJID DUA LANTAI",
+       "t": 77.08,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TEGALREJO",
+       "t": 77.53,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 38.67,
+     "fromPrint": "p_10_1",
+     "toPrint": "p_10_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 77.03,
+     "fromPrint": "p_10_2",
+     "toPrint": "p_10_3"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 11,
+   "title": "Chapter 11 - Karomah Rezeki Istiqomah dan Jalan Tawakal Tanpa Proposal",
+   "start": 1033.37,
+   "duration": 93.78,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 40.26,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 47.49,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 86.75,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 93.78,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_11_1",
+     "src": "kh-ahmad-jauhari-umar/prints/46_c_rice_sacks_pesantren_kitchen.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "TAWAKAL TANPA PROPOSAL",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_11_2",
+     "src": "kh-ahmad-jauhari-umar/prints/27_majelis_manaqib_tegalrejo_crowd.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 46.89,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 58.89,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 46.89,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "MEMULIAKAN TAMU & YATIM",
+       "t": 47.24,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 47.19,
+     "fromPrint": "p_11_1",
+     "toPrint": "p_11_2"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 12,
+   "title": "Chapter 12 - Cahaya Ijazah dari Pasuruan ke Penjuru Asia Tenggara",
+   "start": 1127.15,
+   "duration": 121.38,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 26.19,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 30.94,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 56.13,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 61.29,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 86.48,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 91.63,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.6
+    },
+    {
+     "t": 116.82,
+     "x": 4868,
+     "y": 1210,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 121.38,
+     "x": 4868,
+     "y": 1210,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "malay",
+     "x": 4500,
+     "y": 2200,
+     "s": 0.45,
+     "rot": -0.5,
+     "focusT": 82.5384,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 112.86,
+       "lat": -7.75,
+       "label": "PASURUAN",
+       "t": 84.966
+      },
+      {
+       "lon": 106.82,
+       "lat": -6.4,
+       "label": "DEPOK",
+       "t": 88.6074
+      },
+      {
+       "lon": 101.68,
+       "lat": 3.13,
+       "label": "MALAYSIA",
+       "t": 93.4626
+      },
+      {
+       "lon": 114.94,
+       "lat": 4.9,
+       "label": "BRUNEI",
+       "t": 98.3178
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.86,
+         -7.75
+        ],
+        [
+         106.82,
+         -6.4
+        ]
+       ],
+       "t": 86.17979999999999,
+       "dur": 2.5
+      },
+      {
+       "pts": [
+        [
+         112.86,
+         -7.75
+        ],
+        [
+         103.82,
+         1.35
+        ],
+        [
+         101.68,
+         3.13
+        ]
+       ],
+       "t": 91.035,
+       "dur": 3.0
+      },
+      {
+       "pts": [
+        [
+         112.86,
+         -7.75
+        ],
+        [
+         114.94,
+         4.9
+        ]
+       ],
+       "t": 95.89020000000001,
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_12_1",
+     "src": "kh-ahmad-jauhari-umar/prints/28_ijazah_manaqib_jawahirul_maani.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "IJAZAH SANAD MUTTASHIL",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_12_2",
+     "src": "kh-ahmad-jauhari-umar/prints/29_gus_ali_jauhari_tegalrejo.jpg",
+     "aspect": 0.784,
+     "w": 680,
+     "keys": [
+      {
+       "t": 30.34,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 42.34,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 30.34,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "GUS SULTAN & GUS ALI",
+       "t": 30.69,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TEGALREJO",
+       "t": 31.14,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_12_3",
+     "src": "kh-ahmad-jauhari-umar/prints/30_ponpes_barokatussalikin_depok_ziarah.jpg",
+     "aspect": 0.585,
+     "w": 680,
+     "keys": [
+      {
+       "t": 60.69,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 72.69,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 60.69,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "PONPES BAROKATUSSALIKIN DEPOK",
+       "t": 61.04,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KH. MIFTAHUDIN HAMDANI",
+       "t": 61.49,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_12_4",
+     "src": "kh-ahmad-jauhari-umar/prints/31_majelis_dzikir_nusantara.jpg",
+     "aspect": 0.75,
+     "w": 680,
+     "keys": [
+      {
+       "t": 91.03,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 2.0
+      },
+      {
+       "t": 103.03,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.4
+      }
+     ],
+     "t0": 91.03,
+     "from": [
+      -90,
+      -100,
+      6.0
+     ],
+     "labels": [
+      {
+       "text": "NUSANTARA & ALAM MELAYU",
+       "t": 91.38,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 30.64,
+     "fromPrint": "p_12_1",
+     "toPrint": "p_12_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 60.99,
+     "fromPrint": "p_12_2",
+     "toPrint": "p_12_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 91.33,
+     "fromPrint": "p_12_3",
+     "toPrint": "p_12_4"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "IJAZAH SANAD",
+     "t": 66.759,
+     "x": 3850,
+     "y": 1520,
+     "rot": -8,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "title": "Chapter 13 - Para Murid, Penerus Sanad, dan Warisan Pondok Tegalrejo",
+   "start": 1248.53,
+   "duration": 107.24,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 45.98,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 54.22,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 99.2,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 107.24,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_13_1",
+     "src": "kh-ahmad-jauhari-umar/prints/32_santri_pondok_darussalam_tegalrejo.jpg",
+     "aspect": 1.7331,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "SANTRI & MUSNID ALUMNI",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_13_2",
+     "src": "kh-ahmad-jauhari-umar/prints/47_c_night_pesantren_study_hall.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 53.62,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 65.62,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 53.62,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "ESTAFET DZURRIYAH",
+       "t": 53.97,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 53.92,
+     "fromPrint": "p_13_1",
+     "toPrint": "p_13_2"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 14,
+   "title": "Chapter 14 - Malam 23 Rajab: Kepulangan Sang Kekasih Ilmu",
+   "start": 1355.77,
+   "duration": 131.87,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.55
+    },
+    {
+     "t": 37.76,
+     "x": 1665,
+     "y": 1240,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 44.56,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.48
+    },
+    {
+     "t": 81.32,
+     "x": 2768,
+     "y": 1170,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 88.51,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 125.27,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 131.87,
+     "x": 3868,
+     "y": 1310,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 0.9,
+     "day": "23 RAJAB 1424 H",
+     "yearFrom": 1998,
+     "yearTo": 2003,
+     "yearT": 1.3,
+     "yearT2": 2.6
+    }
+   ],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_14_1",
+     "src": "kh-ahmad-jauhari-umar/prints/33_makam_kh_ahmad_jauhari_umar.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.2
+      },
+      {
+       "t": 12.4,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.54
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      90,
+      -100,
+      -6.6000000000000005
+     ],
+     "labels": [
+      {
+       "text": "23 RAJAB 1424 H",
+       "t": 0.75,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "20 SEPTEMBER 2003",
+       "t": 1.2,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_14_2",
+     "src": "kh-ahmad-jauhari-umar/prints/34_haul_akbar_tegalrejo_pasuruan.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 43.96,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.6
+      },
+      {
+       "t": 55.96,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.1199999999999999
+      }
+     ],
+     "t0": 43.96,
+     "from": [
+      -90,
+      -100,
+      4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "HAUL AKBAR TEGALREJO",
+       "t": 44.31,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_14_3",
+     "src": "kh-ahmad-jauhari-umar/prints/48_c_glowing_book_lantern_night.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 87.91,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 99.91,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 87.91,
+     "from": [
+      90,
+      -100,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MUTIARA MAKNA YANG MENYALA",
+       "t": 88.26,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 44.26,
+     "fromPrint": "p_14_1",
+     "toPrint": "p_14_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 88.21,
+     "fromPrint": "p_14_2",
+     "toPrint": "p_14_3"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "AL-FATIHAH",
+     "t": 108.1334,
+     "x": 4450,
+     "y": 2440,
+     "rot": -6,
+     "size": 52
+    }
+   ]
+  }
+ ]
+}

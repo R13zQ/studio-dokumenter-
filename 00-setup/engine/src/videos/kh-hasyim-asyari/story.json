@@ -1,0 +1,2960 @@
+{
+ "duration": 1340.59,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 01 - Cold Open Penjara 1942 & CTA",
+   "start": 0.0,
+   "duration": 155.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 5.3,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 5.65,
+     "x": 1100.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.2
+    },
+    {
+     "t": 6.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 23.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.097,
+     "r": 0
+    },
+    {
+     "t": 23.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.742,
+     "r": 1.5
+    },
+    {
+     "t": 24.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 38.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.076,
+     "r": 0
+    },
+    {
+     "t": 38.6,
+     "x": 2825.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 39.0,
+     "x": 3400,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 54.4,
+     "x": 3400,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 54.8,
+     "x": 3400.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 55.2,
+     "x": 3400,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 67.2,
+     "x": 3400,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 67.6,
+     "x": 3975.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 68.0,
+     "x": 4550,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 110.9,
+     "x": 4550,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 111.3,
+     "x": 5100.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 111.7,
+     "x": 5650,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 119.2,
+     "x": 5650,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 119.6,
+     "x": 5650.0,
+     "y": 1280.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 120.0,
+     "x": 5650,
+     "y": 780,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 154.5,
+     "x": 5650,
+     "y": 780,
+     "z": 1.09,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    62.0,
+    68.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 1350,
+     "t": 5.5,
+     "day": "PENJARA MILITER JEPANG • 07.00 PAGI",
+     "yearFrom": 1938,
+     "yearTo": 1942,
+     "yearT": 6.2,
+     "yearT2": 7.8
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3400,
+     "y": 750,
+     "t": 25.0,
+     "kicker": "USIA 71 TAHUN • DIPAKSA SEIKEREI",
+     "from": 0,
+     "to": 90,
+     "tRoll": 25.6,
+     "tRoll2": 28.0,
+     "unit": "DERAJAT",
+     "sub": "MEMBUNGKUK KE ARAH MATAHARI TERBIT"
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3400,
+     "y": 1780,
+     "w": 840,
+     "h": 420,
+     "t": 54.0,
+     "header": "INTEROGASI KEMPEITAI 1942",
+     "lines": [
+      {
+       "text": "PERINTAH: LAKUKAN RITUAL SEIKEREI",
+       "t": 54.6,
+       "strikeAt": 58.0
+      },
+      {
+       "text": "\"TIDAK AKAN MEMBUNGKUK KE SELAIN ALLAH!\"",
+       "t": 59.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "TOLAK SEIKEREI",
+      "t": 62.0
+     }
+    }
+   ],
+   "prints": [
+    {
+     "id": "c1_p1",
+     "src": "kh-hasyim-asyari/29_c_japanese_prison_boots_corridor.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "LORONG SEL PENJARA 1942",
+       "t": 6.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c1_p2",
+     "src": "kh-hasyim-asyari/01_japanese_kempeitai_occupation_java_1942.jpg",
+     "aspect": 1.4472,
+     "w": 760,
+     "t0": 23.5,
+     "keys": [
+      {
+       "t": 23.5,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENDUDUKAN MILITER JEPANG",
+       "t": 24.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c1_p3",
+     "src": "kh-hasyim-asyari/30_c_prison_cell_sunbeam_bars_1942.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 67.5,
+     "keys": [
+      {
+       "t": 67.5,
+       "x": 4550,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "JARI TANGAN REMUK PATAH",
+       "t": 68.5,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.62,
+      "cyFrac": 0.68,
+      "rxFrac": 0.16,
+      "ryFrac": 0.14,
+      "t": 69.5,
+      "dur": 0.5,
+      "seed": 3
+     }
+    },
+    {
+     "id": "c1_p4",
+     "src": "kh-hasyim-asyari/02_kh_hasyim_asyari_official_portrait.jpg",
+     "aspect": 0.782,
+     "w": 560,
+     "t0": 111.2,
+     "keys": [
+      {
+       "t": 111.2,
+       "x": 5650,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "HADRATUSSYAIKH KH. HASYIM ASY'ARI",
+       "t": 112.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PENDIRI TEBUIRENG & NAHDLATUL ULAMA",
+       "t": 114.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c1_p5",
+     "src": "kh-hasyim-asyari/03_ponpes_tebuireng_archive_old.jpg",
+     "aspect": 1.3333,
+     "w": 540,
+     "t0": 119.5,
+     "keys": [
+      {
+       "t": 119.5,
+       "x": 5300,
+       "y": 780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PESANTREN TEBUIRENG",
+       "t": 120.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c1_p6",
+     "src": "kh-hasyim-asyari/31_c_archival_kitab_oil_lamp_cta.jpg",
+     "aspect": 1.4993,
+     "w": 540,
+     "t0": 125.0,
+     "keys": [
+      {
+       "t": 125.0,
+       "x": 6000,
+       "y": 780,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "LIKE • SHARE • AL-FATIHAH",
+       "t": 130.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 02 - Kelahiran Jombang & Pengembaraan",
+   "start": 155.0,
+   "duration": 140.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 1.15,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 1.57,
+     "x": 2657.9,
+     "y": 1071.8,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 2.0,
+     "x": 4215.8,
+     "y": 1393.7,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 17.2,
+     "x": 4215.8,
+     "y": 1393.7,
+     "z": 1.442,
+     "r": 0
+    },
+    {
+     "t": 17.6,
+     "x": 4307.9,
+     "y": 1071.8,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 18.0,
+     "x": 4400,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 63.0,
+     "x": 4400,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 63.4,
+     "x": 4400.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 63.8,
+     "x": 4400,
+     "y": 1780,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 80.7,
+     "x": 4400,
+     "y": 1780,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 81.1,
+     "x": 5000.0,
+     "y": 1780.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 81.5,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 94.15,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 94.58,
+     "x": 4966.6,
+     "y": 1528.8,
+     "z": 0.749,
+     "r": 1.4
+    },
+    {
+     "t": 95.0,
+     "x": 4333.3,
+     "y": 1277.5,
+     "z": 1.3,
+     "r": 0
+    },
+    {
+     "t": 117.2,
+     "x": 4333.3,
+     "y": 1277.5,
+     "z": 1.359,
+     "r": 0
+    },
+    {
+     "t": 117.6,
+     "x": 4966.6,
+     "y": 1013.8,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 118.0,
+     "x": 5600,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 139.5,
+     "x": 5600,
+     "y": 750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "14 FEBRUARI • 24 DZULQA'DAH 1287 H",
+     "yearFrom": 1850,
+     "yearTo": 1871,
+     "yearT": 1.0,
+     "yearT2": 2.6
+    }
+   ],
+   "numCards": [
+    {
+     "x": 4400,
+     "y": 1780,
+     "t": 63.5,
+     "kicker": "SEDERHANA DI LADANG KOLONIAL",
+     "from": 1,
+     "to": 13,
+     "tRoll": 64.0,
+     "tRoll2": 66.0,
+     "unit": "TAHUN",
+     "sub": "MEMBANTU AYAH MENGAJAR SANTRI CILIK"
+    },
+    {
+     "x": 5600,
+     "y": 1780,
+     "t": 81.2,
+     "kicker": "MEMULAI RIHLAH ILMIYAH",
+     "from": 1,
+     "to": 15,
+     "tRoll": 81.8,
+     "tRoll2": 83.8,
+     "unit": "TAHUN",
+     "sub": "BERJALAN KAKI ANTAR-PESANTREN JAWA–MADURA"
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 1.5,
+     "focusCountry": "Dutch East Indies",
+     "markers": [
+      {
+       "lon": 112.23,
+       "lat": -7.53,
+       "label": "GEDANG, JOMBANG",
+       "t": 2.2,
+       "dy": -12
+      },
+      {
+       "lon": 113.22,
+       "lat": -7.78,
+       "label": "WONOKOYO",
+       "t": 93.0,
+       "dy": 14
+      },
+      {
+       "lon": 112.14,
+       "lat": -7.1,
+       "label": "LANGITAN",
+       "t": 94.0,
+       "dy": -14
+      },
+      {
+       "lon": 112.74,
+       "lat": -7.03,
+       "label": "BANGKALAN",
+       "t": 95.5,
+       "dy": -12
+      },
+      {
+       "lon": 112.72,
+       "lat": -7.43,
+       "label": "SIWALAN PANJI",
+       "t": 97.5,
+       "dy": 14
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.23,
+         -7.53
+        ],
+        [
+         113.22,
+         -7.78
+        ],
+        [
+         112.14,
+         -7.1
+        ],
+        [
+         112.74,
+         -7.03
+        ],
+        [
+         112.72,
+         -7.43
+        ]
+       ],
+       "t": 92.0,
+       "dur": 5.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c2_p1",
+     "src": "kh-hasyim-asyari/04_jombang_colonial_java_archive.jpg",
+     "aspect": 1.3351,
+     "w": 760,
+     "t0": 17.5,
+     "keys": [
+      {
+       "t": 17.5,
+       "x": 4400,
+       "y": 750,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "JAWA TIMUR ERA KOLONIAL BELANDA",
+       "t": 18.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c2_p2",
+     "src": "kh-hasyim-asyari/32_c_boy_herding_village_field_colonial.jpg",
+     "aspect": 1.4993,
+     "w": 620,
+     "t0": 66.5,
+     "keys": [
+      {
+       "t": 66.5,
+       "x": 4400,
+       "y": 2320,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c2_p3",
+     "src": "kh-hasyim-asyari/33_c_barefoot_dirt_road_santri_satchel.jpg",
+     "aspect": 1.4993,
+     "w": 620,
+     "t0": 84.2,
+     "keys": [
+      {
+       "t": 84.2,
+       "x": 5600,
+       "y": 2320,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c2_p4",
+     "src": "kh-hasyim-asyari/05_pesantren_santri_java_classic.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 117.5,
+     "keys": [
+      {
+       "t": 117.5,
+       "x": 5600,
+       "y": 750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TIKAR KASAR & NASI GARAM",
+       "t": 118.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 03 - Duka Tanah Suci Makkah",
+   "start": 295.0,
+   "duration": 141.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 11.1,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 11.55,
+     "x": 1843.5,
+     "y": 771.4,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 12.0,
+     "x": 2587.1,
+     "y": 792.7,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 49.7,
+     "x": 2587.1,
+     "y": 792.7,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 50.1,
+     "x": 3893.6,
+     "y": 1286.3,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 50.5,
+     "x": 5200,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 103.4,
+     "x": 5200,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 103.8,
+     "x": 5200.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 104.2,
+     "x": 5200,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 113.2,
+     "x": 5200,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 113.6,
+     "x": 5650.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 114.0,
+     "x": 6100,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 140.5,
+     "x": 6100,
+     "y": 750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "PERNIKAHAN NYAI NAFISAH & PELAYARAN MAKKAH",
+     "yearFrom": 1885,
+     "yearTo": 1892,
+     "yearT": 1.0,
+     "yearT2": 2.4
+    }
+   ],
+   "numCards": [
+    {
+     "x": 5200,
+     "y": 1780,
+     "t": 50.0,
+     "kicker": "DUKA MENDALAM DI PERANTAUAN",
+     "from": 1,
+     "to": 40,
+     "tRoll": 50.5,
+     "tRoll2": 53.0,
+     "unit": "HARI",
+     "sub": "BAYI ABDULLAH MENYUSUL IBUNYA KE RAHMATULLAH"
+    },
+    {
+     "x": 5200,
+     "y": 750,
+     "t": 103.5,
+     "kicker": "MENDALAMI ILMU HARAMAIN",
+     "from": 1,
+     "to": 7,
+     "tRoll": 104.0,
+     "tRoll2": 106.0,
+     "unit": "TAHUN",
+     "sub": "BERKHIDMAT & MENGAJAR DI MASJIDIL HARAM"
+    }
+   ],
+   "maps": [
+    {
+     "which": "hijaz",
+     "x": 2400,
+     "y": 580,
+     "s": 0.72,
+     "focusT": 11.5,
+     "focusCountry": "Saudi Arabia",
+     "markers": [
+      {
+       "lon": 112.74,
+       "lat": -7.25,
+       "label": "SURABAYA",
+       "t": 12.0,
+       "dy": -12
+      },
+      {
+       "lon": 39.82,
+       "lat": 21.42,
+       "label": "MAKKAH",
+       "t": 14.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.74,
+         -7.25
+        ],
+        [
+         80.0,
+         8.0
+        ],
+        [
+         39.82,
+         21.42
+        ]
+       ],
+       "t": 12.2,
+       "dur": 3.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c3_p1",
+     "src": "kh-hasyim-asyari/06_wooden_ship_pilgrims_ocean_archive.jpg",
+     "aspect": 1.497,
+     "w": 720,
+     "t0": 3.5,
+     "keys": [
+      {
+       "t": 3.5,
+       "x": 1100,
+       "y": 1450,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KAPAL JAMAAH NUSANTARA KE HIJAZ",
+       "t": 4.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c3_p2",
+     "src": "kh-hasyim-asyari/34_c_mecca_grief_dim_room_two_graves.jpg",
+     "aspect": 1.4993,
+     "w": 660,
+     "t0": 53.5,
+     "keys": [
+      {
+       "t": 53.5,
+       "x": 5200,
+       "y": 2320,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KEPERGIAN NYAI NAFISAH & ABDULLAH",
+       "t": 54.2,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "c3_p3",
+     "src": "kh-hasyim-asyari/07_syekh_nawawi_bantani_archive.jpg",
+     "aspect": 0.75,
+     "w": 420,
+     "t0": 107.0,
+     "keys": [
+      {
+       "t": 107.0,
+       "x": 5600,
+       "y": 1250,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SYEKH NAWAWI AL-BANTANI",
+       "t": 107.6,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p4",
+     "src": "kh-hasyim-asyari/08_syekh_ahmad_khatib_minangkabawi.jpg",
+     "aspect": 0.668,
+     "w": 420,
+     "t0": 108.5,
+     "keys": [
+      {
+       "t": 108.5,
+       "x": 6100,
+       "y": 1250,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SYEKH AHMAD KHATIB",
+       "t": 109.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p5",
+     "src": "kh-hasyim-asyari/09_masjidil_haram_1900_archive.jpg",
+     "aspect": 1.261,
+     "w": 640,
+     "t0": 113.5,
+     "keys": [
+      {
+       "t": 113.5,
+       "x": 6100,
+       "y": 750,
+       "r": -1.5,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MASJIDIL HARAM • MAKKAH",
+       "t": 114.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 04 - Pengabdian Cincin Syaikhona Kholil",
+   "start": 436.0,
+   "duration": 104.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 15.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 15.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 16.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 47.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 47.6,
+     "x": 2825.0,
+     "y": 1250.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 48.0,
+     "x": 3400,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 81.2,
+     "x": 3400,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 81.6,
+     "x": 3975.0,
+     "y": 1750.0,
+     "z": 0.742,
+     "r": 1.5
+    },
+    {
+     "t": 82.0,
+     "x": 4550,
+     "y": 1750,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 103.5,
+     "x": 4550,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    65.0
+   ],
+   "prints": [
+    {
+     "id": "c4_p1",
+     "src": "kh-hasyim-asyari/10_syaikhona_kholil_bangkalan.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KOMPLEKS SYAIKHONA KHOLIL BANGKALAN",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c4_p2",
+     "src": "kh-hasyim-asyari/35_c_madura_surau_courtyard_1890s.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 15.6,
+     "keys": [
+      {
+       "t": 15.6,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENGABDIAN CINCIN DI LUBANG KOTORAN",
+       "t": 16.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.36,
+      "cyFrac": 0.65,
+      "rxFrac": 0.14,
+      "ryFrac": 0.15,
+      "t": 25.0,
+      "dur": 0.5,
+      "seed": 5
+     }
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3400,
+     "y": 1750,
+     "w": 840,
+     "h": 420,
+     "t": 47.5,
+     "header": "KHIDMAH DI ATAS SEGALANYA",
+     "lines": [
+      {
+       "text": "CINCIN NYAI KHOLIL DITEMUKAN BERSIH KEMBALI",
+       "t": 48.2
+      },
+      {
+       "text": "AIR MATA GURU MENETES • BERKAH ILMU MELUAS",
+       "t": 54.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "RIDA GURU",
+      "t": 65.0
+     }
+    }
+   ],
+   "numCards": [
+    {
+     "x": 4550,
+     "y": 1750,
+     "t": 81.5,
+     "kicker": "PULANG KE JAWA • MENDIRIKAN PESANTREN",
+     "from": 1892,
+     "to": 1899,
+     "tRoll": 82.0,
+     "tRoll2": 84.0,
+     "unit": "M",
+     "sub": "NYAI KHADIJAH MENDAMPINGI AWAL TEBUIRENG"
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 17.5,
+     "dur": 0.4,
+     "fromPrint": "c4_p1",
+     "toPrint": "c4_p2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 05 - Babat Alas Tebuireng & Preman Cukir",
+   "start": 540.0,
+   "duration": 144.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 10.15,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 10.57,
+     "x": 2659.1,
+     "y": 1080.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 11.0,
+     "x": 4218.1,
+     "y": 1409.9,
+     "z": 1.45,
+     "r": 0
+    },
+    {
+     "t": 19.2,
+     "x": 4218.1,
+     "y": 1409.9,
+     "z": 1.515,
+     "r": 0
+    },
+    {
+     "t": 19.6,
+     "x": 3234.1,
+     "y": 1580.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 20.0,
+     "x": 2250,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 41.2,
+     "x": 2250,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 41.6,
+     "x": 2850.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 42.0,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 97.2,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.097,
+     "r": 0
+    },
+    {
+     "t": 97.6,
+     "x": 4050.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 98.0,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 121.2,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 121.6,
+     "x": 5200.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": 1.4
+    },
+    {
+     "t": 122.0,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 143.5,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    105.0
+   ],
+   "numCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "kicker": "JARAK DARI PABRIK GULA CUKIR",
+     "from": 10,
+     "to": 200,
+     "tRoll": 1.0,
+     "tRoll2": 3.0,
+     "unit": "METER",
+     "sub": "SARANG PREMAN, JUDI & CENTENG KOLONIAL"
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 10.5,
+     "focusCountry": "Dutch East Indies",
+     "markers": [
+      {
+       "lon": 112.24,
+       "lat": -7.6,
+       "label": "TEBUIRENG • CUKIR",
+       "t": 11.5,
+       "dy": -12
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c5_p1",
+     "src": "kh-hasyim-asyari/11_pabrik_gula_cukir_colonial_archive.jpg",
+     "aspect": 1.5649,
+     "w": 760,
+     "t0": 19.6,
+     "keys": [
+      {
+       "t": 19.6,
+       "x": 2250,
+       "y": 1750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PABRIK GULA KOLONIAL & TEBU",
+       "t": 20.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.48,
+      "cyFrac": 0.56,
+      "rxFrac": 0.22,
+      "ryFrac": 0.18,
+      "t": 22.0,
+      "dur": 0.5,
+      "seed": 2
+     }
+    },
+    {
+     "id": "c5_p2",
+     "src": "kh-hasyim-asyari/36_c_cukir_bandits_torch_night_surau.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 41.6,
+     "keys": [
+      {
+       "t": 41.6,
+       "x": 3450,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TEROR OBOR & GOLOK MALAM HARI",
+       "t": 42.4,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "c5_p3",
+     "src": "kh-hasyim-asyari/37_c_bamboo_pesantren_glow_threshold.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 97.6,
+     "keys": [
+      {
+       "t": 97.6,
+       "x": 4650,
+       "y": 1750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PREMAN CUKIR TERSUNGKUR BERTOBAT",
+       "t": 98.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p4",
+     "src": "kh-hasyim-asyari/12_pesantren_tebuireng_students_archive.jpg",
+     "aspect": 1.7794,
+     "w": 760,
+     "t0": 121.6,
+     "keys": [
+      {
+       "t": 121.6,
+       "x": 5750,
+       "y": 1750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KIBLAT ILMU ISLAM ASIA TENGGARA",
+       "t": 122.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TEBUIRENG 1899",
+     "t": 105.0,
+     "x": 4880,
+     "y": 1930,
+     "rot": -8,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 06 - Tongkat Tasbih 1924 & Lahirnya NU 1926",
+   "start": 684.0,
+   "duration": 141.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 13.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 13.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 14.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 39.9,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 40.3,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": -1.5
+    },
+    {
+     "t": 40.7,
+     "x": 3450,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 63.2,
+     "x": 3450,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 63.6,
+     "x": 3450.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": 1.4
+    },
+    {
+     "t": 64.0,
+     "x": 3450,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 97.2,
+     "x": 3450,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 97.6,
+     "x": 4050.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 98.0,
+     "x": 4650,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 140.5,
+     "x": 4650,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    65.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "AMANAH GURU MELALUI KHR. AS'AD SYAMSUL ARIFIN",
+     "yearFrom": 1920,
+     "yearTo": 1924,
+     "yearT": 1.2,
+     "yearT2": 2.8
+    },
+    {
+     "x": 3450,
+     "y": 750,
+     "t": 40.2,
+     "day": "31 JANUARI • 16 RAJAB 1344 H • SURABAYA",
+     "yearFrom": 1924,
+     "yearTo": 1926,
+     "yearT": 40.8,
+     "yearT2": 42.6
+    }
+   ],
+   "prints": [
+    {
+     "id": "c6_p1",
+     "src": "kh-hasyim-asyari/13_khr_asad_syamsul_arifin_portrait.jpg",
+     "aspect": 1.4815,
+     "w": 480,
+     "t0": 3.5,
+     "keys": [
+      {
+       "t": 3.5,
+       "x": 820,
+       "y": 1300,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KHR. AS'AD SYAMSUL ARIFIN",
+       "t": 4.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c6_p2",
+     "src": "kh-hasyim-asyari/38_c_wooden_staff_tasbih_quran_thaha.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 13.6,
+     "keys": [
+      {
+       "t": 13.6,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TONGKAT (QS. THAHA 17–21) & TASBIH",
+       "t": 14.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "DZIKIR: YA JABBAR, YA QOHHAR",
+       "t": 22.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c6_p3",
+     "src": "kh-hasyim-asyari/14_nahdlatul_ulama_early_congress_archive.jpg",
+     "aspect": 1.3333,
+     "w": 760,
+     "t0": 63.6,
+     "keys": [
+      {
+       "t": 63.6,
+       "x": 3450,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "RAIS AKBAR NAHDLATUL ULAMA",
+       "t": 64.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 4650,
+     "y": 1780,
+     "w": 840,
+     "h": 420,
+     "t": 97.5,
+     "header": "BENTENG AKIDAH & BANGSA",
+     "lines": [
+      {
+       "text": "MENJAGA AJARAN AHLUSSUNNAH WAL JAMA'AH",
+       "t": 98.2
+      },
+      {
+       "text": "MEMPERSATUKAN UMAT DI TENGAH PENJAJAHAN",
+       "t": 103.0,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 15.0,
+     "dur": 0.4,
+     "fromPrint": "c6_p1",
+     "toPrint": "c6_p2"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NAHDLATUL ULAMA",
+     "t": 65.0,
+     "x": 3650,
+     "y": 1950,
+     "rot": -8,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 07 - Siksaan Kempeitai 1942 & Pembebasan",
+   "start": 825.0,
+   "duration": 113.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 10.85,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 11.27,
+     "x": 2500.1,
+     "y": 1053.1,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 11.7,
+     "x": 3900.1,
+     "y": 1356.2,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 24.2,
+     "x": 3900.1,
+     "y": 1356.2,
+     "z": 1.442,
+     "r": 0
+    },
+    {
+     "t": 24.6,
+     "x": 4675.1,
+     "y": 1053.1,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 25.0,
+     "x": 5450,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 49.2,
+     "x": 5450,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 49.6,
+     "x": 5450.0,
+     "y": 1265.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 50.0,
+     "x": 5450,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 83.7,
+     "x": 5450,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 84.1,
+     "x": 4825.0,
+     "y": 1780.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 84.5,
+     "x": 4200,
+     "y": 1780,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 112.5,
+     "x": 4200,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "kicker": "TAHANAN PENJARA MILITER JEPANG",
+     "from": 1,
+     "to": 4,
+     "tRoll": 1.0,
+     "tRoll2": 2.8,
+     "unit": "BULAN",
+     "sub": "JOMBANG • SEL NO. 2 MOJOKERTO • BUBUTAN"
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 4200,
+     "y": 1780,
+     "t": 84.0,
+     "day": "18 AGUSTUS • PEMBEBASAN HADRATUSSYAIKH",
+     "yearFrom": 1940,
+     "yearTo": 1942,
+     "yearT": 84.6,
+     "yearT2": 86.2
+    }
+   ],
+   "maps": [
+    {
+     "which": "ej47",
+     "x": 2550,
+     "y": 580,
+     "s": 0.72,
+     "focusT": 11.2,
+     "focusCountry": "Dutch East Indies",
+     "markers": [
+      {
+       "lon": 112.23,
+       "lat": -7.53,
+       "label": "JOMBANG",
+       "t": 11.8,
+       "dy": -12
+      },
+      {
+       "lon": 112.43,
+       "lat": -7.47,
+       "label": "MOJOKERTO (SEL 2)",
+       "t": 12.6,
+       "dy": 14
+      },
+      {
+       "lon": 112.74,
+       "lat": -7.25,
+       "label": "BUBUTAN SURABAYA",
+       "t": 14.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.23,
+         -7.53
+        ],
+        [
+         112.43,
+         -7.47
+        ],
+        [
+         112.74,
+         -7.25
+        ]
+       ],
+       "t": 12.0,
+       "dur": 3.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c7_p1",
+     "src": "kh-hasyim-asyari/39_c_dark_cell_number2_mojokerto_1942.jpg",
+     "aspect": 1.4993,
+     "w": 560,
+     "t0": 24.6,
+     "keys": [
+      {
+       "t": 24.6,
+       "x": 5150,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SEL NO. 2 • MENGAJAR HADIS DI BALIK JERUJI",
+       "t": 25.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c7_p2",
+     "src": "kh-hasyim-asyari/15_bubutan_prison_surabaya_archive.jpg",
+     "aspect": 1.368,
+     "w": 540,
+     "t0": 26.5,
+     "keys": [
+      {
+       "t": 26.5,
+       "x": 5850,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c7_p3",
+     "src": "kh-hasyim-asyari/16_kh_wahid_hasyim_portrait.jpg",
+     "aspect": 0.69,
+     "w": 480,
+     "t0": 49.6,
+     "keys": [
+      {
+       "t": 49.6,
+       "x": 5150,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. ABDUL WAHID HASYIM",
+       "t": 50.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c7_p4",
+     "src": "kh-hasyim-asyari/17_kh_wahab_chasbullah_portrait.jpg",
+     "aspect": 0.752,
+     "w": 480,
+     "t0": 51.0,
+     "keys": [
+      {
+       "t": 51.0,
+       "x": 5800,
+       "y": 1780,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. WAHAB CHASBULLAH",
+       "t": 51.6,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 52.0,
+     "dur": 0.4,
+     "fromPrint": "c7_p3",
+     "toPrint": "c7_p4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 08 - Resolusi Jihad & 10 November 1945",
+   "start": 938.0,
+   "duration": 82.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 12.25,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 12.62,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 13.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 25.15,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 25.52,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 25.9,
+     "x": 3450,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 51.2,
+     "x": 3450,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 51.6,
+     "x": 4050.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 52.0,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 63.9,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 64.3,
+     "x": 5200.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": -1.5
+    },
+    {
+     "t": 64.7,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 81.5,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.12,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    32.0,
+    68.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 4.2,
+     "day": "22 OKTOBER • KANTOR PBNU BUBUTAN SURABAYA",
+     "yearFrom": 1942,
+     "yearTo": 1945,
+     "yearT": 4.8,
+     "yearT2": 6.4
+    },
+    {
+     "x": 5750,
+     "y": 1100,
+     "t": 64.2,
+     "day": "PERTEMPURAN 10 NOVEMBER • HARI PAHLAWAN",
+     "yearFrom": 1944,
+     "yearTo": 1945,
+     "yearT": 64.8,
+     "yearT2": 66.2
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3450,
+     "y": 750,
+     "w": 840,
+     "h": 420,
+     "t": 25.5,
+     "header": "FATWA RESOLUSI JIHAD 1945",
+     "lines": [
+      {
+       "text": "MEMBELA TANAH AIR REPUBLIK INDONESIA",
+       "t": 26.2
+      },
+      {
+       "text": "HUKUMNYA FARDHU 'AIN BAGI SETIAP MUSLIM!",
+       "t": 29.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "FARDHU 'AIN",
+      "t": 32.0
+     }
+    }
+   ],
+   "prints": [
+    {
+     "id": "c8_p1",
+     "src": "kh-hasyim-asyari/18_pbnu_bubutan_surabaya_archive.jpg",
+     "aspect": 1.4045,
+     "w": 540,
+     "t0": 12.6,
+     "keys": [
+      {
+       "t": 12.6,
+       "x": 2250,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "GEDUNG HBNO BUBUTAN SURABAYA",
+       "t": 13.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p2",
+     "src": "kh-hasyim-asyari/19_resolusi_jihad_document_archive.jpg",
+     "aspect": 1.996,
+     "w": 540,
+     "t0": 15.0,
+     "keys": [
+      {
+       "t": 15.0,
+       "x": 2250,
+       "y": 1250,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c8_p3",
+     "src": "kh-hasyim-asyari/20_bung_tomo_1945_surabaya.jpg",
+     "aspect": 0.756,
+     "w": 460,
+     "t0": 51.6,
+     "keys": [
+      {
+       "t": 51.6,
+       "x": 4400,
+       "y": 1750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "BUNG TOMO & AREK SUROBOYO",
+       "t": 52.4,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c8_p4",
+     "src": "kh-hasyim-asyari/21_battle_of_surabaya_1945_archive.jpg",
+     "aspect": 0.995,
+     "w": 480,
+     "t0": 53.0,
+     "keys": [
+      {
+       "t": 53.0,
+       "x": 4950,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c8_p5",
+     "src": "kh-hasyim-asyari/40_c_bambu_runcing_smoke_surabaya_1945.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 66.5,
+     "keys": [
+      {
+       "t": 66.5,
+       "x": 5750,
+       "y": 1750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "LASKAR HIZBULLAH & SABILILLAH",
+       "t": 67.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "RESOLUSI JIHAD",
+     "t": 68.0,
+     "x": 5980,
+     "y": 1930,
+     "rot": -8,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 09 - Senja Sang Pelita & Kabar Singosari",
+   "start": 1020.0,
+   "duration": 145.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 29.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 29.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.3
+    },
+    {
+     "t": 30.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 63.6,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 64.0,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 64.4,
+     "x": 3450,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 77.2,
+     "x": 3450,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 77.6,
+     "x": 3450.0,
+     "y": 1265.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 78.0,
+     "x": 3450,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 113.05,
+     "x": 3450,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 113.47,
+     "x": 3728.1,
+     "y": 1665.7,
+     "z": 0.749,
+     "r": -1.5
+    },
+    {
+     "t": 113.9,
+     "x": 4006.1,
+     "y": 1551.4,
+     "z": 1.42,
+     "r": 0
+    },
+    {
+     "t": 119.0,
+     "x": 4006.1,
+     "y": 1551.4,
+     "z": 1.484,
+     "r": 0
+    },
+    {
+     "t": 119.5,
+     "x": 3909.3,
+     "y": 1484.0,
+     "z": 0.994,
+     "r": 1.2
+    },
+    {
+     "t": 120.0,
+     "x": 3812.6,
+     "y": 1416.6,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 144.5,
+     "x": 3812.6,
+     "y": 1416.6,
+     "z": 1.44,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 3450,
+     "y": 750,
+     "t": 64.0,
+     "day": "21 JULI • MALAM 3 RAMADHAN 1366 H • 21.00 WIB",
+     "yearFrom": 1945,
+     "yearTo": 1947,
+     "yearT": 64.6,
+     "yearT2": 66.4
+    }
+   ],
+   "maps": [
+    {
+     "which": "ej47",
+     "x": 2550,
+     "y": 580,
+     "s": 0.72,
+     "focusT": 113.0,
+     "focusCountry": "Dutch East Indies",
+     "markers": [
+      {
+       "lon": 112.66,
+       "lat": -7.89,
+       "label": "SINGOSARI, MALANG",
+       "t": 114.2,
+       "dy": -12
+      },
+      {
+       "lon": 112.24,
+       "lat": -7.6,
+       "label": "TEBUIRENG, JOMBANG",
+       "t": 117.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         112.66,
+         -7.89
+        ],
+        [
+         112.24,
+         -7.6
+        ]
+       ],
+       "t": 114.8,
+       "dur": 2.6
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c9_p1",
+     "src": "kh-hasyim-asyari/22_president_sukarno_jenderal_sudirman_archive.jpg",
+     "aspect": 0.693,
+     "w": 480,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 800,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "DIHORMATI PRESIDEN & PANGLIMA",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c9_p2",
+     "src": "kh-hasyim-asyari/23_kh_hasyim_asyari_elder_portrait.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 29.6,
+     "keys": [
+      {
+       "t": 29.6,
+       "x": 2250,
+       "y": 750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TETAP BERSAHAJA & MENGAJAR SANTRI",
+       "t": 30.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c9_p3",
+     "src": "kh-hasyim-asyari/24_jenderal_sudirman_portrait_archive.jpg",
+     "aspect": 0.811,
+     "w": 460,
+     "t0": 77.6,
+     "keys": [
+      {
+       "t": 77.6,
+       "x": 3150,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "UTUSAN JENDERAL SUDIRMAN",
+       "t": 78.4,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c9_p4",
+     "src": "kh-hasyim-asyari/41_c_ramadan_night_rain_tebuireng_porch.jpg",
+     "aspect": 1.4347,
+     "w": 600,
+     "t0": 79.5,
+     "keys": [
+      {
+       "t": 79.5,
+       "x": 3850,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c9_p5",
+     "src": "kh-hasyim-asyari/25_dutch_military_aggression_1947_java.jpg",
+     "aspect": 1.497,
+     "w": 740,
+     "t0": 122.0,
+     "keys": [
+      {
+       "t": 122.0,
+       "x": 5600,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "AGRESI MILITER BELANDA I (1947)",
+       "t": 122.8,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "title": "Chapter 10 - Wafat Subuh 7 Ramadhan 1366 H",
+   "start": 1165.0,
+   "duration": 80.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 37.1,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 37.55,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.2
+    },
+    {
+     "t": 38.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 51.7,
+     "x": 2250,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 52.15,
+     "x": 2850.0,
+     "y": 1250.0,
+     "z": 0.72,
+     "r": 1.2
+    },
+    {
+     "t": 52.6,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 79.5,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.1,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 2250,
+     "y": 750,
+     "t": 37.5,
+     "day": "WAKTU SAHUR • 7 RAMADHAN 1366 H",
+     "yearFrom": 1945,
+     "yearTo": 1947,
+     "yearT": 38.2,
+     "yearT2": 40.0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 2250,
+     "y": 1350,
+     "t": 44.0,
+     "kicker": "BERPULANG PADA USIA",
+     "from": 1,
+     "to": 76,
+     "tRoll": 44.6,
+     "tRoll2": 46.8,
+     "unit": "TAHUN",
+     "sub": "25 JULI 1947 • TEBUIRENG, JOMBANG"
+    }
+   ],
+   "docCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "w": 840,
+     "h": 380,
+     "t": 2.0,
+     "header": "DETIK TERAKHIR • 21 JULI 1947",
+     "lines": [
+      {
+       "text": "\"MASYA ALLAH... MASYA ALLAH...\"",
+       "t": 3.0,
+       "red": true
+      },
+      {
+       "text": "PENDARAHAN OTAK MEMIKUL DERITA BANGSA",
+       "t": 10.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c10_p1",
+     "src": "kh-hasyim-asyari/26_kh_hasyim_asyari_funeral_crowd_tebuireng.jpg",
+     "aspect": 1.5432,
+     "w": 800,
+     "t0": 52.2,
+     "keys": [
+      {
+       "t": 52.2,
+       "x": 3450,
+       "y": 1750,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "DUKA MENDALAM DI BUMI TEBUIRENG",
+       "t": 53.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "title": "Chapter 11 - Epilog & Warisan Abadi Nusantara",
+   "start": 1245.0,
+   "duration": 95.59,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 19.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 19.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.3
+    },
+    {
+     "t": 20.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 47.15,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 47.58,
+     "x": 2850.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 48.0,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 73.15,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 73.58,
+     "x": 4050.0,
+     "y": 1750.0,
+     "z": 0.734,
+     "r": 1.2
+    },
+    {
+     "t": 74.0,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 95.09,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.12,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    62.0
+   ],
+   "prints": [
+    {
+     "id": "c11_p1",
+     "src": "kh-hasyim-asyari/27_makam_kh_hasyim_asyari_tebuireng.jpg",
+     "aspect": 2.0202,
+     "w": 760,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PESAREAN KH. HASYIM ASY'ARI TEBUIRENG",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c11_p2",
+     "src": "kh-hasyim-asyari/28_indonesian_santri_pesantren_heritage.jpg",
+     "aspect": 1.3333,
+     "w": 760,
+     "t0": 19.6,
+     "keys": [
+      {
+       "t": 19.6,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "JUTAAN SANTRI DARI SABANG SAMPAI MERAUKE",
+       "t": 20.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c11_p3",
+     "src": "kh-hasyim-asyari/42_c_glowing_pesantren_lantern_dawn_legacy.jpg",
+     "aspect": 2.0576,
+     "w": 800,
+     "t0": 73.5,
+     "keys": [
+      {
+       "t": 73.5,
+       "x": 4650,
+       "y": 1750,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PELITA ILMU & KEMERDEKAAN ABADI",
+       "t": 74.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3450,
+     "y": 1750,
+     "w": 840,
+     "h": 420,
+     "t": 47.5,
+     "header": "WARISAN ABADI HADRATUSSYAIKH",
+     "lines": [
+      {
+       "text": "1. IKHLAS BERKHIDMAH KEPADA GURU",
+       "t": 48.2
+      },
+      {
+       "text": "2. BERANI MENOLAK KEMUSYRIKAN & PENINDASAN",
+       "t": 52.5
+      },
+      {
+       "text": "3. CINTA TANAH AIR BAGIAN DARI IMAN",
+       "t": 57.5,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "PAHLAWAN NASIONAL",
+      "t": 62.0
+     }
+    }
+   ]
+  }
+ ]
+}

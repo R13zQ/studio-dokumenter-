@@ -1,0 +1,88 @@
+name: Render Documentary Cloud (Gratis)
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Slug proyek video (contoh: kh-abdurrahman-wahid-gusdur)"
+        required: true
+        type: string
+      gdrive_folder:
+        description: "Nama folder di Google Drive 'Anti Gravity Cloud' (kosongkan = sama dengan slug)"
+        required: false
+        default: ""
+        type: string
+      comp_id:
+        description: "Opsional Remotion Composition ID (kosongkan = otomatis)"
+        required: false
+        default: ""
+        type: string
+      target_mib:
+        description: "Batas ukuran MP4 (MiB). Default 18.6 (~19.5 MB) sesuai standar <= 20 MB"
+        required: false
+        default: "18.6"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render-documentary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: "00-setup/engine/package-lock.json"
+
+      - name: Setup Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install system dependencies (ffmpeg, rclone, Chromium libs)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg rclone \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+            libgbm1 libpango-1.0-0 libcairo2
+          sudo apt-get install -y libasound2t64 || sudo apt-get install -y libasound2
+
+      - name: Install Node & Python packages
+        run: |
+          cd 00-setup/engine
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+          cd ../..
+          python -m pip install --no-cache-dir -r 00-setup/tools/cloud/requirements-cloud.txt
+
+      - name: Run Cloud Documentary Render & Sync to Anti Gravity Cloud
+        env:
+          RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
+          GDRIVE_ROOT: "Anti Gravity Cloud"
+        run: |
+          python 00-setup/tools/cloud/run_cloud_job.py \
+            --slug "${{ inputs.slug }}" \
+            --gdrive-folder "${{ inputs.gdrive_folder }}" \
+            --comp-id "${{ inputs.comp_id }}" \
+            --target-mib "${{ inputs.target_mib }}"
+
+      - name: Upload GitHub Action Artifacts (cadangan download dari HP)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: export-${{ inputs.slug }}
+          path: |
+            99-exports/${{ inputs.slug }}.mp4
+            99-exports/${{ inputs.slug }}-voiceover-trimmed.mp3
+            99-exports/${{ inputs.slug }}-credits.txt
+          if-no-files-found: warn
+          retention-days: 30

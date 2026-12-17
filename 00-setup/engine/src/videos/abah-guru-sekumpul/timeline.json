@@ -1,0 +1,1929 @@
+{
+ "duration": 1258.72,
+ "fps": 15,
+ "ev": {
+  "tp_1": {
+   "kind": "type",
+   "t": 0.8,
+   "text": "AR-RAUDHAH SEKUMPUL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_2": {
+   "kind": "type",
+   "t": 1.6,
+   "text": "EDUKASI SEJARAH • SUMBER TERVERIFIKASI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_3": {
+   "kind": "type",
+   "t": 33.2,
+   "text": "ISYARAT MIMPI TAJAM",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_4": {
+   "kind": "type",
+   "t": 35.0,
+   "text": "ANCAMAN NYAWA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_5": {
+   "kind": "type",
+   "t": 46.6,
+   "text": "KH. MUHAMMAD SEMMAN MULIA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_6": {
+   "kind": "type",
+   "t": 48.2,
+   "text": "PAMAN & SAKSI TERPERCAYA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_7": {
+   "kind": "type",
+   "t": 62.0,
+   "text": "TENANG TANPA AMARAH",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_8": {
+   "kind": "type",
+   "t": 3.5,
+   "text": "MARTAPURA • KALIMANTAN SELATAN",
+   "cps": 16
+  },
+  "rl_1": {
+   "kind": "roll",
+   "t": 3.8,
+   "t2": 5.0,
+   "from": 1990,
+   "to": 1997
+  },
+  "tp_9": {
+   "kind": "type",
+   "t": 89.0,
+   "text": "AIR MINUM BERACUN (1997)",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_10": {
+   "kind": "type",
+   "t": 93.5,
+   "text": "ASAP KIMIA PEKAT",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_11": {
+   "kind": "type",
+   "t": 154.2,
+   "text": "SUNGAI MARTAPURA • TUNGGUL IRANG",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_12": {
+   "kind": "type",
+   "t": 171.4,
+   "text": "PENDUDUKAN MILITER JEPANG",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_13": {
+   "kind": "type",
+   "t": 176.0,
+   "text": "KEMISKINAN RAKYAT BANJAR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_14": {
+   "kind": "type",
+   "t": 117.3,
+   "text": "KISAH TERUNGKAP DI MAJELIS",
+   "cps": 16
+  },
+  "rl_2": {
+   "kind": "roll",
+   "t": 117.8,
+   "t2": 119.0,
+   "from": 1997,
+   "to": 1999
+  },
+  "tp_15": {
+   "kind": "type",
+   "t": 145.1,
+   "text": "11 FEBRUARI • 27 MUHARRAM 1361 H",
+   "cps": 16
+  },
+  "rl_3": {
+   "kind": "roll",
+   "t": 145.6,
+   "t2": 147.0,
+   "from": 1900,
+   "to": 1942
+  },
+  "tp_16": {
+   "kind": "type",
+   "t": 101.1,
+   "text": "AMANAT SANG ULAMA (1997)",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_17": {
+   "kind": "type",
+   "t": 101.4,
+   "text": "\"JANGAN DIBALAS...\"",
+   "cps": 28
+  },
+  "tp_18": {
+   "kind": "type",
+   "t": 103.2,
+   "text": "\"DOAKAN SAJA AGAR IA MENDAPAT HIDAYAH\"",
+   "cps": 28
+  },
+  "tp_19": {
+   "kind": "type",
+   "t": 196.2,
+   "text": "SYEKH M. ARSYAD AL-BANJARI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_20": {
+   "kind": "type",
+   "t": 205.0,
+   "text": "DATU KALAMPAYAN • SABILAL MUHTADIN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_21": {
+   "kind": "type",
+   "t": 220.5,
+   "text": "SATU BUNGKUS NASI & SEBUTIR TELUR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_22": {
+   "kind": "type",
+   "t": 284.5,
+   "text": "KHIDMAT MEMBAWA MINYAK TANAH",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_23": {
+   "kind": "type",
+   "t": 287.0,
+   "text": "PELITA GURU NGAJI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_24": {
+   "kind": "type",
+   "t": 305.2,
+   "text": "KITAB TAFSIR JALALAIN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_25": {
+   "kind": "type",
+   "t": 304.3,
+   "text": "KHATAM TAFSIR JALALAIN • USIA 9 TAHUN",
+   "cps": 16
+  },
+  "rl_4": {
+   "kind": "roll",
+   "t": 304.8,
+   "t2": 306.2,
+   "from": 1949,
+   "to": 1951
+  },
+  "tp_26": {
+   "kind": "type",
+   "t": 222.15,
+   "text": "SEBUTIR TELUR KELUARGA H. ABDUL GHANI",
+   "cps": 22
+  },
+  "rl_5": {
+   "kind": "roll",
+   "t": 222.5,
+   "t2": 224.0,
+   "from": 1,
+   "to": 4
+  },
+  "tp_27": {
+   "kind": "type",
+   "t": 295.65,
+   "text": "HAFAL AL-QUR'AN USIA 7 TAHUN (1949)",
+   "cps": 22
+  },
+  "rl_6": {
+   "kind": "roll",
+   "t": 296.0,
+   "t2": 298.0,
+   "from": 1,
+   "to": 30
+  },
+  "tp_28": {
+   "kind": "type",
+   "t": 263.1,
+   "text": "CATATAN MASA KECIL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_29": {
+   "kind": "type",
+   "t": 263.5,
+   "text": "NAMA LAHIR: MUHAMMAD QUSYAIRI",
+   "cps": 28
+  },
+  "tp_30": {
+   "kind": "type",
+   "t": 267.0,
+   "text": "DIGANTI: MUHAMMAD ZAINI",
+   "cps": 28
+  },
+  "tp_31": {
+   "kind": "type",
+   "t": 269.5,
+   "text": "DESA TUNGGUL IRANG, MARTAPURA",
+   "cps": 28
+  },
+  "tp_32": {
+   "kind": "type",
+   "t": 324.0,
+   "text": "DEKADE 1950-AN • BERJALAN KAKI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_33": {
+   "kind": "type",
+   "t": 337.0,
+   "text": "JALAN BECEK & RAWA MARTAPURA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_34": {
+   "kind": "type",
+   "t": 371.4,
+   "text": "PONPES DARUSSALAM MARTAPURA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_35": {
+   "kind": "type",
+   "t": 405.4,
+   "text": "KH. ANANG SYA'RANI ARIF",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_36": {
+   "kind": "type",
+   "t": 408.0,
+   "text": "MUHADDITS KAMPUNG MELAYU",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_37": {
+   "kind": "type",
+   "t": 359.95,
+   "text": "PONDOK PESANTREN DARUSSALAM",
+   "cps": 22
+  },
+  "rl_7": {
+   "kind": "roll",
+   "t": 360.3,
+   "t2": 362.2,
+   "from": 1,
+   "to": 12
+  },
+  "tp_38": {
+   "kind": "type",
+   "t": 457.2,
+   "text": "MENYEBERANGI LAUT JAWA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_39": {
+   "kind": "type",
+   "t": 483.0,
+   "text": "KH. SYARWANI ABDAN (GURU BANGIL)",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_40": {
+   "kind": "type",
+   "t": 501.4,
+   "text": "TANAH SUCI MAKKAH",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_41": {
+   "kind": "type",
+   "t": 537.0,
+   "text": "SIYAHAH & TIRAKAT SEPERTIGA MALAM",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_42": {
+   "kind": "type",
+   "t": 540.0,
+   "text": "DZIKIR TAREKAT SAMMANIYAH",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_43": {
+   "kind": "type",
+   "t": 449.55,
+   "text": "MENINGGALKAN TANAH KELAHIRAN",
+   "cps": 22
+  },
+  "rl_8": {
+   "kind": "roll",
+   "t": 450.0,
+   "t2": 452.0,
+   "from": 1,
+   "to": 23
+  },
+  "tp_44": {
+   "kind": "type",
+   "t": 575.0,
+   "text": "MAJELIS AWAL • KERATON MARTAPURA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_45": {
+   "kind": "type",
+   "t": 607.2,
+   "text": "PENAMBANG INTAN & KAUM DU'AFA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_46": {
+   "kind": "type",
+   "t": 622.0,
+   "text": "HARTA DISALURKAN KE FAKIR MISKIN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_47": {
+   "kind": "type",
+   "t": 652.0,
+   "text": "PEJABAT TINGGI & RAKYAT JELATA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_48": {
+   "kind": "type",
+   "t": 690.5,
+   "text": "MUSHOLA AR-RAUDHAH SEKUMPUL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_49": {
+   "kind": "type",
+   "t": 703.4,
+   "text": "SIMTUDDUROR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_50": {
+   "kind": "type",
+   "t": 706.0,
+   "text": "MAJELIS MAULID & DZIKIR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_51": {
+   "kind": "type",
+   "t": 679.6,
+   "text": "PUSAT PENGAJIAN SEKUMPUL",
+   "cps": 16
+  },
+  "rl_9": {
+   "kind": "roll",
+   "t": 680.0,
+   "t2": 681.6,
+   "from": 1980,
+   "to": 1989
+  },
+  "tp_52": {
+   "kind": "type",
+   "t": 725.2,
+   "text": "UJIAN HASUT & PENGKHIANATAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_53": {
+   "kind": "type",
+   "t": 773.8,
+   "text": "BERITA BOHONG KEMATIAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_54": {
+   "kind": "type",
+   "t": 778.0,
+   "text": "RACUN MAUT 1997",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_55": {
+   "kind": "type",
+   "t": 865.5,
+   "text": "RISALAH MUBARAKAH • KARYA ILMIAH",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_56": {
+   "kind": "type",
+   "t": 870.0,
+   "text": "FONDASI SYARIAT & MAZHAB SYAFI'I",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_57": {
+   "kind": "type",
+   "t": 751.3,
+   "text": "FITNAH & PENYINGKIRAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_58": {
+   "kind": "type",
+   "t": 751.8,
+   "text": "TUDUHAN: MENYEBARKAN ALIRAN SESAT",
+   "cps": 28
+  },
+  "tp_59": {
+   "kind": "type",
+   "t": 753.0,
+   "text": "FITNAH: DUKUN TUKANG SIHIR",
+   "cps": 28
+  },
+  "tp_60": {
+   "kind": "type",
+   "t": 757.5,
+   "text": "DIKELUARKAN DARI BARISAN PENGAJAR",
+   "cps": 28
+  },
+  "tp_61": {
+   "kind": "type",
+   "t": 835.5,
+   "text": "KETEGUHAN PRINSIP SANG GURU",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_62": {
+   "kind": "type",
+   "t": 836.0,
+   "text": "\"JANGAN PERNAH MEMBALAS ORANG YANG MEMFITNAH!\"",
+   "cps": 28
+  },
+  "tp_63": {
+   "kind": "type",
+   "t": 840.5,
+   "text": "\"BIARKAN CACI MAKI BERHENTI DI TELINGA KITA.\"",
+   "cps": 28
+  },
+  "tp_64": {
+   "kind": "type",
+   "t": 846.0,
+   "text": "\"DOAKAN AGAR PINTU HIDAYAH TERBUKA.\"",
+   "cps": 28
+  },
+  "tp_65": {
+   "kind": "type",
+   "t": 886.2,
+   "text": "SUMUR MENGERING • SAWAH RETAK",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_66": {
+   "kind": "type",
+   "t": 927.4,
+   "text": "TANGIS WARGA MEMOHON HUJAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_67": {
+   "kind": "type",
+   "t": 949.6,
+   "text": "POHON PISANG DIGOYANGKAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_68": {
+   "kind": "type",
+   "t": 957.0,
+   "text": "AWAN HITAM & HUJAN LEBAT",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_69": {
+   "kind": "type",
+   "t": 914.7,
+   "text": "KEMARAU PANJANG MARTAPURA",
+   "cps": 16
+  },
+  "rl_10": {
+   "kind": "roll",
+   "t": 915.2,
+   "t2": 916.8,
+   "from": 1975,
+   "to": 1982
+  },
+  "tp_70": {
+   "kind": "type",
+   "t": 981.2,
+   "text": "SAKSI: HJ. SITI RAHMAH & KH. SEMMAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_71": {
+   "kind": "type",
+   "t": 1025.4,
+   "text": "KISAH LISAN MASYHUR JAMAAH PAPUA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_72": {
+   "kind": "type",
+   "t": 1027.0,
+   "text": "TERSEBAR LUAS • NON-DOKUMEN FORMAL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_73": {
+   "kind": "type",
+   "t": 1038.6,
+   "text": "SILATURAHMI PRESIDEN GUS DUR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_74": {
+   "kind": "type",
+   "t": 1055.6,
+   "text": "PESAN SPIRITUAL ABAH GURU",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_75": {
+   "kind": "type",
+   "t": 1056.2,
+   "text": "\"KARAMAH PALING AGUNG DI SISI ALLAH\"",
+   "cps": 28
+  },
+  "tp_76": {
+   "kind": "type",
+   "t": 1059.0,
+   "text": "\"HANYALAH SATU: ISTIQAMAH!\"",
+   "cps": 28
+  },
+  "tp_77": {
+   "kind": "type",
+   "t": 1066.2,
+   "text": "RS MOUNT ELIZABETH SINGAPURA",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_78": {
+   "kind": "type",
+   "t": 1091.4,
+   "text": "RINDU SEKUMPUL DI ATAS RANJANG SAKIT",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_79": {
+   "kind": "type",
+   "t": 1151.2,
+   "text": "BANDARA SYAMSUDIN NOOR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_80": {
+   "kind": "type",
+   "t": 1153.2,
+   "text": "PENANTIAN MALAM PENUH TANGIS",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_81": {
+   "kind": "type",
+   "t": 1137.3,
+   "text": "9 AGUSTUS • 4 RAJAB 1426 H • 20.30 WITA",
+   "cps": 16
+  },
+  "rl_11": {
+   "kind": "roll",
+   "t": 1137.8,
+   "t2": 1139.2,
+   "from": 2000,
+   "to": 2005
+  },
+  "tp_82": {
+   "kind": "type",
+   "t": 1082.15,
+   "text": "PERAWATAN RS MOUNT ELIZABETH SINGAPURA",
+   "cps": 22
+  },
+  "rl_12": {
+   "kind": "roll",
+   "t": 1082.6,
+   "t2": 1084.6,
+   "from": 1,
+   "to": 10
+  },
+  "tp_83": {
+   "kind": "type",
+   "t": 1109.15,
+   "text": "WARISAN AKHLAK TERAKHIR",
+   "cps": 22
+  },
+  "rl_13": {
+   "kind": "roll",
+   "t": 1109.6,
+   "t2": 1111.8,
+   "from": 1,
+   "to": 10
+  },
+  "tp_84": {
+   "kind": "type",
+   "t": 1184.2,
+   "text": "KH. MUHAMMAD ZAINI BIN ABDUL GHANI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_85": {
+   "kind": "type",
+   "t": 1195.8,
+   "text": "AMIN BADALI & AHMAD HAFI BADALI",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_86": {
+   "kind": "type",
+   "t": 1211.4,
+   "text": "KUBAH AR-RAUDHAH SEKUMPUL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_87": {
+   "kind": "type",
+   "t": 1223.8,
+   "text": "HAUL AGUNG 5 RAJAB • JUTAAN UMAT",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_88": {
+   "kind": "type",
+   "t": 1170.5,
+   "text": "RABU SUBUH • 5 RAJAB 1426 H • 05.10 WITA",
+   "cps": 16
+  },
+  "rl_14": {
+   "kind": "roll",
+   "t": 1171.0,
+   "t2": 1172.8,
+   "from": 2000,
+   "to": 2005
+  },
+  "tp_89": {
+   "kind": "type",
+   "t": 1179.95,
+   "text": "PULANG KE RAHMATULLAH",
+   "cps": 22
+  },
+  "rl_15": {
+   "kind": "roll",
+   "t": 1180.4,
+   "t2": 1183.0,
+   "from": 1,
+   "to": 63
+  },
+  "tp_90": {
+   "kind": "type",
+   "t": 1231.1,
+   "text": "WARISAN ABADI ABAH GURU SEKUMPUL",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_91": {
+   "kind": "type",
+   "t": 1232.5,
+   "text": "1. MEMAAFKAN SAAT DIFITNAH",
+   "cps": 28
+  },
+  "tp_92": {
+   "kind": "type",
+   "t": 1237.5,
+   "text": "2. MEMBERI SAAT KELAPARAN",
+   "cps": 28
+  },
+  "tp_93": {
+   "kind": "type",
+   "t": 1243.0,
+   "text": "3. MENCINTAI RASULULLAH HINGGA AKHIR HAYAT",
+   "cps": 28
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 0.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 0.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 3.4,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 13.5,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 14.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 15.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 31.65,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 32.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 32.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 45.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 45.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 46.08,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 47.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 47.08,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 56.65,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 57.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 57.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 88.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 88.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 88.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 93.2,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 94.5,
+   "name": "stamp",
+   "gain": -11
+  },
+  {
+   "t": 94.52,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 100.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 101.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 101.15,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 116.55,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 117.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 144.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 144.5,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 145.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 146.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 153.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 153.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 170.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 170.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 170.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 195.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 195.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 195.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 219.25,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 219.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 219.98,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 221.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 221.08,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 222.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 222.15,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 229.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 263.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 263.15,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 264.45,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 266.2,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 271.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 271.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 283.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 283.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 283.98,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 294.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 295.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 295.65,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 304.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 304.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 304.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 304.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 311.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 311.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 323.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 323.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 323.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 359.2,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 359.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 359.95,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 370.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 370.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 370.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 389.5,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 390.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 391.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 394.0,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 396.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 404.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 404.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 404.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 449.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 449.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 449.55,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 456.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 456.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 456.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 466.6,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 467.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 467.8,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 468.2,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 469.5,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 481.85,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 482.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 482.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 483.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 483.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 486.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 486.5,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 487.5,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 500.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 500.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 500.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 535.45,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 536.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 536.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 557.0,
+   "name": "stamp",
+   "gain": -11
+  },
+  {
+   "t": 557.02,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 574.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 574.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 574.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 580.7,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 581.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 582.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 584.5,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 605.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 606.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 606.48,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 650.5,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 651.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 651.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 678.95,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 679.5,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 689.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 689.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 689.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 702.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 702.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 702.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 705.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 705.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 724.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 724.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 724.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 750.65,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 751.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 751.35,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 755.0,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 756.5,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 759.0,
+   "name": "stamp",
+   "gain": -12
+  },
+  {
+   "t": 772.55,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 773.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 773.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 776.0,
+   "name": "stamp",
+   "gain": -11
+  },
+  {
+   "t": 776.02,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 834.85,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 835.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 835.55,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 864.25,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 864.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 864.98,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 885.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 885.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 885.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 914.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 914.6,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 926.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 926.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 926.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 948.25,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 948.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 948.98,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 961.0,
+   "name": "stamp",
+   "gain": -11
+  },
+  {
+   "t": 961.02,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 980.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 980.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 980.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 982.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 982.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 983.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 983.08,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 1013.45,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1014.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1014.8,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 1015.2,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 1017.15,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1017.5,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 1024.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1024.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1024.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1037.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1037.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1038.08,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1055.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1055.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1055.65,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1063.5,
+   "name": "stamp",
+   "gain": -12
+  },
+  {
+   "t": 1065.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 1065.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1065.58,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1081.5,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1082.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1082.15,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1090.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1090.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1090.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1108.55,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1109.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1109.15,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1112.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1112.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1136.7,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1137.0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1137.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1137.8,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 1139.0,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 1141.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1142.0,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 1150.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1150.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1150.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1152.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1152.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1170.0,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 1170.4,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1179.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1179.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1179.95,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1183.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1183.68,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1194.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1195.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1195.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1210.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1210.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1210.78,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1211.2,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 1211.28,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 1222.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1223.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1223.18,
+   "name": "pin",
+   "gain": -17
+  },
+  {
+   "t": 1227.0,
+   "name": "stamp",
+   "gain": -11
+  },
+  {
+   "t": 1227.02,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 1230.55,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1231.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1231.15,
+   "name": "pin",
+   "gain": -17
+  }
+ ]
+}

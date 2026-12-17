@@ -1,0 +1,1319 @@
+{
+ "fps": 15,
+ "duration": 1131.75,
+ "ev": {
+  "tp_1": {
+   "kind": "type",
+   "t": 0.25,
+   "text": "30 NOVEMBER",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_2": {
+   "kind": "roll",
+   "t": 0.7,
+   "t2": 1.5,
+   "from": 2021,
+   "to": 2026
+  },
+  "tp_3": {
+   "kind": "type",
+   "t": 11.39,
+   "text": "RUTAN MAKO BRIMOB",
+   "cps": 24
+  },
+  "tp_4": {
+   "kind": "type",
+   "t": 12.14,
+   "text": "SURAT 3 HALAMAN",
+   "cps": 24
+  },
+  "tp_5": {
+   "kind": "type",
+   "t": 15.04,
+   "text": "\"BUKAN PENGKHIANAT\"",
+   "cps": 20
+  },
+  "tp_6": {
+   "kind": "type",
+   "t": 19.44,
+   "text": "KELAPA DUA, DEPOK",
+   "cps": 24
+  },
+  "tp_7": {
+   "kind": "type",
+   "t": 21.34,
+   "text": "CASE NO. 2026-LSP",
+   "cps": 24
+  },
+  "tp_8": {
+   "kind": "type",
+   "t": 21.94,
+   "text": "LISTYO SIGIT PRABOWO",
+   "cps": 24
+  },
+  "tp_9": {
+   "kind": "type",
+   "t": 22.84,
+   "text": "KAPOLRI KE-25 (2021-2026)",
+   "cps": 24
+  },
+  "tp_10": {
+   "kind": "type",
+   "t": 97.78,
+   "text": "5 MEI",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_11": {
+   "kind": "roll",
+   "t": 98.18,
+   "t2": 98.98,
+   "from": 1960,
+   "to": 1969
+  },
+  "tp_12": {
+   "kind": "type",
+   "t": 104.03,
+   "text": "AMBON, MALUKU",
+   "cps": 24
+  },
+  "tp_13": {
+   "kind": "type",
+   "t": 109.93,
+   "text": "AKPOL SEMARANG (1991)",
+   "cps": 24
+  },
+  "tp_14": {
+   "kind": "type",
+   "t": 114.53,
+   "text": "PTIK 1998 · SESPIM 2006 · UI 2008",
+   "cps": 26
+  },
+  "tp_15": {
+   "kind": "type",
+   "t": 122.03,
+   "text": "TANGERANG → DUREN SAWIT → TAMBORA",
+   "cps": 26
+  },
+  "tp_16": {
+   "kind": "type",
+   "t": 208.44,
+   "text": "KAPOLRESTA SURAKARTA (2011)",
+   "cps": 24
+  },
+  "tp_17": {
+   "kind": "type",
+   "t": 219.46,
+   "text": "WALI KOTA SOLO",
+   "cps": 24
+  },
+  "tp_18": {
+   "kind": "type",
+   "t": 245.9,
+   "text": "AJUDAN PRESIDEN (2014-2016)",
+   "cps": 24
+  },
+  "tp_19": {
+   "kind": "type",
+   "t": 261.58,
+   "text": "ISTANA MERDEKA, JAKARTA",
+   "cps": 24
+  },
+  "tp_20": {
+   "kind": "type",
+   "t": 308.18,
+   "text": "27 JANUARI",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_21": {
+   "kind": "roll",
+   "t": 308.58,
+   "t2": 309.28,
+   "from": 2016,
+   "to": 2021
+  },
+  "tp_22": {
+   "kind": "type",
+   "t": 289.28,
+   "text": "KAPOLDA BANTEN (2016)",
+   "cps": 24
+  },
+  "tp_23": {
+   "kind": "type",
+   "t": 294.28,
+   "text": "KADIV PROPAM (2018) · KABARESKRIM (2019)",
+   "cps": 26
+  },
+  "tp_24": {
+   "kind": "type",
+   "t": 300.78,
+   "text": "DJOKO TJANDRA & NOVEL BASWEDAN",
+   "cps": 24
+  },
+  "tp_25": {
+   "kind": "type",
+   "t": 355.98,
+   "text": "KAPOLRI KE-25 · USIA 51 TAHUN",
+   "cps": 24
+  },
+  "tp_26": {
+   "kind": "type",
+   "t": 357.88,
+   "text": "MENGGANTIKAN JEND. IDHAM AZIS",
+   "cps": 24
+  },
+  "tp_27": {
+   "kind": "type",
+   "t": 383.68,
+   "text": "1 OKTOBER",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_28": {
+   "kind": "roll",
+   "t": 384.23,
+   "t2": 385.03,
+   "from": 2021,
+   "to": 2026
+  },
+  "tp_29": {
+   "kind": "type",
+   "t": 432.65,
+   "text": "DUGAAN PENYIDIK // DI BALIK LAYAR",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_30": {
+   "kind": "type",
+   "t": 387.83,
+   "text": "KOMJEN SUYUDI ARIO SETO",
+   "cps": 24
+  },
+  "tp_31": {
+   "kind": "type",
+   "t": 389.83,
+   "text": "PURNATUGAS 1 OKTOBER 2026",
+   "cps": 24
+  },
+  "tp_32": {
+   "kind": "type",
+   "t": 482.88,
+   "text": "TARGET 01",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_33": {
+   "kind": "type",
+   "t": 484.18,
+   "text": "TARGET 02",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_34": {
+   "kind": "type",
+   "t": 444.55,
+   "text": "LIMS // 2025 - OKTOBER 2026",
+   "cps": 24
+  },
+  "tp_35": {
+   "kind": "type",
+   "t": 449.55,
+   "text": "TANPA VERIFIKASI & SURAT PENYIDIK",
+   "cps": 24
+  },
+  "tp_36": {
+   "kind": "type",
+   "t": 471.4,
+   "text": "PENYADAPAN ILEGAL",
+   "cps": 24
+  },
+  "tp_37": {
+   "kind": "type",
+   "t": 480.78,
+   "text": "PRESIDEN PRABOWO SUBIANTO",
+   "cps": 24
+  },
+  "tp_38": {
+   "kind": "type",
+   "t": 539.97,
+   "text": "PROSEDUR PENYADAPAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_39": {
+   "kind": "type",
+   "t": 589.16,
+   "text": "PERTENGAHAN OKTOBER 2026",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_40": {
+   "kind": "type",
+   "t": 551.87,
+   "text": "IRJEN SLAMET ULIANDI (KADIV TIK)",
+   "cps": 24
+  },
+  "tp_41": {
+   "kind": "type",
+   "t": 584.66,
+   "text": "IRJEN EKO HADI (DIRTIPIDNARKOBA)",
+   "cps": 24
+  },
+  "tp_42": {
+   "kind": "type",
+   "t": 586.66,
+   "text": "IRJEN AHRIE SONTA (KADIVKUM)",
+   "cps": 24
+  },
+  "tp_43": {
+   "kind": "type",
+   "t": 628.01,
+   "text": "30 OKTOBER",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_44": {
+   "kind": "roll",
+   "t": 628.41,
+   "t2": 629.16,
+   "from": 2025,
+   "to": 2026
+  },
+  "tp_45": {
+   "kind": "type",
+   "t": 632.16,
+   "text": "3-4 NOVEMBER 2026 // PENYIDIKAN",
+   "cps": 24
+  },
+  "tp_46": {
+   "kind": "type",
+   "t": 634.16,
+   "text": "RUTAN MAKO BRIMOB (4 NOV 2026)",
+   "cps": 24
+  },
+  "tp_47": {
+   "kind": "type",
+   "t": 638.16,
+   "text": "MENSESNEG PRASETYO HADI",
+   "cps": 24
+  },
+  "tp_48": {
+   "kind": "type",
+   "t": 640.26,
+   "text": "MENGARAH KE PERBUATAN MAKAR",
+   "cps": 22
+  },
+  "tp_49": {
+   "kind": "type",
+   "t": 712.93,
+   "text": "KLASTER PENYADAPAN → MAKAR",
+   "cps": 22
+  },
+  "rl_50": {
+   "kind": "roll",
+   "t": 713.38,
+   "t2": 734.52,
+   "from": 4,
+   "to": 6
+  },
+  "tp_51": {
+   "kind": "type",
+   "t": 783.16,
+   "text": "PASAL MAKAR // UU NO. 1 TAHUN 2023 (KUHP BARU)",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_52": {
+   "kind": "type",
+   "t": 733.92,
+   "text": "KABARESKRIM KOMJEN ASEP SAFRUDIN",
+   "cps": 24
+  },
+  "tp_53": {
+   "kind": "type",
+   "t": 736.82,
+   "text": "BRIGJEN TEDJO KUSUMO (EKS DENSUS 88)",
+   "cps": 24
+  },
+  "tp_54": {
+   "kind": "type",
+   "t": 765.72,
+   "text": "KOMBES IMAN IMANUDDIN (EKS DIRTIPIDUM PMJ)",
+   "cps": 24
+  },
+  "tp_55": {
+   "kind": "type",
+   "t": 734.92,
+   "text": "RILIS BARESKRIM 23 NOV 2026",
+   "cps": 24
+  },
+  "tp_56": {
+   "kind": "type",
+   "t": 870.51,
+   "text": "BARANG BUKTI SURVEILLANCE",
+   "cps": 22
+  },
+  "rl_57": {
+   "kind": "roll",
+   "t": 870.56,
+   "t2": 871.36,
+   "from": 0,
+   "to": 5
+  },
+  "tp_58": {
+   "kind": "type",
+   "t": 846.64,
+   "text": "PENGGELEDAHAN BOGOR",
+   "cps": 24
+  },
+  "tp_59": {
+   "kind": "type",
+   "t": 849.04,
+   "text": "TERINDIKASI POSKO",
+   "cps": 24
+  },
+  "tp_60": {
+   "kind": "type",
+   "t": 871.76,
+   "text": "5 MOBIL & 9 MOTOR SITAAN",
+   "cps": 24
+  },
+  "tp_61": {
+   "kind": "type",
+   "t": 879.62,
+   "text": "SENJATA API // UJI PUSLABFOR",
+   "cps": 24
+  },
+  "tp_62": {
+   "kind": "type",
+   "t": 882.52,
+   "text": "BRIGJEN SUSATYO PURNOMO CONDRO",
+   "cps": 24
+  },
+  "tp_63": {
+   "kind": "type",
+   "t": 928.34,
+   "text": "29 NOVEMBER",
+   "cps": 16,
+   "ding": true
+  },
+  "rl_64": {
+   "kind": "roll",
+   "t": 928.74,
+   "t2": 929.49,
+   "from": 2024,
+   "to": 2026
+  },
+  "tp_65": {
+   "kind": "type",
+   "t": 973.78,
+   "text": "RENTANG WAKTU DIPERTANYAKAN",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_66": {
+   "kind": "type",
+   "t": 939.66,
+   "text": "HUT KE-62 GOLKAR, SENTUL",
+   "cps": 24
+  },
+  "tp_67": {
+   "kind": "type",
+   "t": 943.26,
+   "text": "MENYINGGUNG ANCAMAN KESELAMATAN",
+   "cps": 24
+  },
+  "tp_68": {
+   "kind": "type",
+   "t": 972.68,
+   "text": "PROSES HUKUM MASIH BERJALAN",
+   "cps": 24
+  },
+  "tp_69": {
+   "kind": "type",
+   "t": 1047.6,
+   "text": "KUTIPAN SURAT // 30 NOV 2026",
+   "cps": 24,
+   "ding": true
+  },
+  "tp_70": {
+   "kind": "type",
+   "t": 1008.77,
+   "text": "SIDANG KKEP IN ABSENTIA (30 NOV 2026)",
+   "cps": 24
+  },
+  "tp_71": {
+   "kind": "type",
+   "t": 1040.0,
+   "text": "HILANG STATUS, PANGKAT & PENSIUN",
+   "cps": 24
+  },
+  "tp_72": {
+   "kind": "type",
+   "t": 1042.9,
+   "text": "BRIGJEN TRUNOYUDO: SURAT VALID",
+   "cps": 24
+  },
+  "tp_73": {
+   "kind": "type",
+   "t": 1046.7,
+   "text": "DITULIS DARI RUTAN MAKO BRIMOB",
+   "cps": 24
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -27,
+   "loop": true
+  },
+  {
+   "t": 1.5,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 10.99,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 11.22,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 15.24,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 18.99,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 19.22,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 20.99,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 21.22,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 24.24,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 10.76,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 18.76,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 20.76,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 97.43,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 98.98,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 102.13,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 102.53,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 103.48,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 103.71,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 109.48,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 109.71,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 121.48,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 121.71,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 121.93,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 101.99,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 109.27,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 121.25,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 199.94,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 200.64,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 201.04,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 205.04,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 210.04,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 207.99,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 208.22,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 219.01,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 219.24,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 245.45,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 245.68,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 261.13,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 261.36,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 219.86,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 207.88,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 245.22,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 261.0,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 288.18,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 309.28,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 288.63,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 288.86,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 300.23,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 300.46,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 355.43,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 355.66,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 357.43,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 357.66,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 300.58,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 300.0,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 308.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 355.32,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 383.33,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 385.03,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 432.5,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 387.38,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 387.61,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 389.38,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 389.61,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 387.15,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 432.61,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 443.45,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 482.73,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 484.03,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 443.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 444.13,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 470.85,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 471.08,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 472.1,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 480.23,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 480.46,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 483.28,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 484.58,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 492.56,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 470.62,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 480.02,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 539.47,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 539.82,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 544.07,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 589.01,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 591.86,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 592.56,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 594.56,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 551.52,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 551.75,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 584.31,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 584.54,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 586.31,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 586.54,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 584.96,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 586.96,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 551.01,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 588.98,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 627.66,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 629.16,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 631.71,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 631.94,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 633.71,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 633.94,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 637.71,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 637.94,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 642.26,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 631.38,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 633.48,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 637.48,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 712.48,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 712.73,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 783.01,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 789.26,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 733.47,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 733.7,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 736.47,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 736.7,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 765.37,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 765.6,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 734.47,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 734.7,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 736.92,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 765.82,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 733.16,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 782.9,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 830.97,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 870.31,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 831.57,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 832.07,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 833.57,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 845.64,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 846.19,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 846.42,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 848.59,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 848.82,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 871.01,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 871.24,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 879.07,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 879.3,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 882.07,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 882.3,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 846.84,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 849.14,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 885.12,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 870.2,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 878.76,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 927.99,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 929.49,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 973.63,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 939.21,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 939.44,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 972.13,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 972.36,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 938.98,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 971.92,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1007.67,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1047.45,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1008.02,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1008.25,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1039.45,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1039.68,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1042.45,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1042.68,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1045.95,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1046.18,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1012.57,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 1039.14,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1045.74,
+   "name": "whip",
+   "gain": -17
+  }
+ ]
+}

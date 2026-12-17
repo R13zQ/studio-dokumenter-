@@ -1,0 +1,3664 @@
+{
+ "duration": 1235.0,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Pembukaan / Disclaimer",
+   "start": 0.0,
+   "duration": 9.5,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 8.46,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 9.5,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.06,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_1_1",
+     "src": "muallim-kh-syafii-hadzami/prints/01_muallim_syafii_hadzami_portrait.jpg",
+     "aspect": 2.0,
+     "w": 860,
+     "keys": [
+      {
+       "t": 2.6,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 9.5,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 2.6,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "MUALLIM KH. M. SYAFI'I HADZAMI",
+       "t": 2.95,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "EDUKASI & SEJARAH",
+       "t": 3.4,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [],
+   "stamps": []
+  },
+  {
+   "chapter": 2,
+   "title": "1. Prolog: The Hook",
+   "start": 9.5,
+   "duration": 128.57,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 27.68,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 33.03,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 59.71,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 65.06,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 91.74,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 97.09,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 123.77,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 128.57,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "hijaz",
+     "x": 3850,
+     "y": 2150,
+     "s": 0.44,
+     "rot": -0.8,
+     "focusT": 4.0,
+     "focusCountry": "Saudi Arabia",
+     "markers": [
+      {
+       "lon": 39.82,
+       "lat": 21.42,
+       "label": "MAKKAH",
+       "t": 6.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_2_1",
+     "src": "muallim-kh-syafii-hadzami/prints/33_c_majelis_ulama_jakarta_silence.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "MAJELIS ULAMA JAKARTA",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_2_2",
+     "src": "muallim-kh-syafii-hadzami/prints/02_syekh_yasin_alfadani_portrait.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 32.48,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 44.48,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 32.48,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "SYEKH YASIN AL-FADANI",
+       "t": 32.83,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "MUSNID AD-DUNYA",
+       "t": 33.28,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_2_3",
+     "src": "muallim-kh-syafii-hadzami/prints/04_masjid_jakarta_majelis_ilmu.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 64.51,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 76.51,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 64.51,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MAJELIS SANAD HADIS",
+       "t": 64.86,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_2_4",
+     "src": "muallim-kh-syafii-hadzami/prints/03_kitab_taudhihul_adillah_cover.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 96.54,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 108.54,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 96.54,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "KITAB TAUDHIHUL ADILLAH",
+       "t": 96.89,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 32.78,
+     "fromPrint": "p_2_1",
+     "toPrint": "p_2_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 64.81,
+     "fromPrint": "p_2_2",
+     "toPrint": "p_2_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 96.84,
+     "fromPrint": "p_2_3",
+     "toPrint": "p_2_4"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "MUSNID AD-DUNYA",
+     "t": 92.57039999999999,
+     "x": 3850,
+     "y": 1520,
+     "rot": -7,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "2. Akar Nasab & Masa Kecil",
+   "start": 138.07,
+   "duration": 192.08,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 23.72,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 28.38,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 51.1,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 55.75,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 78.47,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 83.13,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 105.85,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 110.5,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.51
+    },
+    {
+     "t": 133.22,
+     "x": 2166,
+     "y": 2242,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 137.88,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.48
+    },
+    {
+     "t": 160.6,
+     "x": 3366,
+     "y": 2312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 165.25,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.42
+    },
+    {
+     "t": 187.97,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 192.08,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 1.2,
+     "day": "RAWA BELONG, BATAVIA",
+     "yearFrom": 1925,
+     "yearTo": 1931,
+     "yearT": 1.6,
+     "yearT2": 3.0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3400,
+     "y": 2100,
+     "t": 142.13920000000002,
+     "kicker": "KHATAM AL-QUR'AN",
+     "from": 1,
+     "to": 9,
+     "tRoll": 147.9016,
+     "tRoll2": 161.34720000000002,
+     "unit": "TAHUN",
+     "sub": "MUSHOLA RAUDHATUSSOLIHIN",
+     "stamp": {
+      "text": "KHATAM",
+      "t": 167.1096
+     }
+    }
+   ],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "sumsel",
+     "x": 3950,
+     "y": 2200,
+     "s": 0.44,
+     "rot": 0.6,
+     "focusT": 48.02,
+     "focusCountry": "Dutch East Indies",
+     "markers": [
+      {
+       "lon": 104.74,
+       "lat": -2.99,
+       "label": "SUMSEL",
+       "t": 51.86160000000001
+      },
+      {
+       "lon": 106.82,
+       "lat": -6.2,
+       "label": "BATAVIA",
+       "t": 57.624
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         104.74,
+         -2.99
+        ],
+        [
+         106.82,
+         -6.2
+        ]
+       ],
+       "t": 53.78240000000001,
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_3_1",
+     "src": "muallim-kh-syafii-hadzami/prints/05_batavia_colonial_1930s_archive.jpg",
+     "aspect": 1.4025,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "BATAVIA, 31 JANUARI 1931",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "RAWA BELONG",
+       "t": 1.25,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_3_2",
+     "src": "muallim-kh-syafii-hadzami/prints/34_c_rawabelong_kampung_1931_night.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 27.83,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 39.83,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 27.83,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "RUMAH KAYU RAWA BELONG",
+       "t": 28.18,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_3_3",
+     "src": "muallim-kh-syafii-hadzami/prints/06_dokar_bendi_batavia_archive.jpg",
+     "aspect": 1.4451,
+     "w": 860,
+     "keys": [
+      {
+       "t": 55.2,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 67.2,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 55.2,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MUHAMMAD SALEH RAIDI",
+       "t": 55.55,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PENARIK DOKAR",
+       "t": 56.0,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_3_4",
+     "src": "muallim-kh-syafii-hadzami/prints/07_pecenongan_old_jakarta_archive.jpg",
+     "aspect": 1.7331,
+     "w": 860,
+     "keys": [
+      {
+       "t": 82.58,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 94.58,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 82.58,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "PECENONGAN, 1933",
+       "t": 82.93,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KIAI HUSIN",
+       "t": 83.38,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_3_5",
+     "src": "muallim-kh-syafii-hadzami/prints/35_c_pecenongan_alley_before_dawn.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 109.95,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.7
+      },
+      {
+       "t": 121.95,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.19
+      }
+     ],
+     "t0": 109.95,
+     "from": [
+      85,
+      -90,
+      5.1
+     ],
+     "labels": [
+      {
+       "text": "SEBELUM SUBUH",
+       "t": 110.3,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_3_6",
+     "src": "muallim-kh-syafii-hadzami/prints/08_mushola_raudhatus_sholihin_pecenongan.jpg",
+     "aspect": 1.5198,
+     "w": 860,
+     "keys": [
+      {
+       "t": 137.33,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.6
+      },
+      {
+       "t": 149.33,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.1199999999999999
+      }
+     ],
+     "t0": 137.33,
+     "from": [
+      -85,
+      -90,
+      -4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "MUSHOLA RAUDHATUSSOLIHIN",
+       "t": 137.68,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_3_7",
+     "src": "muallim-kh-syafii-hadzami/prints/36_c_old_mushola_quran_dawn.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 164.7,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.4
+      },
+      {
+       "t": 176.7,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 0.9799999999999999
+      }
+     ],
+     "t0": 164.7,
+     "from": [
+      85,
+      -90,
+      4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "KHATAM USIA 9 TAHUN",
+       "t": 165.05,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 28.13,
+     "fromPrint": "p_3_1",
+     "toPrint": "p_3_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 55.5,
+     "fromPrint": "p_3_2",
+     "toPrint": "p_3_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 82.88,
+     "fromPrint": "p_3_3",
+     "toPrint": "p_3_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 110.25,
+     "fromPrint": "p_3_4",
+     "toPrint": "p_3_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 137.63,
+     "fromPrint": "p_3_5",
+     "toPrint": "p_3_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 165.0,
+     "fromPrint": "p_3_6",
+     "toPrint": "p_3_7"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 4,
+   "title": "3. Perjuangan Menuntut Ilmu & Tirakat",
+   "start": 330.15,
+   "duration": 241.82,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 19.1,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 22.94,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 41.04,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 44.89,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 62.99,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 66.83,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 84.93,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 88.77,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.51
+    },
+    {
+     "t": 106.87,
+     "x": 2166,
+     "y": 2242,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 110.71,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.48
+    },
+    {
+     "t": 128.81,
+     "x": 3366,
+     "y": 2312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 132.66,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.42
+    },
+    {
+     "t": 150.76,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 154.6,
+     "x": 1650,
+     "y": 1470,
+     "z": 0.98,
+     "r": -0.6
+    },
+    {
+     "t": 172.7,
+     "x": 1666,
+     "y": 1462,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 176.54,
+     "x": 3010,
+     "y": 1400,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 194.64,
+     "x": 3026,
+     "y": 1392,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 198.48,
+     "x": 3590,
+     "y": 1540,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 216.58,
+     "x": 3606,
+     "y": 1532,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 220.43,
+     "x": 4850,
+     "y": 1440,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 238.53,
+     "x": 4866,
+     "y": 1432,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 241.82,
+     "x": 4866,
+     "y": 1432,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 120.91,
+     "day": "RRI JAKARTA",
+     "yearFrom": 1950,
+     "yearTo": 1956,
+     "yearT": 125.7464,
+     "yearT2": 135.41920000000002
+    }
+   ],
+   "numCards": [],
+   "docCards": [],
+   "maps": [
+    {
+     "which": "batavia",
+     "x": 2250,
+     "y": 2250,
+     "s": 0.45,
+     "rot": -0.6,
+     "focusT": 4.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 106.82,
+       "lat": -6.16,
+       "label": "PECENONGAN",
+       "t": 6.0
+      },
+      {
+       "lon": 106.85,
+       "lat": -6.16,
+       "label": "KEMAYORAN",
+       "t": 10.0
+      },
+      {
+       "lon": 106.83,
+       "lat": -6.19,
+       "label": "MENTENG",
+       "t": 14.0
+      },
+      {
+       "lon": 106.84,
+       "lat": -6.17,
+       "label": "BUNGUR",
+       "t": 18.0
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.82,
+         -6.16
+        ],
+        [
+         106.85,
+         -6.16
+        ],
+        [
+         106.83,
+         -6.19
+        ],
+        [
+         106.84,
+         -6.17
+        ]
+       ],
+       "t": 8.0,
+       "dur": 8.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_4_1",
+     "src": "muallim-kh-syafii-hadzami/prints/37_c_dusty_batavia_road_sandals.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "BERJALAN KAKI PULUHAN KM",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_2",
+     "src": "muallim-kh-syafii-hadzami/prints/11_masjid_kemayoran_jakarta_old.jpg",
+     "aspect": 1.7123,
+     "w": 860,
+     "keys": [
+      {
+       "t": 22.39,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 34.39,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 22.39,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "KEMAYORAN, KH. SA'IDAN",
+       "t": 22.74,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "5 TAHUN",
+       "t": 23.19,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_4_3",
+     "src": "muallim-kh-syafii-hadzami/prints/09_kitab_mulhatul_irab_arab.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 44.34,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 56.34,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 44.34,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "MULHATUL I'RAB & FIQIH",
+       "t": 44.69,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_4",
+     "src": "muallim-kh-syafii-hadzami/prints/10_silat_betawi_tradisional.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 66.28,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 78.28,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 66.28,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "SILAT TRADISIONAL BETAWI",
+       "t": 66.63,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_5",
+     "src": "muallim-kh-syafii-hadzami/prints/15_masjid_luar_batang_pekojan_jakarta.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 88.22,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.7
+      },
+      {
+       "t": 100.22,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.19
+      }
+     ],
+     "t0": 88.22,
+     "from": [
+      85,
+      -90,
+      5.1
+     ],
+     "labels": [
+      {
+       "text": "PEKOJAN, MENTENG, GONDANGDIA",
+       "t": 88.57,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_6",
+     "src": "muallim-kh-syafii-hadzami/prints/12_kitab_ihya_ulumiddin_bujairimi.jpg",
+     "aspect": 0.589,
+     "w": 680,
+     "keys": [
+      {
+       "t": 110.16,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.6
+      },
+      {
+       "t": 122.16,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.1199999999999999
+      }
+     ],
+     "t0": 110.16,
+     "from": [
+      -85,
+      -90,
+      -4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "BUJAIRIMI & IHYA ULUMIDDIN",
+       "t": 110.51,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_7",
+     "src": "muallim-kh-syafii-hadzami/prints/13_rri_jakarta_building_archive.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 132.11,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.4
+      },
+      {
+       "t": 144.11,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 0.9799999999999999
+      }
+     ],
+     "t0": 132.11,
+     "from": [
+      85,
+      -90,
+      4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "RRI JAKARTA, 1956",
+       "t": 132.46,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TRANSKRIPSI",
+       "t": 132.91,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_4_8",
+     "src": "muallim-kh-syafii-hadzami/prints/38_c_radio_transcription_desk_1956.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 154.05,
+       "x": 1650,
+       "y": 1470,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 166.05,
+       "x": 1662,
+       "y": 1462,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 154.05,
+     "from": [
+      -85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "KERJA & TIRAKAT ILMU",
+       "t": 154.4,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_9",
+     "src": "muallim-kh-syafii-hadzami/prints/14_habib_ali_bungur_portrait.jpg",
+     "aspect": 0.722,
+     "w": 680,
+     "keys": [
+      {
+       "t": 175.99,
+       "x": 3010,
+       "y": 1400,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 187.99,
+       "x": 3022,
+       "y": 1392,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 175.99,
+     "from": [
+      85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "HABIB ALI BUNGUR",
+       "t": 176.34,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1958-1976",
+       "t": 176.79,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_4_10",
+     "src": "muallim-kh-syafii-hadzami/prints/39_c_bungur_morning_kitab_study.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 197.93,
+       "x": 3590,
+       "y": 1540,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 209.93,
+       "x": 3602,
+       "y": 1532,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 197.93,
+     "from": [
+      -85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SOROGAN SUBUH & NGAJI DIAM",
+       "t": 198.28,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_4_11",
+     "src": "muallim-kh-syafii-hadzami/prints/40_c_midnight_oil_lamp_kitab_kuning.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 219.88,
+       "x": 4850,
+       "y": 1440,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 231.88,
+       "x": 4862,
+       "y": 1432,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 219.88,
+     "from": [
+      85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "GELAR HADZAMI",
+       "t": 220.23,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "< 30 TAHUN",
+       "t": 220.68,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 22.69,
+     "fromPrint": "p_4_1",
+     "toPrint": "p_4_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 44.64,
+     "fromPrint": "p_4_2",
+     "toPrint": "p_4_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 66.58,
+     "fromPrint": "p_4_3",
+     "toPrint": "p_4_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 88.52,
+     "fromPrint": "p_4_4",
+     "toPrint": "p_4_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 110.46,
+     "fromPrint": "p_4_5",
+     "toPrint": "p_4_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 132.41,
+     "fromPrint": "p_4_6",
+     "toPrint": "p_4_7"
+    },
+    {
+     "a": [
+      4450,
+      2240
+     ],
+     "b": [
+      1650,
+      1470
+     ],
+     "t": 154.35,
+     "fromPrint": "p_4_7",
+     "toPrint": "p_4_8"
+    },
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      3010,
+      1400
+     ],
+     "t": 176.29,
+     "fromPrint": "p_4_8",
+     "toPrint": "p_4_9"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3590,
+      1540
+     ],
+     "t": 198.23,
+     "fromPrint": "p_4_9",
+     "toPrint": "p_4_10"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1440
+     ],
+     "t": 220.18,
+     "fromPrint": "p_4_10",
+     "toPrint": "p_4_11"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "GELAR HADZAMI",
+     "t": 212.8016,
+     "x": 4450,
+     "y": 2440,
+     "rot": -8,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "4. Medan Dakwah & Perlawanan",
+   "start": 571.97,
+   "duration": 277.66,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 24.01,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 28.72,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 51.73,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 56.44,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 79.45,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 84.16,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 107.17,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 111.88,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.51
+    },
+    {
+     "t": 134.89,
+     "x": 2166,
+     "y": 2242,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 139.61,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.48
+    },
+    {
+     "t": 162.62,
+     "x": 3366,
+     "y": 2312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 167.33,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.42
+    },
+    {
+     "t": 190.34,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 195.05,
+     "x": 1650,
+     "y": 1470,
+     "z": 0.98,
+     "r": -0.6
+    },
+    {
+     "t": 218.06,
+     "x": 1666,
+     "y": 1462,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 222.77,
+     "x": 3010,
+     "y": 1400,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 245.78,
+     "x": 3026,
+     "y": 1392,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 250.49,
+     "x": 3590,
+     "y": 1540,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 273.5,
+     "x": 3606,
+     "y": 1532,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 277.66,
+     "x": 3606,
+     "y": 1532,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [
+    {
+     "x": 2150,
+     "y": 2150,
+     "t": 38.872400000000006,
+     "kicker": "SEANTERO JAKARTA",
+     "from": 1,
+     "to": 36,
+     "tRoll": 47.202200000000005,
+     "tRoll2": 69.415,
+     "unit": "MAJELIS",
+     "sub": "DAKWAH LINTAS LAPISAN"
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3850,
+     "y": 2100,
+     "t": 127.72360000000002,
+     "header": "PRINSIP FATWA",
+     "lines": [
+      {
+       "text": "MELUNAKKAN BATAS SYARIAT",
+       "t": 136.0534,
+       "strikeAt": 149.93640000000002
+      },
+      {
+       "text": "FATWA BUKAN BARANG DAGANGAN",
+       "t": 158.2662,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "TEGUH DALIL",
+      "t": 172.1492
+     }
+    }
+   ],
+   "maps": [
+    {
+     "which": "malay",
+     "x": 4600,
+     "y": 2250,
+     "s": 0.44,
+     "rot": 0.5,
+     "focusT": 233.23440000000002,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 106.82,
+       "lat": -6.2,
+       "label": "JAKARTA",
+       "t": 238.78760000000003
+      },
+      {
+       "lon": 101.68,
+       "lat": 3.13,
+       "label": "MALAYSIA",
+       "t": 249.89400000000003
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.82,
+         -6.2
+        ],
+        [
+         103.82,
+         1.35
+        ],
+        [
+         101.68,
+         3.13
+        ]
+       ],
+       "t": 241.56420000000003,
+       "dur": 3.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p_5_1",
+     "src": "muallim-kh-syafii-hadzami/prints/41_c_village_surau_bambu_dakwah.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "SURAU BAMBU HINGGA MASJID",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "36 MAJELIS",
+       "t": 1.25,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_5_2",
+     "src": "muallim-kh-syafii-hadzami/prints/16_pesantren_arraudhah_kebayoran_lama.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 28.17,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 40.17,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 28.17,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "MERANGKUL MASYARAKAT",
+       "t": 28.52,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_3",
+     "src": "muallim-kh-syafii-hadzami/prints/18_jakarta_1970s_street_archive.jpg",
+     "aspect": 1.6639,
+     "w": 860,
+     "keys": [
+      {
+       "t": 55.89,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 67.89,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 55.89,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "JAKARTA ERA ORDE BARU",
+       "t": 56.24,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_4",
+     "src": "muallim-kh-syafii-hadzami/prints/19_gedung_mui_jakarta_archive.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 83.61,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 95.61,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 83.61,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "KETUA UMUM MUI DKI JAKARTA",
+       "t": 83.96,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "2 PERIODE",
+       "t": 84.41,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_5_5",
+     "src": "muallim-kh-syafii-hadzami/prints/17_muallim_syafii_hadzami_ceramah.jpg",
+     "aspect": 1.4925,
+     "w": 860,
+     "keys": [
+      {
+       "t": 111.33,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.7
+      },
+      {
+       "t": 123.33,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.19
+      }
+     ],
+     "t0": 111.33,
+     "from": [
+      85,
+      -90,
+      5.1
+     ],
+     "labels": [
+      {
+       "text": "FATWA BUKAN DAGANGAN",
+       "t": 111.68,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TEGAS",
+       "t": 112.13,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_5_6",
+     "src": "muallim-kh-syafii-hadzami/prints/22_kitab_qiyas_hujjah_syariah.jpg",
+     "aspect": 0.75,
+     "w": 680,
+     "keys": [
+      {
+       "t": 139.06,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.6
+      },
+      {
+       "t": 151.06,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.1199999999999999
+      }
+     ],
+     "t0": 139.06,
+     "from": [
+      -85,
+      -90,
+      -4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "QIYAS HUJJAH SYARIAH (1969)",
+       "t": 139.41,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_7",
+     "src": "muallim-kh-syafii-hadzami/prints/43_c_fountain_pen_manuscript_taudhihul.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 166.78,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.4
+      },
+      {
+       "t": 178.78,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 0.9799999999999999
+      }
+     ],
+     "t0": 166.78,
+     "from": [
+      85,
+      -90,
+      4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "KARYA ILMIAH ABADI",
+       "t": 167.13,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_8",
+     "src": "muallim-kh-syafii-hadzami/prints/20_radio_cendrawasih_vintage_broadcast.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 194.5,
+       "x": 1650,
+       "y": 1470,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 206.5,
+       "x": 1662,
+       "y": 1462,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 194.5,
+     "from": [
+      -85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "RADIO CENDRAWASIH",
+       "t": 194.85,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1970-AN",
+       "t": 195.3,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_5_9",
+     "src": "muallim-kh-syafii-hadzami/prints/42_c_vintage_radio_microphone_1970s.jpg",
+     "aspect": 0.654,
+     "w": 680,
+     "keys": [
+      {
+       "t": 222.22,
+       "x": 3010,
+       "y": 1400,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 234.22,
+       "x": 3022,
+       "y": 1392,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 222.22,
+     "from": [
+      85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "TANYA JAWAB UDARA",
+       "t": 222.57,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_5_10",
+     "src": "muallim-kh-syafii-hadzami/prints/21_kitab_taudhihul_adillah_juz_pages.jpg",
+     "aspect": 1.0,
+     "w": 680,
+     "keys": [
+      {
+       "t": 249.94,
+       "x": 3590,
+       "y": 1540,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 261.94,
+       "x": 3602,
+       "y": 1532,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 249.94,
+     "from": [
+      -85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "TAUDHIHUL ADILLAH 6-7 JILID",
+       "t": 250.29,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 28.47,
+     "fromPrint": "p_5_1",
+     "toPrint": "p_5_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 56.19,
+     "fromPrint": "p_5_2",
+     "toPrint": "p_5_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 83.91,
+     "fromPrint": "p_5_3",
+     "toPrint": "p_5_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 111.63,
+     "fromPrint": "p_5_4",
+     "toPrint": "p_5_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 139.36,
+     "fromPrint": "p_5_5",
+     "toPrint": "p_5_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 167.08,
+     "fromPrint": "p_5_6",
+     "toPrint": "p_5_7"
+    },
+    {
+     "a": [
+      4450,
+      2240
+     ],
+     "b": [
+      1650,
+      1470
+     ],
+     "t": 194.8,
+     "fromPrint": "p_5_7",
+     "toPrint": "p_5_8"
+    },
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      3010,
+      1400
+     ],
+     "t": 222.52,
+     "fromPrint": "p_5_8",
+     "toPrint": "p_5_9"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3590,
+      1540
+     ],
+     "t": 250.24,
+     "fromPrint": "p_5_9",
+     "toPrint": "p_5_10"
+    }
+   ],
+   "stamps": []
+  },
+  {
+   "chapter": 6,
+   "title": "5. Kisah-Kisah di Luar Nalar / Karamah",
+   "start": 849.63,
+   "duration": 205.42,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 22.23,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 26.62,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 47.85,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 52.24,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 73.47,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 77.86,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 99.09,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 103.49,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.51
+    },
+    {
+     "t": 124.72,
+     "x": 2166,
+     "y": 2242,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 129.11,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.48
+    },
+    {
+     "t": 150.34,
+     "x": 3366,
+     "y": 2312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 154.73,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.42
+    },
+    {
+     "t": 175.96,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 180.35,
+     "x": 1650,
+     "y": 1470,
+     "z": 0.98,
+     "r": -0.6
+    },
+    {
+     "t": 201.58,
+     "x": 1666,
+     "y": 1462,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 205.42,
+     "x": 1666,
+     "y": 1462,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [],
+   "numCards": [],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_6_1",
+     "src": "muallim-kh-syafii-hadzami/prints/26_masjid_al_azhar_kebayoran_jakarta.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "KESAKSIAN HABIB ALI BUNGUR",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_6_2",
+     "src": "muallim-kh-syafii-hadzami/prints/23_kh_saifuddin_amsir_portrait.jpg",
+     "aspect": 1.4948,
+     "w": 860,
+     "keys": [
+      {
+       "t": 26.07,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 38.07,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 26.07,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "ABUYA KH. SAIFUDDIN AMSIR",
+       "t": 26.42,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "MURID UTAMA",
+       "t": 26.87,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_3",
+     "src": "muallim-kh-syafii-hadzami/prints/24_kh_mahfudz_asirun_al_itqon.jpg",
+     "aspect": 1.5723,
+     "w": 860,
+     "keys": [
+      {
+       "t": 51.69,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 63.69,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 51.69,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "KH. MAHFUDZ ASIRUN",
+       "t": 52.04,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "AL-ITQON",
+       "t": 52.49,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_4",
+     "src": "muallim-kh-syafii-hadzami/prints/47_kh_ahmad_sofwan_nidzomi_pondok_pinang.jpg",
+     "aspect": 1.5015,
+     "w": 860,
+     "keys": [
+      {
+       "t": 77.31,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 89.31,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 77.31,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "KH. AHMAD SOFWAN NIDZOMI",
+       "t": 77.66,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PONDOK PINANG",
+       "t": 78.11,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_5",
+     "src": "muallim-kh-syafii-hadzami/prints/48_kh_bunyamin_muhammad_kebon_jeruk.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 102.94,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.7
+      },
+      {
+       "t": 114.94,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.19
+      }
+     ],
+     "t0": 102.94,
+     "from": [
+      85,
+      -90,
+      5.1
+     ],
+     "labels": [
+      {
+       "text": "KH. BUNYAMIN MUHAMMAD",
+       "t": 103.29,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KEBON JERUK",
+       "t": 103.74,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_6",
+     "src": "muallim-kh-syafii-hadzami/prints/27_kitab_fiqih_empat_mazhab.jpg",
+     "aspect": 0.931,
+     "w": 680,
+     "keys": [
+      {
+       "t": 128.56,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.6
+      },
+      {
+       "t": 140.56,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.1199999999999999
+      }
+     ],
+     "t0": 128.56,
+     "from": [
+      -85,
+      -90,
+      -4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "FATH ILMI LINTAS 4 MAZHAB",
+       "t": 128.91,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_6_7",
+     "src": "muallim-kh-syafii-hadzami/prints/25_buku_sumur_yang_tak_pernah_kering.jpg",
+     "aspect": 0.75,
+     "w": 680,
+     "keys": [
+      {
+       "t": 154.18,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.4
+      },
+      {
+       "t": 166.18,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 0.9799999999999999
+      }
+     ],
+     "t0": 154.18,
+     "from": [
+      85,
+      -90,
+      4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SUMUR TAK PERNAH KERING",
+       "t": 154.53,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "1999",
+       "t": 154.98,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_6_8",
+     "src": "muallim-kh-syafii-hadzami/prints/44_c_endless_well_lantern_symbol.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 179.8,
+       "x": 1650,
+       "y": 1470,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 191.8,
+       "x": 1662,
+       "y": 1462,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 179.8,
+     "from": [
+      -85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "KEIKHLASAN & PERTOLONGAN ALLAH",
+       "t": 180.15,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 26.37,
+     "fromPrint": "p_6_1",
+     "toPrint": "p_6_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 51.99,
+     "fromPrint": "p_6_2",
+     "toPrint": "p_6_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 77.61,
+     "fromPrint": "p_6_3",
+     "toPrint": "p_6_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 103.24,
+     "fromPrint": "p_6_4",
+     "toPrint": "p_6_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 128.86,
+     "fromPrint": "p_6_5",
+     "toPrint": "p_6_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 154.48,
+     "fromPrint": "p_6_6",
+     "toPrint": "p_6_7"
+    },
+    {
+     "a": [
+      4450,
+      2240
+     ],
+     "b": [
+      1650,
+      1470
+     ],
+     "t": 180.1,
+     "fromPrint": "p_6_7",
+     "toPrint": "p_6_8"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "SUMUR ILMU",
+     "t": 147.90239999999997,
+     "x": 3850,
+     "y": 1520,
+     "rot": -7,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "6. Epilog: Detik-Detik Wafat & Warisan Abadi",
+   "start": 1055.05,
+   "duration": 179.95,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1650,
+     "y": 1250,
+     "z": 0.96,
+     "r": -0.5
+    },
+    {
+     "t": 22.25,
+     "x": 1664,
+     "y": 1242,
+     "z": 1.04,
+     "r": 0.0
+    },
+    {
+     "t": 26.64,
+     "x": 2750,
+     "y": 1180,
+     "z": 0.98,
+     "r": 0.44999999999999996
+    },
+    {
+     "t": 47.89,
+     "x": 2766,
+     "y": 1172,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 52.29,
+     "x": 3850,
+     "y": 1320,
+     "z": 0.98,
+     "r": -0.42
+    },
+    {
+     "t": 73.54,
+     "x": 3866,
+     "y": 1312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 77.93,
+     "x": 4850,
+     "y": 1220,
+     "z": 0.98,
+     "r": 0.57
+    },
+    {
+     "t": 99.18,
+     "x": 4866,
+     "y": 1212,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 103.57,
+     "x": 2150,
+     "y": 2250,
+     "z": 0.98,
+     "r": 0.51
+    },
+    {
+     "t": 124.82,
+     "x": 2166,
+     "y": 2242,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 129.21,
+     "x": 3350,
+     "y": 2320,
+     "z": 0.98,
+     "r": -0.48
+    },
+    {
+     "t": 150.46,
+     "x": 3366,
+     "y": 2312,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 154.86,
+     "x": 4450,
+     "y": 2240,
+     "z": 0.98,
+     "r": 0.42
+    },
+    {
+     "t": 176.11,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.05,
+     "r": 0.0
+    },
+    {
+     "t": 179.95,
+     "x": 4466,
+     "y": 2232,
+     "z": 1.07,
+     "r": 0.0
+    }
+   ],
+   "shakes": [],
+   "flashes": [
+    0.2
+   ],
+   "dateCards": [
+    {
+     "x": 1650,
+     "y": 900,
+     "t": 50.386,
+     "day": "KEBAYORAN LAMA",
+     "yearFrom": 2000,
+     "yearTo": 2006,
+     "yearT": 55.784499999999994,
+     "yearT2": 66.58149999999999
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3350,
+     "y": 2200,
+     "t": 21.593999999999998,
+     "kicker": "PENGABDIAN HINGGA AKHIR",
+     "from": 1,
+     "to": 75,
+     "tRoll": 26.992499999999996,
+     "tRoll2": 39.589,
+     "unit": "TAHUN"
+    }
+   ],
+   "docCards": [],
+   "maps": [],
+   "prints": [
+    {
+     "id": "p_7_1",
+     "src": "muallim-kh-syafii-hadzami/prints/28_masjid_nimatul_ittihad_pondok_pinang.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 0.45,
+       "x": 1650,
+       "y": 1250,
+       "s": 1.0,
+       "r": -2.0
+      },
+      {
+       "t": 12.45,
+       "x": 1662,
+       "y": 1242,
+       "s": 1.04,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.45,
+     "from": [
+      85,
+      -90,
+      -6.0
+     ],
+     "labels": [
+      {
+       "text": "MASJID NI'MATUL ITTIHAD",
+       "t": 0.8,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "SEJAK 1984",
+       "t": 1.25,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_7_2",
+     "src": "muallim-kh-syafii-hadzami/prints/29_rspp_pertamina_jakarta.jpg",
+     "aspect": 0.814,
+     "w": 680,
+     "keys": [
+      {
+       "t": 26.09,
+       "x": 2750,
+       "y": 1180,
+       "s": 1.0,
+       "r": 1.5
+      },
+      {
+       "t": 38.09,
+       "x": 2762,
+       "y": 1172,
+       "s": 1.04,
+       "r": 1.0499999999999998
+      }
+     ],
+     "t0": 26.09,
+     "from": [
+      -85,
+      -90,
+      4.5
+     ],
+     "labels": [
+      {
+       "text": "7 MEI 2006 - RSPP",
+       "t": 26.44,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "USIA 75 TAHUN",
+       "t": 26.89,
+       "cps": 24,
+       "size": 22,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p_7_3",
+     "src": "muallim-kh-syafii-hadzami/prints/30_muallim_syafii_hadzami_wafat_pelayat.jpg",
+     "aspect": 1.7794,
+     "w": 860,
+     "keys": [
+      {
+       "t": 51.74,
+       "x": 3850,
+       "y": 1320,
+       "s": 1.0,
+       "r": -1.4
+      },
+      {
+       "t": 63.74,
+       "x": 3862,
+       "y": 1312,
+       "s": 1.04,
+       "r": -0.9799999999999999
+      }
+     ],
+     "t0": 51.74,
+     "from": [
+      85,
+      -90,
+      -4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "SHALAT JENAZAH TANPA PUTUS",
+       "t": 52.09,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_7_4",
+     "src": "muallim-kh-syafii-hadzami/prints/45_c_kebayoran_evening_funeral_crowd.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 77.38,
+       "x": 4850,
+       "y": 1220,
+       "s": 1.0,
+       "r": 1.9
+      },
+      {
+       "t": 89.38,
+       "x": 4862,
+       "y": 1212,
+       "s": 1.04,
+       "r": 1.3299999999999998
+      }
+     ],
+     "t0": 77.38,
+     "from": [
+      -85,
+      -90,
+      5.699999999999999
+     ],
+     "labels": [
+      {
+       "text": "LAUTAN PELAYAT KEBAYORAN",
+       "t": 77.73,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_7_5",
+     "src": "muallim-kh-syafii-hadzami/prints/31_makam_kh_syafii_hadzami_arraudhah.jpg",
+     "aspect": 1.7825,
+     "w": 860,
+     "keys": [
+      {
+       "t": 103.02,
+       "x": 2150,
+       "y": 2250,
+       "s": 1.0,
+       "r": 1.7
+      },
+      {
+       "t": 115.02,
+       "x": 2162,
+       "y": 2242,
+       "s": 1.04,
+       "r": 1.19
+      }
+     ],
+     "t0": 103.02,
+     "from": [
+      85,
+      -90,
+      5.1
+     ],
+     "labels": [
+      {
+       "text": "MAKAM PESANTREN AR-RAUDHAH",
+       "t": 103.37,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_7_6",
+     "src": "muallim-kh-syafii-hadzami/prints/32_haul_muallim_syafii_hadzami_jamaah.jpg",
+     "aspect": 1.4925,
+     "w": 860,
+     "keys": [
+      {
+       "t": 128.66,
+       "x": 3350,
+       "y": 2320,
+       "s": 1.0,
+       "r": -1.6
+      },
+      {
+       "t": 140.66,
+       "x": 3362,
+       "y": 2312,
+       "s": 1.04,
+       "r": -1.1199999999999999
+      }
+     ],
+     "t0": 128.66,
+     "from": [
+      -85,
+      -90,
+      -4.800000000000001
+     ],
+     "labels": [
+      {
+       "text": "HAUL AKBAR KEBAYORAN LAMA",
+       "t": 129.01,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p_7_7",
+     "src": "muallim-kh-syafii-hadzami/prints/46_c_youth_reading_legacy_book_night.jpg",
+     "aspect": 1.4993,
+     "w": 860,
+     "keys": [
+      {
+       "t": 154.31,
+       "x": 4450,
+       "y": 2240,
+       "s": 1.0,
+       "r": 1.4
+      },
+      {
+       "t": 166.31,
+       "x": 4462,
+       "y": 2232,
+       "s": 1.04,
+       "r": 0.9799999999999999
+      }
+     ],
+     "t0": 154.31,
+     "from": [
+      85,
+      -90,
+      4.199999999999999
+     ],
+     "labels": [
+      {
+       "text": "WARISAN UNTUK GENERASI MUDA",
+       "t": 154.66,
+       "cps": 24,
+       "size": 24,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      1650,
+      1250
+     ],
+     "b": [
+      2750,
+      1180
+     ],
+     "t": 26.39,
+     "fromPrint": "p_7_1",
+     "toPrint": "p_7_2"
+    },
+    {
+     "a": [
+      2750,
+      1180
+     ],
+     "b": [
+      3850,
+      1320
+     ],
+     "t": 52.04,
+     "fromPrint": "p_7_2",
+     "toPrint": "p_7_3"
+    },
+    {
+     "a": [
+      3850,
+      1320
+     ],
+     "b": [
+      4850,
+      1220
+     ],
+     "t": 77.68,
+     "fromPrint": "p_7_3",
+     "toPrint": "p_7_4"
+    },
+    {
+     "a": [
+      4850,
+      1220
+     ],
+     "b": [
+      2150,
+      2250
+     ],
+     "t": 103.32,
+     "fromPrint": "p_7_4",
+     "toPrint": "p_7_5"
+    },
+    {
+     "a": [
+      2150,
+      2250
+     ],
+     "b": [
+      3350,
+      2320
+     ],
+     "t": 128.96,
+     "fromPrint": "p_7_5",
+     "toPrint": "p_7_6"
+    },
+    {
+     "a": [
+      3350,
+      2320
+     ],
+     "b": [
+      4450,
+      2240
+     ],
+     "t": 154.61,
+     "fromPrint": "p_7_6",
+     "toPrint": "p_7_7"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "AL-FATIHAH",
+     "t": 147.55899999999997,
+     "x": 4450,
+     "y": 2440,
+     "rot": -6,
+     "size": 52
+    }
+   ]
+  }
+ ]
+}

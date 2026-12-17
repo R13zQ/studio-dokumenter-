@@ -1,0 +1,2626 @@
+{
+ "duration": 1132.64,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 01 - Cold Open Istana 2001 & CTA",
+   "start": 0.0,
+   "duration": 127.5,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 5.3,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 5.65,
+     "x": 1100.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.2
+    },
+    {
+     "t": 6.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 16.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.097,
+     "r": 0
+    },
+    {
+     "t": 16.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.742,
+     "r": 1.5
+    },
+    {
+     "t": 17.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 43.7,
+     "x": 2250,
+     "y": 750,
+     "z": 1.076,
+     "r": 0
+    },
+    {
+     "t": 44.1,
+     "x": 2850.0,
+     "y": 1250.0,
+     "z": 0.742,
+     "r": -1.4
+    },
+    {
+     "t": 44.5,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 87.7,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 88.1,
+     "x": 4050.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 88.5,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 97.7,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 98.1,
+     "x": 5200.0,
+     "y": 1265.0,
+     "z": 0.742,
+     "r": -1.3
+    },
+    {
+     "t": 98.5,
+     "x": 5750,
+     "y": 780,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 127.0,
+     "x": 5750,
+     "y": 780,
+     "z": 1.1,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    49.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 1350,
+     "t": 5.5,
+     "day": "MALAM ISTANA MERDEKA • JAKARTA",
+     "yearFrom": 1998,
+     "yearTo": 2001,
+     "yearT": 6.0,
+     "yearT2": 7.6
+    }
+   ],
+   "prints": [
+    {
+     "id": "c1_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/27_c_istana_merdeka_night_press_crowd_2001.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "GERBANG ISTANA MERDEKA • 23 JULI 2001",
+       "t": 5.8,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c1_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/01_istana_merdeka_jakarta_archive.jpg",
+     "aspect": 1.4925,
+     "w": 760,
+     "t0": 16.5,
+     "keys": [
+      {
+       "t": 16.5,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "ARSIP ISTANA MERDEKA JAKARTA",
+       "t": 17.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c1_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/28_c_istana_veranda_silhouette_casual_2001.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 44.0,
+     "keys": [
+      {
+       "t": 44.0,
+       "x": 3450,
+       "y": 1750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KAOS SEDERHANA & CELANA PENDEK",
+       "t": 45.0,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.5,
+      "cyFrac": 0.48,
+      "rxFrac": 0.16,
+      "ryFrac": 0.25,
+      "t": 48.5,
+      "dur": 0.5,
+      "seed": 2
+     }
+    },
+    {
+     "id": "c1_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/02_gus_dur_official_president_portrait.jpg",
+     "aspect": 0.809,
+     "w": 560,
+     "t0": 88.0,
+     "keys": [
+      {
+       "t": 88.0,
+       "x": 4650,
+       "y": 1750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. ABDURRAHMAN WAHID (GUS DUR)",
+       "t": 88.8,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PRESIDEN RI KE-4 • SANG GURU BANGSA",
+       "t": 91.5,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c1_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/29_c_old_teak_desk_kitab_glasses_lamp_cta.jpg",
+     "aspect": 1.4993,
+     "w": 740,
+     "t0": 98.0,
+     "keys": [
+      {
+       "t": 98.0,
+       "x": 5750,
+       "y": 780,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "DOA & AL-FATIHAH UNTUK GURU BANGSA",
+       "t": 100.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 02 - Denanyar 1940 & Tragedi Cimahi 1953",
+   "start": 127.5,
+   "duration": 132.5,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 2.15,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 2.58,
+     "x": 2842.1,
+     "y": 1017.7,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 3.0,
+     "x": 4584.1,
+     "y": 1285.4,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 15.2,
+     "x": 4584.1,
+     "y": 1285.4,
+     "z": 1.442,
+     "r": 0
+    },
+    {
+     "t": 15.6,
+     "x": 2842.1,
+     "y": 1567.7,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 16.0,
+     "x": 1100,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 23.65,
+     "x": 1100,
+     "y": 1850,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 24.07,
+     "x": 2825.0,
+     "y": 1300.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 24.5,
+     "x": 4550,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 48.2,
+     "x": 4550,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 48.6,
+     "x": 4550.0,
+     "y": 1265.0,
+     "z": 0.72,
+     "r": -1.3
+    },
+    {
+     "t": 49.0,
+     "x": 4550,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 86.2,
+     "x": 4550,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 86.6,
+     "x": 5175.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 87.0,
+     "x": 5800,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 94.15,
+     "x": 5800,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 94.58,
+     "x": 4538.9,
+     "y": 923.9,
+     "z": 0.734,
+     "r": -1.5
+    },
+    {
+     "t": 95.0,
+     "x": 3277.9,
+     "y": 1097.7,
+     "z": 1.35,
+     "r": 0
+    },
+    {
+     "t": 101.2,
+     "x": 3277.9,
+     "y": 1097.7,
+     "z": 1.411,
+     "r": 0
+    },
+    {
+     "t": 101.6,
+     "x": 4538.9,
+     "y": 1438.8,
+     "z": 0.749,
+     "r": 1.3
+    },
+    {
+     "t": 102.0,
+     "x": 5800,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 132.0,
+     "x": 5800,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    101.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "7 SEPTEMBER • SYABAN 1359 H • DENANYAR",
+     "yearFrom": 1930,
+     "yearTo": 1940,
+     "yearT": 1.0,
+     "yearT2": 2.4
+    },
+    {
+     "x": 5800,
+     "y": 750,
+     "t": 86.5,
+     "day": "19 APRIL • CIMAHI – BANDUNG",
+     "yearFrom": 1940,
+     "yearTo": 1953,
+     "yearT": 87.2,
+     "yearT2": 88.8
+    }
+   ],
+   "numCards": [
+    {
+     "x": 5800,
+     "y": 2350,
+     "t": 90.0,
+     "kicker": "USIA SAAT KEHILANGAN AYAHANDA",
+     "from": 1,
+     "to": 12,
+     "tRoll": 90.6,
+     "tRoll2": 92.2,
+     "unit": "TAHUN",
+     "sub": "KH. WAHID HASYIM BERPULANG KE RAHMATULLAH"
+    }
+   ],
+   "maps": [
+    {
+     "which": "jawa",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 2.5,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 112.21,
+       "lat": -7.54,
+       "label": "DENANYAR, JOMBANG",
+       "t": 3.2,
+       "dy": -12
+      },
+      {
+       "lon": 107.58,
+       "lat": -6.88,
+       "label": "CIMAHI – BANDUNG",
+       "t": 95.5,
+       "dy": -12
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c2_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/03_ponpes_mambaul_maarif_denanyar_jombang.jpg",
+     "aspect": 0.667,
+     "w": 560,
+     "t0": 15.5,
+     "keys": [
+      {
+       "t": 15.5,
+       "x": 1100,
+       "y": 1850,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PESANTREN DENANYAR JOMBANG",
+       "t": 16.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c2_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/04_kh_wahid_hasyim_portrait.jpg",
+     "aspect": 0.69,
+     "w": 410,
+     "t0": 24.0,
+     "keys": [
+      {
+       "t": 24.0,
+       "x": 4150,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. WAHID HASYIM",
+       "t": 24.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c2_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/05_kh_hasyim_asyari_portrait.jpg",
+     "aspect": 0.782,
+     "w": 410,
+     "t0": 26.0,
+     "keys": [
+      {
+       "t": 26.0,
+       "x": 4620,
+       "y": 750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. HASYIM ASY'ARI",
+       "t": 26.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c2_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/06_kh_bisri_syamsuri_portrait.jpg",
+     "aspect": 0.72,
+     "w": 410,
+     "t0": 28.0,
+     "keys": [
+      {
+       "t": 28.0,
+       "x": 5090,
+       "y": 750,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. BISRI SYAMSURI",
+       "t": 28.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c2_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/30_c_boy_reading_books_jakarta_study_1950.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 48.5,
+     "keys": [
+      {
+       "t": 48.5,
+       "x": 4550,
+       "y": 1780,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PERPUSTAKAAN KELUARGA • JAKARTA",
+       "t": 49.3,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c2_p6",
+     "src": "kh-abdurrahman-wahid-gusdur/31_c_rainy_cimahi_bandung_road_car_1953.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 101.5,
+     "keys": [
+      {
+       "t": 101.5,
+       "x": 5800,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KECELAKAAN CIMAHI–BANDUNG 1953",
+       "t": 102.2,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 27.5,
+     "dur": 0.4,
+     "fromPrint": "c2_p2",
+     "toPrint": "c2_p3"
+    },
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 29.5,
+     "dur": 0.4,
+     "fromPrint": "c2_p2",
+     "toPrint": "c2_p4"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 03 - Kairo, Baghdad & Es Lilin Vespa",
+   "start": 260.0,
+   "duration": 139.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 1.7,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 2.1,
+     "x": 1985.1,
+     "y": 1037.2,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 2.5,
+     "x": 2870.2,
+     "y": 1324.3,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 8.2,
+     "x": 2870.2,
+     "y": 1324.3,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 8.6,
+     "x": 1985.1,
+     "y": 1587.2,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 9.0,
+     "x": 1100,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 17.1,
+     "x": 1100,
+     "y": 1850,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 17.55,
+     "x": 2093.1,
+     "y": 1355.8,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 18.0,
+     "x": 3086.1,
+     "y": 861.6,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 24.2,
+     "x": 3086.1,
+     "y": 861.6,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 24.6,
+     "x": 3943.1,
+     "y": 805.8,
+     "z": 0.742,
+     "r": -1.3
+    },
+    {
+     "t": 25.0,
+     "x": 4800,
+     "y": 750,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 48.2,
+     "x": 4800,
+     "y": 750,
+     "z": 1.076,
+     "r": 0
+    },
+    {
+     "t": 48.6,
+     "x": 4800.0,
+     "y": 1265.0,
+     "z": 0.742,
+     "r": 1.4
+    },
+    {
+     "t": 49.0,
+     "x": 4800,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 97.2,
+     "x": 4800,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 97.6,
+     "x": 5375.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 98.0,
+     "x": 5950,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 138.5,
+     "x": 5950,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 2900,
+     "y": 1500,
+     "t": 16.0,
+     "day": "AL-AZHAR KAIRO • UNIVERSITAS BAGHDAD",
+     "yearFrom": 1963,
+     "yearTo": 1970,
+     "yearT": 16.6,
+     "yearT2": 18.2
+    }
+   ],
+   "maps": [
+    {
+     "which": "jawa",
+     "x": 1400,
+     "y": 600,
+     "s": 0.7,
+     "focusT": 2.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 110.36,
+       "lat": -7.82,
+       "label": "KRAPYAK",
+       "t": 2.6,
+       "dy": 14
+      },
+      {
+       "lon": 110.27,
+       "lat": -7.47,
+       "label": "TEGALREJO",
+       "t": 3.8,
+       "dy": -12
+      },
+      {
+       "lon": 112.23,
+       "lat": -7.52,
+       "label": "TAMBAKBERAS",
+       "t": 5.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         110.36,
+         -7.82
+        ],
+        [
+         110.27,
+         -7.47
+        ],
+        [
+         112.23,
+         -7.52
+        ]
+       ],
+       "t": 2.8,
+       "dur": 3.0
+      }
+     ]
+    },
+    {
+     "which": "timurtengah",
+     "x": 2900,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 17.5,
+     "focusCountry": "Egypt",
+     "markers": [
+      {
+       "lon": 31.26,
+       "lat": 30.05,
+       "label": "KAIRO",
+       "t": 18.2,
+       "dy": -12
+      },
+      {
+       "lon": 44.36,
+       "lat": 33.31,
+       "label": "BAGHDAD",
+       "t": 20.5,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.82,
+         -6.17
+        ],
+        [
+         31.26,
+         30.05
+        ],
+        [
+         44.36,
+         33.31
+        ]
+       ],
+       "t": 18.0,
+       "dur": 3.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c3_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/08_pesantren_krapyak_yogyakarta.jpg",
+     "aspect": 0.562,
+     "w": 520,
+     "t0": 8.5,
+     "keys": [
+      {
+       "t": 8.5,
+       "x": 1100,
+       "y": 1850,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KRAPYAK • TEGALREJO • TAMBAKBERAS",
+       "t": 9.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c3_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/09_al_azhar_mosque_cairo_egypt.jpg",
+     "aspect": 0.75,
+     "w": 480,
+     "t0": 24.5,
+     "keys": [
+      {
+       "t": 24.5,
+       "x": 4500,
+       "y": 750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "AL-AZHAR KAIRO (1963)",
+       "t": 25.3,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/10_baghdad_iraq_historical_university.jpg",
+     "aspect": 1.506,
+     "w": 620,
+     "t0": 26.5,
+     "keys": [
+      {
+       "t": 26.5,
+       "x": 5150,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "UNIVERSITAS BAGHDAD (1970)",
+       "t": 27.3,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/11_sinta_nuriyah_wahid_portrait.jpg",
+     "aspect": 0.749,
+     "w": 480,
+     "t0": 48.5,
+     "keys": [
+      {
+       "t": 48.5,
+       "x": 4500,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "NYAI HJ. SINTA NURIYAH WAHID",
+       "t": 49.2,
+       "pos": "bottom"
+      },
+      {
+       "text": "AKAD NIKAH JARAK JAUH 1968",
+       "t": 52.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c3_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/07_pesantren_tebuireng_archive.jpg",
+     "aspect": 1.3333,
+     "w": 580,
+     "t0": 58.0,
+     "keys": [
+      {
+       "t": 58.0,
+       "x": 5150,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MENGAJAR DI TEBUIRENG 1971",
+       "t": 58.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p6",
+     "src": "kh-abdurrahman-wahid-gusdur/32_c_vintage_vespa_es_lilin_jombang_1970s.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 97.5,
+     "keys": [
+      {
+       "t": 97.5,
+       "x": 5950,
+       "y": 1780,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SKUTER VESPA & ES LILIN GUS DUR",
+       "t": 98.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 59.0,
+     "dur": 0.4,
+     "fromPrint": "c3_p4",
+     "toPrint": "c3_p5"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 04 - Karomah Rapat & Mata Batin",
+   "start": 399.0,
+   "duration": 146.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 17.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 17.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 18.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 33.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 33.6,
+     "x": 2250.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 34.0,
+     "x": 2250,
+     "y": 1780,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 69.15,
+     "x": 2250,
+     "y": 1780,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 69.58,
+     "x": 3050.0,
+     "y": 1780.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 70.0,
+     "x": 3850,
+     "y": 1780,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 118.65,
+     "x": 3850,
+     "y": 1780,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 119.08,
+     "x": 5205.4,
+     "y": 1498.6,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 119.5,
+     "x": 6560.8,
+     "y": 1217.2,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 125.2,
+     "x": 6560.8,
+     "y": 1217.2,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 125.6,
+     "x": 6180.4,
+     "y": 1498.6,
+     "z": 0.749,
+     "r": 1.4
+    },
+    {
+     "t": 126.0,
+     "x": 5800,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 145.5,
+     "x": 5800,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    43.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "MUKTAMAR SITUBONDO • KETUM PBNU",
+     "yearFrom": 1971,
+     "yearTo": 1984,
+     "yearT": 1.0,
+     "yearT2": 2.6
+    }
+   ],
+   "docCards": [
+    {
+     "x": 2250,
+     "y": 1780,
+     "w": 840,
+     "h": 420,
+     "t": 33.5,
+     "header": "KAROMAH DI KURSI PIMPINAN",
+     "lines": [
+      {
+       "text": "MEMEJAMKAN MATA SAAT RAPAT BERLANGSUNG",
+       "t": 34.2
+      },
+      {
+       "text": "MENGULAS DETAIL SEMUA PENDAPAT PESERTA",
+       "t": 39.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "BASHIRAH",
+      "t": 43.0
+     }
+    }
+   ],
+   "maps": [
+    {
+     "which": "jawa",
+     "x": 5500,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 119.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 108.76,
+       "lat": -7.3,
+       "label": "MAJENANG",
+       "t": 119.6,
+       "dy": 14
+      },
+      {
+       "lon": 106.82,
+       "lat": -6.17,
+       "label": "JAKARTA",
+       "t": 122.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         108.76,
+         -7.3
+        ],
+        [
+         106.82,
+         -6.17
+        ]
+       ],
+       "t": 120.0,
+       "dur": 2.6
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c4_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/12_nahdlatul_ulama_muktamar_archive.jpg",
+     "aspect": 1.3333,
+     "w": 720,
+     "t0": 3.5,
+     "keys": [
+      {
+       "t": 3.5,
+       "x": 1100,
+       "y": 1450,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENGURUS BESAR NAHDLATUL ULAMA",
+       "t": 4.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c4_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/13_kh_hasyim_muzadi_portrait.jpg",
+     "aspect": 0.75,
+     "w": 460,
+     "t0": 17.5,
+     "keys": [
+      {
+       "t": 17.5,
+       "x": 1900,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SAKSI: KH. HASYIM MUZADI",
+       "t": 18.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c4_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/33_c_nu_meeting_table_closed_eyes_notes_1984.jpg",
+     "aspect": 1.4993,
+     "w": 620,
+     "t0": 19.5,
+     "keys": [
+      {
+       "t": 19.5,
+       "x": 2550,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MATA KEPALA TERPEJAM, MATA BATIN TERJAGA",
+       "t": 20.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c4_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/15_gus_mus_mustofa_bisri_portrait.jpg",
+     "aspect": 0.75,
+     "w": 400,
+     "t0": 69.5,
+     "keys": [
+      {
+       "t": 69.5,
+       "x": 3400,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "GUS MUS (MUSTOFA BISRI)",
+       "t": 70.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c4_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/14_kh_said_aqil_siroj_portrait.jpg",
+     "aspect": 1.0,
+     "w": 400,
+     "t0": 71.0,
+     "keys": [
+      {
+       "t": 71.0,
+       "x": 3860,
+       "y": 1780,
+       "r": 1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. SAID AQIL SIROJ",
+       "t": 71.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c4_p6",
+     "src": "kh-abdurrahman-wahid-gusdur/16_habib_luthfi_bin_yahya_portrait.jpg",
+     "aspect": 1.0,
+     "w": 400,
+     "t0": 72.5,
+     "keys": [
+      {
+       "t": 72.5,
+       "x": 4320,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "HABIB LUTHFI BIN YAHYA",
+       "t": 73.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c4_p7",
+     "src": "kh-abdurrahman-wahid-gusdur/34_c_misty_night_road_majenang_jakarta_car.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 125.5,
+     "keys": [
+      {
+       "t": 125.5,
+       "x": 5800,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PERJALANAN MALAM MAJENANG–JAKARTA",
+       "t": 126.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 73.5,
+     "dur": 0.4,
+     "fromPrint": "c4_p4",
+     "toPrint": "c4_p5"
+    },
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 74.5,
+     "dur": 0.4,
+     "fromPrint": "c4_p5",
+     "toPrint": "c4_p6"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 05 - Stroke 1998 & Presiden RI ke-4",
+   "start": 545.0,
+   "duration": 120.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 13.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 13.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 14.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 38.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 38.6,
+     "x": 2850.0,
+     "y": 1250.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 39.0,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 74.2,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 74.6,
+     "x": 4050.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 75.0,
+     "x": 4650,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 92.2,
+     "x": 4650,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 92.6,
+     "x": 5200.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 93.0,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 119.5,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    79.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 0.4,
+     "day": "JANUARI • RSCM JAKARTA",
+     "yearFrom": 1990,
+     "yearTo": 1998,
+     "yearT": 1.0,
+     "yearT2": 2.6
+    },
+    {
+     "x": 4650,
+     "y": 750,
+     "t": 74.5,
+     "day": "20 OKTOBER • PRESIDEN RI KE-4",
+     "yearFrom": 1998,
+     "yearTo": 1999,
+     "yearT": 75.2,
+     "yearT2": 76.8
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3450,
+     "y": 2350,
+     "t": 55.0,
+     "kicker": "KEBANGKITAN PASCA-STROKE",
+     "from": 1,
+     "to": 18,
+     "tRoll": 55.6,
+     "tRoll2": 57.6,
+     "unit": "BULAN",
+     "sub": "TERPILIH MENJADI PRESIDEN RI KE-4"
+    }
+   ],
+   "prints": [
+    {
+     "id": "c5_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/35_c_icu_room_rscm_silent_medical_zamzam_1998.jpg",
+     "aspect": 1.4993,
+     "w": 580,
+     "t0": 13.5,
+     "keys": [
+      {
+       "t": 13.5,
+       "x": 1920,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "UJIAN STROKE BERAT • JANUARI 1998",
+       "t": 14.3,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/24_rscm_jakarta_hospital_building.jpg",
+     "aspect": 1.1962,
+     "w": 540,
+     "t0": 15.5,
+     "keys": [
+      {
+       "t": 15.5,
+       "x": 2580,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "RSCM JAKARTA",
+       "t": 16.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c5_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/17_greg_barton_gus_dur_biographer.jpg",
+     "aspect": 0.619,
+     "w": 500,
+     "t0": 38.5,
+     "keys": [
+      {
+       "t": 38.5,
+       "x": 3450,
+       "y": 1750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "ISYARAT KEPRESIDENAN • PROF. GREG BARTON",
+       "t": 39.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/19_gus_dur_inauguration_oct_1999.jpg",
+     "aspect": 1.3351,
+     "w": 740,
+     "t0": 77.5,
+     "keys": [
+      {
+       "t": 77.5,
+       "x": 4650,
+       "y": 1450,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "GEDUNG MPR/DPR • OKTOBER 1999",
+       "t": 78.3,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c5_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/18_mahfud_md_portrait.jpg",
+     "aspect": 0.667,
+     "w": 450,
+     "t0": 92.5,
+     "keys": [
+      {
+       "t": 92.5,
+       "x": 5400,
+       "y": 1750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SAKSI: PROF. MAHFUD MD",
+       "t": 93.3,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c5_p6",
+     "src": "kh-abdurrahman-wahid-gusdur/20_alwi_shihab_portrait.jpg",
+     "aspect": 0.75,
+     "w": 450,
+     "t0": 99.0,
+     "keys": [
+      {
+       "t": 99.0,
+       "x": 6080,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MENLU DR. ALWI SHIHAB • GAJI DIBAGIKAN",
+       "t": 99.8,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 100.5,
+     "dur": 0.4,
+     "fromPrint": "c5_p5",
+     "toPrint": "c5_p6"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 06 - Khittah 1926, Papua & Keppres 6/2000",
+   "start": 665.0,
+   "duration": 117.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 19.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 19.6,
+     "x": 1100.0,
+     "y": 1250.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 20.0,
+     "x": 1100,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 46.1,
+     "x": 1100,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 46.55,
+     "x": 3142.8,
+     "y": 1482.3,
+     "z": 0.749,
+     "r": -1.5
+    },
+    {
+     "t": 47.0,
+     "x": 5185.6,
+     "y": 1214.7,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 55.2,
+     "x": 5185.6,
+     "y": 1214.7,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 55.6,
+     "x": 4817.8,
+     "y": 982.4,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 56.0,
+     "x": 4450,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 64.2,
+     "x": 4450,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 64.6,
+     "x": 4450.0,
+     "y": 1265.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 65.0,
+     "x": 4450,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 79.7,
+     "x": 4450,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 80.1,
+     "x": 5100.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 80.5,
+     "x": 5750,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 116.5,
+     "x": 5750,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    62.0,
+    88.0
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 750,
+     "t": 13.0,
+     "day": "KEMBALI KE KHITTAH • MUKTAMAR SITUBONDO",
+     "yearFrom": 1920,
+     "yearTo": 1926,
+     "yearT": 13.6,
+     "yearT2": 15.2
+    },
+    {
+     "x": 4450,
+     "y": 750,
+     "t": 45.5,
+     "day": "1 JANUARI • JAYAPURA, PAPUA",
+     "yearFrom": 1998,
+     "yearTo": 2000,
+     "yearT": 46.2,
+     "yearT2": 47.6
+    }
+   ],
+   "docCards": [
+    {
+     "x": 1100,
+     "y": 1750,
+     "w": 840,
+     "h": 420,
+     "t": 19.5,
+     "header": "KHITTAH NAHDLATUL ULAMA",
+     "lines": [
+      {
+       "text": "ULAMA MERAWAT KEUTUHAN UMAT & BANGSA",
+       "t": 20.2
+      },
+      {
+       "text": "DI ATAS KEPENTINGAN KEKUASAAN SEMPIT",
+       "t": 25.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "KHITTAH 1926",
+      "t": 29.0
+     }
+    },
+    {
+     "x": 4450,
+     "y": 1350,
+     "w": 840,
+     "h": 400,
+     "t": 55.5,
+     "header": "PENGAKUAN MARTABAT • JAYAPURA",
+     "lines": [
+      {
+       "text": "NAMA WILAYAH: IRIAN JAYA",
+       "t": 56.2,
+       "strikeAt": 59.0
+      },
+      {
+       "text": "DIKEMBALIKAN MENJADI: PAPUA",
+       "t": 60.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "PAPUA",
+      "t": 62.0
+     }
+    }
+   ],
+   "numCards": [
+    {
+     "x": 5750,
+     "y": 1150,
+     "t": 79.5,
+     "kicker": "17 JANUARI 2000 • KEBEBASAN IMLEK & KHONGHUCU",
+     "from": 1,
+     "to": 6,
+     "tRoll": 80.2,
+     "tRoll2": 82.0,
+     "unit": "KEPPRES 2000",
+     "sub": "MENCABUT PEMBATASAN BUDAYA SELAMA 30+ TAHUN",
+     "stamp": {
+      "text": "PLURALISME",
+      "t": 88.0
+     }
+    }
+   ],
+   "maps": [
+    {
+     "which": "papua",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 46.5,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 106.82,
+       "lat": -6.17,
+       "label": "JAKARTA",
+       "t": 47.0,
+       "dy": -12
+      },
+      {
+       "lon": 140.71,
+       "lat": -2.53,
+       "label": "JAYAPURA, PAPUA",
+       "t": 49.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.82,
+         -6.17
+        ],
+        [
+         140.71,
+         -2.53
+        ]
+       ],
+       "t": 47.2,
+       "dur": 2.8
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c6_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/21_jayapura_papua_historical_landscape.jpg",
+     "aspect": 1.9084,
+     "w": 580,
+     "t0": 64.5,
+     "keys": [
+      {
+       "t": 64.5,
+       "x": 4100,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "JAYAPURA • TANAH PAPUA",
+       "t": 65.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c6_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/36_c_new_year_dawn_papua_bay_sunrise_2000.jpg",
+     "aspect": 1.4993,
+     "w": 600,
+     "t0": 67.0,
+     "keys": [
+      {
+       "t": 67.0,
+       "x": 4800,
+       "y": 1780,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "FAJAR 1 JANUARI 2000",
+       "t": 67.8,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c6_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/22_imlek_lanterns_chinese_indonesian_celebration.jpg",
+     "aspect": 0.75,
+     "w": 520,
+     "t0": 85.0,
+     "keys": [
+      {
+       "t": 85.0,
+       "x": 5750,
+       "y": 1950,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PERAYAAN IMLEK & UMAT KHONGHUCU",
+       "t": 86.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 07 - Krisis 2001 & Kemuliaan Kemanusiaan",
+   "start": 782.0,
+   "duration": 90.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 9.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 9.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 10.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 55.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 55.6,
+     "x": 2850.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 56.0,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 89.5,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    68.0
+   ],
+   "dateCards": [
+    {
+     "x": 2250,
+     "y": 750,
+     "t": 9.5,
+     "day": "23 JULI • SIDANG ISTIMEWA JAKARTA",
+     "yearFrom": 1999,
+     "yearTo": 2001,
+     "yearT": 10.2,
+     "yearT2": 11.8
+    }
+   ],
+   "docCards": [
+    {
+     "x": 3450,
+     "y": 1750,
+     "w": 880,
+     "h": 440,
+     "t": 55.5,
+     "header": "PRINSIP LUHUR SANG NEGARAWAN",
+     "lines": [
+      {
+       "text": "TAK ADA JABATAN LAYAK DIBELA DENGAN KORBAN RAKYAT",
+       "t": 56.2
+      },
+      {
+       "text": "\"YANG LEBIH PENTING DARI POLITIK ADALAH KEMANUSIAAN!\"",
+       "t": 62.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "GURU BANGSA",
+      "t": 68.0
+     }
+    }
+   ],
+   "prints": [
+    {
+     "id": "c7_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/37_c_jakarta_newspaper_headlines_2001_crisis.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "BADAI POLITIK PERTENGAHAN 2001",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 08 - Senja Ciganjur & Wafat 30 Des 2009",
+   "start": 872.0,
+   "duration": 191.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 32.2,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 32.6,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 33.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 76.65,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 77.08,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 77.5,
+     "x": 3450,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 107.1,
+     "x": 3450,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 107.55,
+     "x": 4050.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": 1.2
+    },
+    {
+     "t": 108.0,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 117.9,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 118.35,
+     "x": 5200.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": -1.2
+    },
+    {
+     "t": 118.8,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 190.5,
+     "x": 5750,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 3450,
+     "y": 750,
+     "t": 77.0,
+     "day": "30 DESEMBER • 18.45 WIB • RSCM JAKARTA",
+     "yearFrom": 2001,
+     "yearTo": 2009,
+     "yearT": 77.8,
+     "yearT2": 79.4
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3450,
+     "y": 1350,
+     "t": 100.0,
+     "kicker": "BERPULANG KE RAHMATULLAH PADA USIA",
+     "from": 1,
+     "to": 69,
+     "tRoll": 100.6,
+     "tRoll2": 102.6,
+     "unit": "TAHUN",
+     "sub": "SANG GURU BANGSA BERISTIRAHAT DENGAN TENANG"
+    }
+   ],
+   "prints": [
+    {
+     "id": "c8_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/38_c_ciganjur_humble_veranda_wheelchair_batik.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "CIGANJUR • \"GITU AJA KOK REPOT!\"",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p2",
+     "src": "kh-abdurrahman-wahid-gusdur/23_kh_maimoen_zubair_sarang_rembang.jpg",
+     "aspect": 0.75,
+     "w": 560,
+     "t0": 32.5,
+     "keys": [
+      {
+       "t": 32.5,
+       "x": 2250,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SILATURAHMI ULAMA • MBAH MAIMOEN ZUBAIR",
+       "t": 33.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p3",
+     "src": "kh-abdurrahman-wahid-gusdur/39_c_empty_wheelchair_dusk_silence_rscm_2009.jpg",
+     "aspect": 1.4993,
+     "w": 800,
+     "t0": 107.5,
+     "keys": [
+      {
+       "t": 107.5,
+       "x": 4650,
+       "y": 1750,
+       "r": -1.5,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c8_p4",
+     "src": "kh-abdurrahman-wahid-gusdur/26_makam_gus_dur_tebuireng_jombang.jpg",
+     "aspect": 2.0202,
+     "w": 560,
+     "t0": 118.4,
+     "keys": [
+      {
+       "t": 118.4,
+       "x": 5400,
+       "y": 1750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "LAUTAN PELAYAT LINTAS IMAN • TEBUIRENG",
+       "t": 119.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p5",
+     "src": "kh-abdurrahman-wahid-gusdur/25_gus_dur_funeral_crowd_tebuireng_2009.jpg",
+     "aspect": 1.4993,
+     "w": 580,
+     "t0": 168.0,
+     "keys": [
+      {
+       "t": 168.0,
+       "x": 6100,
+       "y": 1750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "HERE LIES A HUMANIST",
+       "t": 178.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 09 - Epilog & Warisan Guru Bangsa",
+   "start": 1063.0,
+   "duration": 69.64,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 31.15,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 31.57,
+     "x": 1675.0,
+     "y": 1250.0,
+     "z": 0.72,
+     "r": 1.2
+    },
+    {
+     "t": 32.0,
+     "x": 2250,
+     "y": 1750,
+     "z": 1.03,
+     "r": 0
+    },
+    {
+     "t": 69.14,
+     "x": 2250,
+     "y": 1750,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    48.0
+   ],
+   "prints": [
+    {
+     "id": "c9_p1",
+     "src": "kh-abdurrahman-wahid-gusdur/40_c_tebuireng_lanterns_diverse_harmony_legacy.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -1.6,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "POHON RINDANG PERSAUDARAAN & KEBERAGAMAN",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 2250,
+     "y": 1750,
+     "w": 860,
+     "h": 430,
+     "t": 31.5,
+     "header": "WARISAN ABADI SANG GURU BANGSA",
+     "lines": [
+      {
+       "text": "1. IMAN SEJATI TAK MENGAJARKAN KEBENCIAN",
+       "t": 32.4
+      },
+      {
+       "text": "2. KEMANUSIAAN DI ATAS SEGALA JABATAN",
+       "t": 37.5
+      },
+      {
+       "text": "3. MEMULIAKAN SESAMA MANUSIA TANPA SEKAT",
+       "t": 42.5,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "PAHLAWAN NASIONAL",
+      "t": 48.0
+     }
+    }
+   ]
+  }
+ ]
+}

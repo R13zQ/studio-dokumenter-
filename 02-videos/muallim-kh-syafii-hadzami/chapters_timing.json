@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "Pembukaan / Disclaimer",
+    "start": 0.0,
+    "duration": 9.5
+  },
+  {
+    "chapter": 2,
+    "title": "1. Prolog: The Hook",
+    "start": 9.5,
+    "duration": 128.57
+  },
+  {
+    "chapter": 3,
+    "title": "2. Akar Nasab & Masa Kecil",
+    "start": 138.07,
+    "duration": 192.08
+  },
+  {
+    "chapter": 4,
+    "title": "3. Perjuangan Menuntut Ilmu & Tirakat",
+    "start": 330.15,
+    "duration": 241.82
+  },
+  {
+    "chapter": 5,
+    "title": "4. Medan Dakwah & Perlawanan",
+    "start": 571.97,
+    "duration": 277.66
+  },
+  {
+    "chapter": 6,
+    "title": "5. Kisah-Kisah di Luar Nalar / Karamah",
+    "start": 849.63,
+    "duration": 205.42
+  },
+  {
+    "chapter": 7,
+    "title": "6. Epilog: Detik-Detik Wafat & Warisan Abadi",
+    "start": 1055.05,
+    "duration": 179.95
+  }
+]

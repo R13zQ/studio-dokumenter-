@@ -1,0 +1,18 @@
+{
+  "name": "RANAsVFX Documentary Studio (Cloud)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.10"
+    }
+  },
+  "postCreateCommand": "bash -lc 'sudo apt-get update && sudo apt-get install -y ffmpeg rclone && cd 00-setup/engine && npm ci --no-audit --no-fund && cd ../.. && python3 -m pip install --no-cache-dir -r 00-setup/tools/cloud/requirements-cloud.txt && if [ -n \"$RCLONE_CONF_B64\" ]; then mkdir -p ~/.config/rclone && echo \"$RCLONE_CONF_B64\" | base64 -d > ~/.config/rclone/rclone.conf && echo \"rclone.conf siap dari RCLONE_CONF_B64\"; fi'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "ms-python.python"
+      ]
+    }
+  }
+}

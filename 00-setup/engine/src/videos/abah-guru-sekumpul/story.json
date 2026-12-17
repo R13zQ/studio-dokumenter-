@@ -1,0 +1,3330 @@
+{
+ "duration": 1258.72,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 01 - Ancaman Maut di Beranda Sekumpul",
+   "start": 0.0,
+   "duration": 88.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 650,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 2.9,
+     "x": 1100,
+     "y": 650,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 3.25,
+     "x": 1100.0,
+     "y": 650.0,
+     "z": 0.691,
+     "r": -1.2
+    },
+    {
+     "t": 3.6,
+     "x": 1100,
+     "y": 650,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 13.65,
+     "x": 1100,
+     "y": 650,
+     "z": 1.003,
+     "r": 0
+    },
+    {
+     "t": 14.07,
+     "x": 2549.9,
+     "y": 1223.0,
+     "z": 0.691,
+     "r": 1.5
+    },
+    {
+     "t": 14.5,
+     "x": 3999.9,
+     "y": 1795.9,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 31.8,
+     "x": 3999.9,
+     "y": 1795.9,
+     "z": 1.442,
+     "r": 0
+    },
+    {
+     "t": 32.2,
+     "x": 3049.9,
+     "y": 1873.0,
+     "z": 0.756,
+     "r": -1.5
+    },
+    {
+     "t": 32.6,
+     "x": 2100,
+     "y": 1950,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 45.45,
+     "x": 2100,
+     "y": 1950,
+     "z": 1.097,
+     "r": 0
+    },
+    {
+     "t": 45.83,
+     "x": 2625.0,
+     "y": 1935.0,
+     "z": 0.734,
+     "r": 1.3
+    },
+    {
+     "t": 46.2,
+     "x": 3150,
+     "y": 1920,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 56.8,
+     "x": 3150,
+     "y": 1920,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 57.2,
+     "x": 3675.0,
+     "y": 1910.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 57.6,
+     "x": 4200,
+     "y": 1900,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 87.5,
+     "x": 4200,
+     "y": 1900,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 1100,
+     "y": 650,
+     "t": 3.4,
+     "day": "MARTAPURA • KALIMANTAN SELATAN",
+     "yearFrom": 1990,
+     "yearTo": 1997,
+     "yearT": 3.8,
+     "yearT2": 5.0
+    }
+   ],
+   "maps": [
+    {
+     "which": "banjar",
+     "x": 2500,
+     "y": 700,
+     "s": 0.72,
+     "focusT": 14.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 114.85,
+       "lat": -3.42,
+       "label": "SEKUMPUL / AR-RAUDHAH",
+       "t": 15.0,
+       "dy": -12
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c1_p1",
+     "src": "abah-guru-sekumpul/01_ar_raudhah_sekumpul_night.jpg",
+     "aspect": 2.2936,
+     "w": 760,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1100,
+       "y": 660,
+       "r": -2.5,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "AR-RAUDHAH SEKUMPUL",
+       "t": 0.8,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "EDUKASI SEJARAH • SUMBER TERVERIFIKASI",
+       "t": 1.6,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c1_p2",
+     "src": "abah-guru-sekumpul/30_c_dream_premonition_shadow_hall.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 32.3,
+     "keys": [
+      {
+       "t": 32.3,
+       "x": 2100,
+       "y": 1950,
+       "r": 2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "ISYARAT MIMPI TAJAM",
+       "t": 33.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "ANCAMAN NYAWA",
+       "t": 35.0,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "c1_p3",
+     "src": "abah-guru-sekumpul/02_kh_semman_mulia_martapura.jpg",
+     "aspect": 0.904,
+     "w": 680,
+     "t0": 45.9,
+     "keys": [
+      {
+       "t": 45.9,
+       "x": 3150,
+       "y": 1920,
+       "r": -2.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. MUHAMMAD SEMMAN MULIA",
+       "t": 46.6,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PAMAN & SAKSI TERPERCAYA",
+       "t": 48.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c1_p4",
+     "src": "abah-guru-sekumpul/03_abah_guru_sekumpul_portrait_youth.jpg",
+     "aspect": 1.5601,
+     "w": 760,
+     "t0": 57.3,
+     "keys": [
+      {
+       "t": 57.3,
+       "x": 4200,
+       "y": 1900,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TENANG TANPA AMARAH",
+       "t": 62.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 47.0,
+     "dur": 0.45,
+     "fromPrint": "c1_p2",
+     "toPrint": "c1_p3"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 02 - Asap Kimia & Bayi Tunggul Irang",
+   "start": 88.0,
+   "duration": 107.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 5.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 5.35,
+     "x": 1100.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.2
+    },
+    {
+     "t": 5.7,
+     "x": 1100,
+     "y": 750,
+     "z": 1.12,
+     "r": 0
+    },
+    {
+     "t": 12.45,
+     "x": 1100,
+     "y": 750,
+     "z": 1.17,
+     "r": 0
+    },
+    {
+     "t": 12.82,
+     "x": 1625.0,
+     "y": 750.0,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 13.2,
+     "x": 2150,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 28.7,
+     "x": 2150,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 29.1,
+     "x": 2150.0,
+     "y": 1265.0,
+     "z": 0.706,
+     "r": 1.5
+    },
+    {
+     "t": 29.5,
+     "x": 2150,
+     "y": 1780,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 56.45,
+     "x": 2150,
+     "y": 1780,
+     "z": 1.024,
+     "r": 0
+    },
+    {
+     "t": 56.88,
+     "x": 3374.2,
+     "y": 1747.2,
+     "z": 0.706,
+     "r": -1.6
+    },
+    {
+     "t": 57.3,
+     "x": 4598.5,
+     "y": 1714.5,
+     "z": 1.45,
+     "r": 0
+    },
+    {
+     "t": 65.2,
+     "x": 4598.5,
+     "y": 1714.5,
+     "z": 1.515,
+     "r": 0
+    },
+    {
+     "t": 65.6,
+     "x": 4599.2,
+     "y": 1757.2,
+     "z": 0.734,
+     "r": 1.3
+    },
+    {
+     "t": 66.0,
+     "x": 4600,
+     "y": 1800,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 82.2,
+     "x": 4600,
+     "y": 1800,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 82.6,
+     "x": 5125.0,
+     "y": 1790.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 83.0,
+     "x": 5650,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 106.5,
+     "x": 5650,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    6.5
+   ],
+   "dateCards": [
+    {
+     "x": 2150,
+     "y": 1780,
+     "t": 29.2,
+     "day": "KISAH TERUNGKAP DI MAJELIS",
+     "yearFrom": 1997,
+     "yearTo": 1999,
+     "yearT": 29.8,
+     "yearT2": 31.0
+    },
+    {
+     "x": 3700,
+     "y": 1780,
+     "t": 57.0,
+     "day": "11 FEBRUARI • 27 MUHARRAM 1361 H",
+     "yearFrom": 1900,
+     "yearTo": 1942,
+     "yearT": 57.6,
+     "yearT2": 59.0
+    }
+   ],
+   "maps": [
+    {
+     "which": "banjar",
+     "x": 3100,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 56.5,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 114.84,
+       "lat": -3.41,
+       "label": "DESA TUNGGUL IRANG",
+       "t": 58.0,
+       "dy": -12
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 2150,
+     "y": 750,
+     "w": 840,
+     "h": 420,
+     "t": 13.0,
+     "header": "AMANAT SANG ULAMA (1997)",
+     "lines": [
+      {
+       "text": "\"JANGAN DIBALAS...\"",
+       "t": 13.4
+      },
+      {
+       "text": "\"DOAKAN SAJA AGAR IA MENDAPAT HIDAYAH\"",
+       "t": 15.2,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c2_p1",
+     "src": "abah-guru-sekumpul/29_c_night_veranda_poison_cup_smoke.jpg",
+     "aspect": 1.4993,
+     "w": 800,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1100,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "AIR MINUM BERACUN (1997)",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "ASAP KIMIA PEKAT",
+       "t": 5.5,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.56,
+      "cyFrac": 0.62,
+      "rxFrac": 0.16,
+      "ryFrac": 0.18,
+      "t": 5.2,
+      "dur": 0.55,
+      "seed": 4
+     }
+    },
+    {
+     "id": "c2_p2",
+     "src": "abah-guru-sekumpul/04_tunggul_irang_martapura_river.jpg",
+     "aspect": 1.506,
+     "w": 760,
+     "t0": 65.5,
+     "keys": [
+      {
+       "t": 65.5,
+       "x": 4600,
+       "y": 1800,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SUNGAI MARTAPURA • TUNGGUL IRANG",
+       "t": 66.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c2_p3",
+     "src": "abah-guru-sekumpul/05_japanese_occupation_kalimantan_1942.jpg",
+     "aspect": 1.3369,
+     "w": 760,
+     "t0": 82.6,
+     "keys": [
+      {
+       "t": 82.6,
+       "x": 5650,
+       "y": 1780,
+       "r": -2.5,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENDUDUKAN MILITER JEPANG",
+       "t": 83.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "KEMISKINAN RAKYAT BANJAR",
+       "t": 88.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "RACUN GAGAL",
+     "t": 6.5,
+     "x": 1330,
+     "y": 930,
+     "rot": -9,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 03 - Nasab Kalampayan & Telur Dibagi Empat",
+   "start": 195.0,
+   "duration": 128.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 24.4,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 24.8,
+     "x": 1675.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 25.2,
+     "x": 2250,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 34.25,
+     "x": 2250,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 34.62,
+     "x": 2725.0,
+     "y": 750.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 35.0,
+     "x": 3200,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 69.6,
+     "x": 3200,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 70.0,
+     "x": 2725.0,
+     "y": 1300.0,
+     "z": 0.72,
+     "r": 1.3
+    },
+    {
+     "t": 70.4,
+     "x": 2250,
+     "y": 1850,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 88.45,
+     "x": 2250,
+     "y": 1850,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 88.83,
+     "x": 2825.0,
+     "y": 1850.0,
+     "z": 0.72,
+     "r": -1.5
+    },
+    {
+     "t": 89.2,
+     "x": 3400,
+     "y": 1850,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 99.9,
+     "x": 3400,
+     "y": 1850,
+     "z": 1.097,
+     "r": 0
+    },
+    {
+     "t": 100.3,
+     "x": 3975.0,
+     "y": 1850.0,
+     "z": 0.734,
+     "r": 1.4
+    },
+    {
+     "t": 100.7,
+     "x": 4550,
+     "y": 1850,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 109.25,
+     "x": 4550,
+     "y": 1850,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 109.62,
+     "x": 5100.0,
+     "y": 1850.0,
+     "z": 0.734,
+     "r": -1.2
+    },
+    {
+     "t": 110.0,
+     "x": 5650,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 127.5,
+     "x": 5650,
+     "y": 1850,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 4550,
+     "y": 1100,
+     "t": 109.2,
+     "day": "KHATAM TAFSIR JALALAIN • USIA 9 TAHUN",
+     "yearFrom": 1949,
+     "yearTo": 1951,
+     "yearT": 109.8,
+     "yearT2": 111.2
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3200,
+     "y": 750,
+     "t": 27.0,
+     "kicker": "SEBUTIR TELUR KELUARGA H. ABDUL GHANI",
+     "from": 1,
+     "to": 4,
+     "tRoll": 27.5,
+     "tRoll2": 29.0,
+     "unit": "BAGIAN",
+     "sub": "MAKAN SEHARI EMPAT ORANG TANPA KELUH"
+    },
+    {
+     "x": 4550,
+     "y": 1850,
+     "t": 100.5,
+     "kicker": "HAFAL AL-QUR'AN USIA 7 TAHUN (1949)",
+     "from": 1,
+     "to": 30,
+     "tRoll": 101.0,
+     "tRoll2": 103.0,
+     "unit": "JUZ",
+     "sub": "HAFALAN TAJAM SEJAK KANAK-KANAK"
+    }
+   ],
+   "docCards": [
+    {
+     "x": 2250,
+     "y": 1850,
+     "w": 840,
+     "h": 450,
+     "t": 68.0,
+     "header": "CATATAN MASA KECIL",
+     "lines": [
+      {
+       "text": "NAMA LAHIR: MUHAMMAD QUSYAIRI",
+       "t": 68.5,
+       "strikeAt": 71.2
+      },
+      {
+       "text": "DIGANTI: MUHAMMAD ZAINI",
+       "t": 72.0,
+       "red": true
+      },
+      {
+       "text": "DESA TUNGGUL IRANG, MARTAPURA",
+       "t": 74.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c3_p1",
+     "src": "abah-guru-sekumpul/06_syekh_muhammad_arsyad_albanjari_kalampayan.jpg",
+     "aspect": 1.5723,
+     "w": 780,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1100,
+       "y": 750,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SYEKH M. ARSYAD AL-BANJARI",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "DATU KALAMPAYAN • SABILAL MUHTADIN",
+       "t": 10.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p2",
+     "src": "abah-guru-sekumpul/31_c_poor_banjar_house_egg_four_parts.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 24.8,
+     "keys": [
+      {
+       "t": 24.8,
+       "x": 2250,
+       "y": 750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SATU BUNGKUS NASI & SEBUTIR TELUR",
+       "t": 25.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c3_p3",
+     "src": "abah-guru-sekumpul/07_martapura_kampung_melayu_old.jpg",
+     "aspect": 1.3369,
+     "w": 580,
+     "t0": 76.0,
+     "keys": [
+      {
+       "t": 76.0,
+       "x": 2250,
+       "y": 2320,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c3_p4",
+     "src": "abah-guru-sekumpul/32_c_child_hands_kerosene_bottle_night.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 88.8,
+     "keys": [
+      {
+       "t": 88.8,
+       "x": 3400,
+       "y": 1850,
+       "r": 2.4,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KHIDMAT MEMBAWA MINYAK TANAH",
+       "t": 89.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "PELITA GURU NGAJI",
+       "t": 92.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c3_p5",
+     "src": "abah-guru-sekumpul/08_tafsir_jalalain_classic_kitab.jpg",
+     "aspect": 1.5015,
+     "w": 680,
+     "t0": 109.5,
+     "keys": [
+      {
+       "t": 109.5,
+       "x": 5650,
+       "y": 1850,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KITAB TAFSIR JALALAIN",
+       "t": 110.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c3_p6",
+     "src": "abah-guru-sekumpul/33_c_quran_tafsir_oil_lamp_study.jpg",
+     "aspect": 1.4993,
+     "w": 620,
+     "t0": 116.0,
+     "keys": [
+      {
+       "t": 116.0,
+       "x": 5650,
+       "y": 2350,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 26.0,
+     "dur": 0.4,
+     "fromPrint": "c3_p1",
+     "toPrint": "c3_p2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 04 - Kaki Berawa & Darussalam Martapura",
+   "start": 323.0,
+   "duration": 126.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 36.35,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 36.73,
+     "x": 1625.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 37.1,
+     "x": 2150,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 47.25,
+     "x": 2150,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 47.62,
+     "x": 2150.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 48.0,
+     "x": 2150,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 66.65,
+     "x": 2150,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 67.08,
+     "x": 3199.2,
+     "y": 1732.2,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 67.5,
+     "x": 4248.5,
+     "y": 1714.5,
+     "z": 1.42,
+     "r": 0
+    },
+    {
+     "t": 81.2,
+     "x": 4248.5,
+     "y": 1714.5,
+     "z": 1.484,
+     "r": 0
+    },
+    {
+     "t": 81.6,
+     "x": 4599.2,
+     "y": 1757.2,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 82.0,
+     "x": 4950,
+     "y": 1800,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 125.5,
+     "x": 4950,
+     "y": 1800,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 2150,
+     "y": 750,
+     "t": 36.8,
+     "kicker": "PONDOK PESANTREN DARUSSALAM",
+     "from": 1,
+     "to": 12,
+     "tRoll": 37.3,
+     "tRoll2": 39.2,
+     "unit": "TAHUN",
+     "sub": "DITEMPA SYEKH MUHAMMAD SEMMAN MULIA"
+    }
+   ],
+   "maps": [
+    {
+     "which": "banjar",
+     "x": 2750,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 67.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 114.84,
+       "lat": -3.41,
+       "label": "KAMPUNG MELAYU • MARTAPURA",
+       "t": 68.0,
+       "dy": -12
+      },
+      {
+       "lon": 115.27,
+       "lat": -2.78,
+       "label": "KANDANGAN",
+       "t": 73.0,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         114.84,
+         -3.41
+        ],
+        [
+         115.27,
+         -2.78
+        ]
+       ],
+       "t": 71.0,
+       "dur": 2.2
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c4_p1",
+     "src": "abah-guru-sekumpul/34_c_muddy_swamp_road_martapura_footsteps.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1100,
+       "y": 750,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "DEKADE 1950-AN • BERJALAN KAKI",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "JALAN BECEK & RAWA MARTAPURA",
+       "t": 14.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c4_p2",
+     "src": "abah-guru-sekumpul/09_ponpes_darussalam_martapura_old.jpg",
+     "aspect": 1.4948,
+     "w": 760,
+     "t0": 47.6,
+     "keys": [
+      {
+       "t": 47.6,
+       "x": 2150,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PONPES DARUSSALAM MARTAPURA",
+       "t": 48.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c4_p3",
+     "src": "abah-guru-sekumpul/10_kh_anang_syarani_arif_portrait.jpg",
+     "aspect": 1.5699,
+     "w": 760,
+     "t0": 81.6,
+     "keys": [
+      {
+       "t": 81.6,
+       "x": 4950,
+       "y": 1800,
+       "r": -2.3,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. ANANG SYA'RANI ARIF",
+       "t": 82.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "MUHADDITS KAMPUNG MELAYU",
+       "t": 85.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 05 - Menyeberangi Lautan Menuju Bangil & Makkah",
+   "start": 449.0,
+   "duration": 125.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 7.25,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 7.62,
+     "x": 1050.0,
+     "y": 1265.0,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 8.0,
+     "x": 1050,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 17.75,
+     "x": 1050,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 18.18,
+     "x": 2833.8,
+     "y": 1750.5,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 18.6,
+     "x": 4617.5,
+     "y": 1721.1,
+     "z": 1.35,
+     "r": 0
+    },
+    {
+     "t": 33.0,
+     "x": 4617.5,
+     "y": 1721.1,
+     "z": 1.411,
+     "r": 0
+    },
+    {
+     "t": 33.4,
+     "x": 4983.8,
+     "y": 1750.5,
+     "z": 0.734,
+     "r": -1.5
+    },
+    {
+     "t": 33.8,
+     "x": 5350,
+     "y": 1780,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 37.45,
+     "x": 5350,
+     "y": 1780,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 37.88,
+     "x": 3887.4,
+     "y": 1310.2,
+     "z": 0.734,
+     "r": 1.4
+    },
+    {
+     "t": 38.3,
+     "x": 2424.9,
+     "y": 840.4,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 51.2,
+     "x": 2424.9,
+     "y": 840.4,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 51.6,
+     "x": 3887.4,
+     "y": 820.2,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 52.0,
+     "x": 5350,
+     "y": 800,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 86.6,
+     "x": 5350,
+     "y": 800,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 87.0,
+     "x": 4400.0,
+     "y": 1675.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 87.4,
+     "x": 3450,
+     "y": 2550,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 124.5,
+     "x": 3450,
+     "y": 2550,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    108.0
+   ],
+   "numCards": [
+    {
+     "x": 1050,
+     "y": 750,
+     "t": 0.4,
+     "kicker": "MENINGGALKAN TANAH KELAHIRAN",
+     "from": 1,
+     "to": 23,
+     "tRoll": 1.0,
+     "tRoll2": 3.0,
+     "unit": "TAHUN",
+     "sub": "MENYEBERANGI LAUTAN KE JAWA TIMUR"
+    }
+   ],
+   "maps": [
+    {
+     "which": "hijaz",
+     "x": 2250,
+     "y": 580,
+     "s": 0.72,
+     "focusT": 18.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 114.84,
+       "lat": -3.41,
+       "label": "MARTAPURA",
+       "t": 18.8,
+       "dy": -12
+      },
+      {
+       "lon": 112.78,
+       "lat": -7.6,
+       "label": "BANGIL, PASURUAN",
+       "t": 20.5,
+       "dy": -12
+      },
+      {
+       "lon": 39.82,
+       "lat": 21.42,
+       "label": "MAKKAH",
+       "t": 38.5,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         114.84,
+         -3.41
+        ],
+        [
+         112.78,
+         -7.6
+        ]
+       ],
+       "t": 19.2,
+       "dur": 2.4
+      },
+      {
+       "pts": [
+        [
+         112.78,
+         -7.6
+        ],
+        [
+         80.0,
+         8.0
+        ],
+        [
+         39.82,
+         21.42
+        ]
+       ],
+       "t": 37.5,
+       "dur": 3.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c5_p1",
+     "src": "abah-guru-sekumpul/35_c_wooden_ship_java_sea_departure.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 7.6,
+     "keys": [
+      {
+       "t": 7.6,
+       "x": 1050,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MENYEBERANGI LAUT JAWA",
+       "t": 8.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p2",
+     "src": "abah-guru-sekumpul/11_kh_syarwani_abdan_guru_bangil.jpg",
+     "aspect": 0.562,
+     "w": 500,
+     "t0": 33.4,
+     "keys": [
+      {
+       "t": 33.4,
+       "x": 5350,
+       "y": 1780,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. SYARWANI ABDAN (GURU BANGIL)",
+       "t": 34.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p3",
+     "src": "abah-guru-sekumpul/12_bangil_pasuruan_old_mosque.jpg",
+     "aspect": 0.888,
+     "w": 500,
+     "t0": 34.5,
+     "keys": [
+      {
+       "t": 34.5,
+       "x": 6020,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c5_p4",
+     "src": "abah-guru-sekumpul/13_masjidil_haram_1960s_archive.jpg",
+     "aspect": 1.7668,
+     "w": 760,
+     "t0": 51.6,
+     "keys": [
+      {
+       "t": 51.6,
+       "x": 5350,
+       "y": 800,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TANAH SUCI MAKKAH",
+       "t": 52.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c5_p5",
+     "src": "abah-guru-sekumpul/36_c_midnight_prayer_mat_tasbih_bangil.jpg",
+     "aspect": 1.4993,
+     "w": 780,
+     "t0": 87.0,
+     "keys": [
+      {
+       "t": 87.0,
+       "x": 3450,
+       "y": 2550,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SIYAHAH & TIRAKAT SEPERTIGA MALAM",
+       "t": 88.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "DZIKIR TAREKAT SAMMANIYAH",
+       "t": 91.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "MANDAT MURSYID",
+     "t": 108.0,
+     "x": 3720,
+     "y": 2740,
+     "rot": -8,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 06 - Dari Keraton Menuju Ar-Raudhah Sekumpul",
+   "start": 574.0,
+   "duration": 150.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 6.85,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 7.28,
+     "x": 2324.9,
+     "y": 1233.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 7.7,
+     "x": 3599.9,
+     "y": 1715.9,
+     "z": 1.42,
+     "r": 0
+    },
+    {
+     "t": 31.9,
+     "x": 3599.9,
+     "y": 1715.9,
+     "z": 1.484,
+     "r": 0
+    },
+    {
+     "t": 32.3,
+     "x": 2874.9,
+     "y": 1783.0,
+     "z": 0.749,
+     "r": -1.5
+    },
+    {
+     "t": 32.7,
+     "x": 2150,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 76.65,
+     "x": 2150,
+     "y": 1850,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 77.03,
+     "x": 2725.0,
+     "y": 1850.0,
+     "z": 0.749,
+     "r": 1.3
+    },
+    {
+     "t": 77.4,
+     "x": 3300,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 105.1,
+     "x": 3300,
+     "y": 1850,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 105.5,
+     "x": 3875.0,
+     "y": 1315.0,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 105.9,
+     "x": 4450,
+     "y": 780,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 115.25,
+     "x": 4450,
+     "y": 780,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 115.62,
+     "x": 4450.0,
+     "y": 1315.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 116.0,
+     "x": 4450,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 128.2,
+     "x": 4450,
+     "y": 1850,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 128.6,
+     "x": 5050.0,
+     "y": 1850.0,
+     "z": 0.734,
+     "r": -1.3
+    },
+    {
+     "t": 129.0,
+     "x": 5650,
+     "y": 1850,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 149.5,
+     "x": 5650,
+     "y": 1850,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 4450,
+     "y": 780,
+     "t": 105.5,
+     "day": "PUSAT PENGAJIAN SEKUMPUL",
+     "yearFrom": 1980,
+     "yearTo": 1989,
+     "yearT": 106.0,
+     "yearT2": 107.6
+    }
+   ],
+   "maps": [
+    {
+     "which": "banjar",
+     "x": 2100,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 7.2,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 114.84,
+       "lat": -3.41,
+       "label": "KERATON MARTAPURA",
+       "t": 8.0,
+       "dy": -12
+      },
+      {
+       "lon": 114.85,
+       "lat": -3.42,
+       "label": "SEKUMPUL",
+       "t": 10.5,
+       "dy": 14
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c6_p1",
+     "src": "abah-guru-sekumpul/14_keraton_martapura_mosque.jpg",
+     "aspect": 1.4925,
+     "w": 760,
+     "t0": 0.3,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1050,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MAJELIS AWAL • KERATON MARTAPURA",
+       "t": 1.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c6_p2",
+     "src": "abah-guru-sekumpul/15_penambang_intan_martapura_classic.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 32.3,
+     "keys": [
+      {
+       "t": 32.3,
+       "x": 2150,
+       "y": 1850,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENAMBANG INTAN & KAUM DU'AFA",
+       "t": 33.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "HARTA DISALURKAN KE FAKIR MISKIN",
+       "t": 48.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c6_p3",
+     "src": "abah-guru-sekumpul/16_sekumpul_majelis_taklim_crowd.jpg",
+     "aspect": 1.6393,
+     "w": 780,
+     "t0": 77.0,
+     "keys": [
+      {
+       "t": 77.0,
+       "x": 3300,
+       "y": 1850,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PEJABAT TINGGI & RAKYAT JELATA",
+       "t": 78.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c6_p4",
+     "src": "abah-guru-sekumpul/01_ar_raudhah_sekumpul_night.jpg",
+     "aspect": 2.2936,
+     "w": 780,
+     "t0": 115.6,
+     "keys": [
+      {
+       "t": 115.6,
+       "x": 4450,
+       "y": 1850,
+       "r": 2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MUSHOLA AR-RAUDHAH SEKUMPUL",
+       "t": 116.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c6_p5",
+     "src": "abah-guru-sekumpul/17_maulid_simtudduror_kitab.jpg",
+     "aspect": 1.5361,
+     "w": 540,
+     "t0": 128.6,
+     "keys": [
+      {
+       "t": 128.6,
+       "x": 5350,
+       "y": 1850,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SIMTUDDUROR",
+       "t": 129.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c6_p6",
+     "src": "abah-guru-sekumpul/18_dzikir_sammaniyah_assembly.jpg",
+     "aspect": 1.3333,
+     "w": 560,
+     "t0": 131.0,
+     "keys": [
+      {
+       "t": 131.0,
+       "x": 6000,
+       "y": 1850,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "MAJELIS MAULID & DZIKIR",
+       "t": 132.0,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 07 - Badai Fitnah, Hoaks, & Keteguhan Karang",
+   "start": 724.0,
+   "duration": 161.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 26.8,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 27.2,
+     "x": 1650.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.5
+    },
+    {
+     "t": 27.6,
+     "x": 2250,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 48.7,
+     "x": 2250,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 49.1,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.734,
+     "r": 1.4
+    },
+    {
+     "t": 49.5,
+     "x": 3450,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 111.0,
+     "x": 3450,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 111.4,
+     "x": 3450.0,
+     "y": 1300.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 111.8,
+     "x": 3450,
+     "y": 1850,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 140.4,
+     "x": 3450,
+     "y": 1850,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 140.8,
+     "x": 4050.0,
+     "y": 1850.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 141.2,
+     "x": 4650,
+     "y": 1850,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 160.5,
+     "x": 4650,
+     "y": 1850,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    35.0,
+    52.0
+   ],
+   "docCards": [
+    {
+     "x": 2250,
+     "y": 750,
+     "w": 840,
+     "h": 480,
+     "t": 27.2,
+     "header": "FITNAH & PENYINGKIRAN",
+     "lines": [
+      {
+       "text": "TUDUHAN: MENYEBARKAN ALIRAN SESAT",
+       "t": 27.8,
+       "strikeAt": 31.0
+      },
+      {
+       "text": "FITNAH: DUKUN TUKANG SIHIR",
+       "t": 29.0,
+       "strikeAt": 32.5
+      },
+      {
+       "text": "DIKELUARKAN DARI BARISAN PENGAJAR",
+       "t": 33.5,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "AHLUS SUNNAH",
+      "t": 35.0
+     }
+    },
+    {
+     "x": 3450,
+     "y": 1850,
+     "w": 860,
+     "h": 460,
+     "t": 111.4,
+     "header": "KETEGUHAN PRINSIP SANG GURU",
+     "lines": [
+      {
+       "text": "\"JANGAN PERNAH MEMBALAS ORANG YANG MEMFITNAH!\"",
+       "t": 112.0,
+       "red": true
+      },
+      {
+       "text": "\"BIARKAN CACI MAKI BERHENTI DI TELINGA KITA.\"",
+       "t": 116.5
+      },
+      {
+       "text": "\"DOAKAN AGAR PINTU HIDAYAH TERBUKA.\"",
+       "t": 122.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c7_p1",
+     "src": "abah-guru-sekumpul/37_c_slander_torn_notice_shadowed_desk.jpg",
+     "aspect": 1.3333,
+     "w": 780,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1050,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "UJIAN HASUT & PENGKHIANATAN",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c7_p2",
+     "src": "abah-guru-sekumpul/29_c_night_veranda_poison_cup_smoke.jpg",
+     "aspect": 1.4993,
+     "w": 740,
+     "t0": 49.0,
+     "keys": [
+      {
+       "t": 49.0,
+       "x": 3450,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "BERITA BOHONG KEMATIAN",
+       "t": 49.8,
+       "pos": "topRightRed"
+      },
+      {
+       "text": "RACUN MAUT 1997",
+       "t": 54.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "c7_p3",
+     "src": "abah-guru-sekumpul/19_risalah_mubarakah_manaqib_samman.jpg",
+     "aspect": 0.671,
+     "w": 560,
+     "t0": 140.8,
+     "keys": [
+      {
+       "t": 140.8,
+       "x": 4650,
+       "y": 1850,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "RISALAH MUBARAKAH • KARYA ILMIAH",
+       "t": 141.5,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "FONDASI SYARIAT & MAZHAB SYAFI'I",
+       "t": 146.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HOAKS WAFAT",
+     "t": 52.0,
+     "x": 3650,
+     "y": 900,
+     "rot": -9,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 08 - Kemarau 1982 & Hujan Pohon Pisang",
+   "start": 885.0,
+   "duration": 95.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 29.25,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 29.62,
+     "x": 1650.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 30.0,
+     "x": 2250,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 41.25,
+     "x": 2250,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 41.62,
+     "x": 2850.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 42.0,
+     "x": 3450,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 63.4,
+     "x": 3450,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 63.8,
+     "x": 4050.0,
+     "y": 1250.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 64.2,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 94.5,
+     "x": 4650,
+     "y": 1750,
+     "z": 1.12,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    76.0
+   ],
+   "dateCards": [
+    {
+     "x": 2250,
+     "y": 750,
+     "t": 29.6,
+     "day": "KEMARAU PANJANG MARTAPURA",
+     "yearFrom": 1975,
+     "yearTo": 1982,
+     "yearT": 30.2,
+     "yearT2": 31.8
+    }
+   ],
+   "prints": [
+    {
+     "id": "c8_p1",
+     "src": "abah-guru-sekumpul/20_martapura_1982_dry_river_archive.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1050,
+       "y": 750,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SUMUR MENGERING • SAWAH RETAK",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p2",
+     "src": "abah-guru-sekumpul/38_c_cracked_drought_ricefield_banana_tree.jpg",
+     "aspect": 2.0492,
+     "w": 760,
+     "t0": 41.6,
+     "keys": [
+      {
+       "t": 41.6,
+       "x": 3450,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "TANGIS WARGA MEMOHON HUJAN",
+       "t": 42.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c8_p3",
+     "src": "abah-guru-sekumpul/39_c_sudden_dark_rainclouds_banana_leaves.jpg",
+     "aspect": 1.4993,
+     "w": 800,
+     "t0": 63.8,
+     "keys": [
+      {
+       "t": 63.8,
+       "x": 4650,
+       "y": 1750,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "POHON PISANG DIGOYANGKAN",
+       "t": 64.6,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "AWAN HITAM & HUJAN LEBAT",
+       "t": 72.0,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HUJAN TURUN",
+     "t": 76.0,
+     "x": 4880,
+     "y": 1930,
+     "rot": -9,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 09 - Saksi Terpercaya, Papua, & Karamah Istiqamah",
+   "start": 980.0,
+   "duration": 85.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1100,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 33.6,
+     "x": 1100,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 34.0,
+     "x": 3054.2,
+     "y": 1046.0,
+     "z": 0.72,
+     "r": 1.5
+    },
+    {
+     "t": 34.4,
+     "x": 5008.3,
+     "y": 1341.9,
+     "z": 1.15,
+     "r": 0
+    },
+    {
+     "t": 37.3,
+     "x": 5008.3,
+     "y": 1341.9,
+     "z": 1.202,
+     "r": 0
+    },
+    {
+     "t": 37.9,
+     "x": 4285.6,
+     "y": 1324.5,
+     "z": 0.828,
+     "r": -1.2
+    },
+    {
+     "t": 38.5,
+     "x": 3562.8,
+     "y": 1307.0,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 44.2,
+     "x": 3562.8,
+     "y": 1307.0,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 44.6,
+     "x": 4581.4,
+     "y": 1543.5,
+     "z": 0.749,
+     "r": 1.3
+    },
+    {
+     "t": 45.0,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 57.5,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 57.9,
+     "x": 6125.0,
+     "y": 1780.0,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 58.3,
+     "x": 6650,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 75.25,
+     "x": 6650,
+     "y": 1780,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 75.62,
+     "x": 6650.0,
+     "y": 2115.0,
+     "z": 0.749,
+     "r": 1.2
+    },
+    {
+     "t": 76.0,
+     "x": 6650,
+     "y": 2450,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 84.5,
+     "x": 6650,
+     "y": 2450,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    83.5
+   ],
+   "maps": [
+    {
+     "which": "singapore",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 34.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 138.9,
+       "lat": -4.0,
+       "label": "PEDALAMAN PAPUA",
+       "t": 34.8,
+       "dy": -12
+      },
+      {
+       "lon": 114.85,
+       "lat": -3.42,
+       "label": "SEKUMPUL",
+       "t": 37.5,
+       "dy": -12
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         138.9,
+         -4.0
+        ],
+        [
+         128.0,
+         -3.7
+        ],
+        [
+         114.85,
+         -3.42
+        ]
+       ],
+       "t": 35.2,
+       "dur": 3.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c9_p1",
+     "src": "abah-guru-sekumpul/02_kh_semman_mulia_martapura.jpg",
+     "aspect": 0.904,
+     "w": 540,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 850,
+       "y": 750,
+       "r": -2.5,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SAKSI: HJ. SITI RAHMAH & KH. SEMMAN",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c9_p2",
+     "src": "abah-guru-sekumpul/29_c_night_veranda_poison_cup_smoke.jpg",
+     "aspect": 1.4993,
+     "w": 540,
+     "t0": 2.0,
+     "keys": [
+      {
+       "t": 2.0,
+       "x": 1480,
+       "y": 750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c9_p3",
+     "src": "abah-guru-sekumpul/22_papua_muslim_community_archive.jpg",
+     "aspect": 1.4925,
+     "w": 760,
+     "t0": 44.6,
+     "keys": [
+      {
+       "t": 44.6,
+       "x": 5600,
+       "y": 1780,
+       "r": -1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KISAH LISAN MASYHUR JAMAAH PAPUA",
+       "t": 45.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "TERSEBAR LUAS • NON-DOKUMEN FORMAL",
+       "t": 47.0,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "c9_p4",
+     "src": "abah-guru-sekumpul/21_gus_dur_sekumpul_martapura.jpg",
+     "aspect": 1.5221,
+     "w": 760,
+     "t0": 57.9,
+     "keys": [
+      {
+       "t": 57.9,
+       "x": 6650,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "SILATURAHMI PRESIDEN GUS DUR",
+       "t": 58.6,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 6650,
+     "y": 2480,
+     "w": 820,
+     "h": 340,
+     "t": 75.5,
+     "header": "PESAN SPIRITUAL ABAH GURU",
+     "lines": [
+      {
+       "text": "\"KARAMAH PALING AGUNG DI SISI ALLAH\"",
+       "t": 76.2
+      },
+      {
+       "text": "\"HANYALAH SATU: ISTIQAMAH!\"",
+       "t": 79.0,
+       "red": true
+      }
+     ],
+     "stamp": {
+      "text": "ISTIQAMAH",
+      "t": 83.5
+     }
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 3.0,
+     "dur": 0.4,
+     "fromPrint": "c9_p1",
+     "toPrint": "c9_p2"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "title": "Chapter 10 - Sepuluh Hari di Singapura & Wasiat Akhlak",
+   "start": 1065.0,
+   "duration": 105.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 16.65,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 17.02,
+     "x": 1600.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 17.4,
+     "x": 2150,
+     "y": 750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 25.25,
+     "x": 2150,
+     "y": 750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 25.62,
+     "x": 2150.0,
+     "y": 1250.0,
+     "z": 0.734,
+     "r": -1.4
+    },
+    {
+     "t": 26.0,
+     "x": 2150,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 43.7,
+     "x": 2150,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 44.1,
+     "x": 2800.0,
+     "y": 1750.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 44.5,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 71.85,
+     "x": 3450,
+     "y": 1750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 72.28,
+     "x": 3175.2,
+     "y": 1386.5,
+     "z": 0.734,
+     "r": -1.5
+    },
+    {
+     "t": 72.7,
+     "x": 2900.4,
+     "y": 1023.1,
+     "z": 1.32,
+     "r": 0
+    },
+    {
+     "t": 76.9,
+     "x": 2900.4,
+     "y": 1023.1,
+     "z": 1.379,
+     "r": 0
+    },
+    {
+     "t": 77.45,
+     "x": 3231.6,
+     "y": 1165.0,
+     "z": 0.95,
+     "r": 1.2
+    },
+    {
+     "t": 78.0,
+     "x": 3562.8,
+     "y": 1307.0,
+     "z": 1.38,
+     "r": 0
+    },
+    {
+     "t": 85.2,
+     "x": 3562.8,
+     "y": 1307.0,
+     "z": 1.442,
+     "r": 0
+    },
+    {
+     "t": 85.6,
+     "x": 4581.4,
+     "y": 1543.5,
+     "z": 0.749,
+     "r": -1.4
+    },
+    {
+     "t": 86.0,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 104.5,
+     "x": 5600,
+     "y": 1780,
+     "z": 1.11,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 4500,
+     "y": 750,
+     "t": 72.2,
+     "day": "9 AGUSTUS • 4 RAJAB 1426 H • 20.30 WITA",
+     "yearFrom": 2000,
+     "yearTo": 2005,
+     "yearT": 72.8,
+     "yearT2": 74.2
+    }
+   ],
+   "numCards": [
+    {
+     "x": 2150,
+     "y": 750,
+     "t": 17.0,
+     "kicker": "PERAWATAN RS MOUNT ELIZABETH SINGAPURA",
+     "from": 1,
+     "to": 10,
+     "tRoll": 17.6,
+     "tRoll2": 19.6,
+     "unit": "HARI",
+     "sub": "KERINDUAN PULANG KE SEKUMPUL"
+    },
+    {
+     "x": 3450,
+     "y": 1750,
+     "t": 44.0,
+     "kicker": "WARISAN AKHLAK TERAKHIR",
+     "from": 1,
+     "to": 10,
+     "tRoll": 44.6,
+     "tRoll2": 46.8,
+     "unit": "WASIAT",
+     "sub": "MULIAKAN ULAMA • MURAH HATI • JANGAN TAMAK"
+    }
+   ],
+   "maps": [
+    {
+     "which": "singapore",
+     "x": 2550,
+     "y": 620,
+     "s": 0.72,
+     "focusT": 72.0,
+     "focusCountry": "Indonesia",
+     "markers": [
+      {
+       "lon": 103.83,
+       "lat": 1.3,
+       "label": "RS MOUNT ELIZABETH SINGAPURA",
+       "t": 72.8,
+       "dy": -12
+      },
+      {
+       "lon": 114.76,
+       "lat": -3.44,
+       "label": "BANDARA SYAMSUDIN NOOR",
+       "t": 77.0,
+       "dy": -14
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         103.83,
+         1.3
+        ],
+        [
+         109.0,
+         -1.5
+        ],
+        [
+         114.76,
+         -3.44
+        ]
+       ],
+       "t": 74.0,
+       "dur": 3.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "c10_p1",
+     "src": "abah-guru-sekumpul/23_mount_elizabeth_hospital_singapore.jpg",
+     "aspect": 1.3333,
+     "w": 760,
+     "t0": 0.4,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1050,
+       "y": 750,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "RS MOUNT ELIZABETH SINGAPURA",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c10_p2",
+     "src": "abah-guru-sekumpul/40_c_hospital_window_rain_singapore_night.jpg",
+     "aspect": 1.4993,
+     "w": 760,
+     "t0": 25.6,
+     "keys": [
+      {
+       "t": 25.6,
+       "x": 2150,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "RINDU SEKUMPUL DI ATAS RANJANG SAKIT",
+       "t": 26.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c10_p3",
+     "src": "abah-guru-sekumpul/42_c_ten_scrolls_moral_bequests_closing.jpg",
+     "aspect": 1.4993,
+     "w": 580,
+     "t0": 47.0,
+     "keys": [
+      {
+       "t": 47.0,
+       "x": 3450,
+       "y": 2320,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "id": "c10_p4",
+     "src": "abah-guru-sekumpul/24_syamsudin_noor_airport_archive.jpg",
+     "aspect": 1.8051,
+     "w": 540,
+     "t0": 85.5,
+     "keys": [
+      {
+       "t": 85.5,
+       "x": 5200,
+       "y": 1780,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "BANDARA SYAMSUDIN NOOR",
+       "t": 86.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c10_p5",
+     "src": "abah-guru-sekumpul/41_c_tarmac_night_waiting_lantern_crowd.jpg",
+     "aspect": 1.4993,
+     "w": 560,
+     "t0": 87.5,
+     "keys": [
+      {
+       "t": 87.5,
+       "x": 5950,
+       "y": 1780,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "PENANTIAN MALAM PENUH TANGIS",
+       "t": 88.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "title": "Chapter 11 - Subuh 5 Rajab, Jutaan Umat, & Warisan Abadi",
+   "start": 1170.0,
+   "duration": 88.72,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 1050,
+     "y": 750,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 9.25,
+     "x": 1050,
+     "y": 750,
+     "z": 1.045,
+     "r": 0
+    },
+    {
+     "t": 9.62,
+     "x": 1600.0,
+     "y": 750.0,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 10.0,
+     "x": 2150,
+     "y": 750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 24.5,
+     "x": 2150,
+     "y": 750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 24.9,
+     "x": 2725.0,
+     "y": 1250.0,
+     "z": 0.749,
+     "r": 1.5
+    },
+    {
+     "t": 25.3,
+     "x": 3300,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 40.25,
+     "x": 3300,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 40.62,
+     "x": 3875.0,
+     "y": 1750.0,
+     "z": 0.749,
+     "r": -1.3
+    },
+    {
+     "t": 41.0,
+     "x": 4450,
+     "y": 1750,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 52.5,
+     "x": 4450,
+     "y": 1750,
+     "z": 1.087,
+     "r": 0
+    },
+    {
+     "t": 52.9,
+     "x": 5000.0,
+     "y": 1750.0,
+     "z": 0.734,
+     "r": 1.5
+    },
+    {
+     "t": 53.3,
+     "x": 5550,
+     "y": 1750,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 60.7,
+     "x": 5550,
+     "y": 1750,
+     "z": 1.066,
+     "r": 0
+    },
+    {
+     "t": 61.1,
+     "x": 5550.0,
+     "y": 1285.0,
+     "z": 0.72,
+     "r": -1.2
+    },
+    {
+     "t": 61.5,
+     "x": 5550,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 88.22,
+     "x": 5550,
+     "y": 820,
+     "z": 1.08,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    57.0
+   ],
+   "dateCards": [
+    {
+     "x": 1050,
+     "y": 750,
+     "t": 0.4,
+     "day": "RABU SUBUH • 5 RAJAB 1426 H • 05.10 WITA",
+     "yearFrom": 2000,
+     "yearTo": 2005,
+     "yearT": 1.0,
+     "yearT2": 2.8
+    }
+   ],
+   "numCards": [
+    {
+     "x": 2150,
+     "y": 750,
+     "t": 9.8,
+     "kicker": "PULANG KE RAHMATULLAH",
+     "from": 1,
+     "to": 63,
+     "tRoll": 10.4,
+     "tRoll2": 13.0,
+     "unit": "TAHUN",
+     "sub": "USIA SANG KEKASIH ALLAH"
+    }
+   ],
+   "prints": [
+    {
+     "id": "c11_p1",
+     "src": "abah-guru-sekumpul/25_abah_guru_sekumpul_seniors_smile.jpg",
+     "aspect": 1.7825,
+     "w": 580,
+     "t0": 13.5,
+     "keys": [
+      {
+       "t": 13.5,
+       "x": 2150,
+       "y": 1550,
+       "r": -2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KH. MUHAMMAD ZAINI BIN ABDUL GHANI",
+       "t": 14.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c11_p2",
+     "src": "abah-guru-sekumpul/27_putra_guru_sekumpul_amin_hafi_badali.jpg",
+     "aspect": 1.7825,
+     "w": 700,
+     "t0": 25.0,
+     "keys": [
+      {
+       "t": 25.0,
+       "x": 3300,
+       "y": 1750,
+       "r": 2.0,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "AMIN BADALI & AHMAD HAFI BADALI",
+       "t": 25.8,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c11_p3",
+     "src": "abah-guru-sekumpul/26_kubah_abah_guru_sekumpul_martapura.jpg",
+     "aspect": 1.3333,
+     "w": 740,
+     "t0": 40.6,
+     "keys": [
+      {
+       "t": 40.6,
+       "x": 4450,
+       "y": 1750,
+       "r": -2.2,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "KUBAH AR-RAUDHAH SEKUMPUL",
+       "t": 41.4,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "c11_p4",
+     "src": "abah-guru-sekumpul/28_haul_sekumpul_millions_crowd.jpg",
+     "aspect": 1.7794,
+     "w": 780,
+     "t0": 53.0,
+     "keys": [
+      {
+       "t": 53.0,
+       "x": 5550,
+       "y": 1750,
+       "r": 1.8,
+       "s": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "text": "HAUL AGUNG 5 RAJAB • JUTAAN UMAT",
+       "t": 53.8,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "docCards": [
+    {
+     "x": 5550,
+     "y": 820,
+     "w": 860,
+     "h": 440,
+     "t": 61.0,
+     "header": "WARISAN ABADI ABAH GURU SEKUMPUL",
+     "lines": [
+      {
+       "text": "1. MEMAAFKAN SAAT DIFITNAH",
+       "t": 62.5
+      },
+      {
+       "text": "2. MEMBERI SAAT KELAPARAN",
+       "t": 67.5
+      },
+      {
+       "text": "3. MENCINTAI RASULULLAH HINGGA AKHIR HAYAT",
+       "t": 73.0,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "t": 41.2,
+     "dur": 0.4,
+     "fromPrint": "c11_p2",
+     "toPrint": "c11_p3"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HAUL 5 RAJAB",
+     "t": 57.0,
+     "x": 5760,
+     "y": 1930,
+     "rot": -8,
+     "size": 52
+    }
+   ]
+  }
+ ]
+}

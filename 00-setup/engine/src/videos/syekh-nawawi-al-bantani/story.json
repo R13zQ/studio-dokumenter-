@@ -1,0 +1,3167 @@
+{
+ "duration": 1525.02,
+ "fps": 15,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "Chapter 01 - Misteri di Gang Sempit Mekkah",
+   "start": 0.0,
+   "duration": 72.3,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 9.68,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 10.02,
+     "x": 1605,
+     "y": 640,
+     "z": 0.72,
+     "r": -1.6
+    },
+    {
+     "t": 10.43,
+     "x": 2250,
+     "y": 740,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 19.02,
+     "x": 2250,
+     "y": 740,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 19.36,
+     "x": 2750,
+     "y": 780,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 19.77,
+     "x": 3250,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 31.72,
+     "x": 3250,
+     "y": 820,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 32.06,
+     "x": 3750,
+     "y": 800,
+     "z": 0.691,
+     "r": -1.3
+    },
+    {
+     "t": 32.47,
+     "x": 4250,
+     "y": 780,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 37.72,
+     "x": 4250,
+     "y": 780,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 38.06,
+     "x": 4850,
+     "y": 820,
+     "z": 0.677,
+     "r": 1.5
+    },
+    {
+     "t": 38.47,
+     "x": 5450,
+     "y": 860,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 72.3,
+     "x": 5450,
+     "y": 850,
+     "z": 0.98,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    36.22
+   ],
+   "flashes": [
+    0.05
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "SYI'IB ALI, MAKKAH",
+     "yearFrom": 1880,
+     "yearTo": 1885,
+     "yearT": 0.7,
+     "yearT2": 1.6
+    }
+   ],
+   "prints": [
+    {
+     "id": "p02",
+     "src": "syekh-nawawi-al-bantani/02_mekka_snouck_1885_street.jpg",
+     "aspect": 1.3021,
+     "w": 920,
+     "keys": [
+      {
+       "t": 18.57,
+       "x": 2250,
+       "y": 740,
+       "s": 1,
+       "r": -1.8
+      },
+      {
+       "t": 19.42,
+       "x": 1980,
+       "y": 620,
+       "s": 0.54,
+       "r": -6
+      }
+     ],
+     "t0": 10.18,
+     "from": [
+      -140,
+      200,
+      7
+     ],
+     "labels": [
+      {
+       "text": "500 METER DARI MASJIDIL HARAM",
+       "t": 10.48,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p35",
+     "src": "syekh-nawawi-al-bantani/35_c_worn_robe_straw_mat.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 19.52,
+       "x": 3250,
+       "y": 820,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 19.52,
+     "from": [
+      220,
+      -90,
+      8
+     ],
+     "labels": [
+      {
+       "text": "JUBAH USANG & TIKAR SEDERHANA",
+       "t": 19.919999999999998,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p01",
+     "src": "syekh-nawawi-al-bantani/01_snouck_hurgronje_portrait.jpg",
+     "aspect": 0.784,
+     "w": 620,
+     "keys": [
+      {
+       "t": 32.22,
+       "x": 4250,
+       "y": 780,
+       "s": 1,
+       "r": -1.4
+      }
+     ],
+     "t0": 32.22,
+     "from": [
+      160,
+      180,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "SNOUCK HURGRONJE",
+       "t": 32.519999999999996,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "SAMARAN: HAJI ABDUL GHOFAR",
+       "t": 34.72,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.5,
+      "cyFrac": 0.34,
+      "rxFrac": 0.28,
+      "ryFrac": 0.24,
+      "t": 35.22,
+      "seed": 2
+     }
+    },
+    {
+     "id": "p03",
+     "src": "syekh-nawawi-al-bantani/03_masjidil_haram_1885_snouck.jpg",
+     "aspect": 1.2453,
+     "w": 920,
+     "keys": [
+      {
+       "t": 38.22,
+       "x": 5450,
+       "y": 860,
+       "s": 1,
+       "r": 1.2
+      }
+     ],
+     "t0": 38.22,
+     "from": [
+      -160,
+      200,
+      6
+     ],
+     "labels": [
+      {
+       "text": "SYEKH NAWAWI AL-BANTANI",
+       "t": 38.72,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p01",
+     "toPrint": "p03",
+     "t": 38.82,
+     "sag": 65
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Chapter 02 - Darah Ulama di Tanah Terjajah",
+   "start": 72.3,
+   "duration": 92.35,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.6,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 3.98,
+     "x": 1668,
+     "y": 1115,
+     "z": 0.72,
+     "r": -2.0
+    },
+    {
+     "t": 4.45,
+     "x": 2376.1,
+     "y": 1690.1,
+     "z": 1.22,
+     "r": 0
+    },
+    {
+     "t": 34.64,
+     "x": 2376.1,
+     "y": 1690.1,
+     "z": 1.31,
+     "r": 0
+    },
+    {
+     "t": 34.98,
+     "x": 2988,
+     "y": 1275,
+     "z": 0.706,
+     "r": 1.6
+    },
+    {
+     "t": 35.39,
+     "x": 3600,
+     "y": 860,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 69.96,
+     "x": 3600,
+     "y": 860,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 70.3,
+     "x": 4150,
+     "y": 870,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 70.71,
+     "x": 4700,
+     "y": 880,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 75.96,
+     "x": 4700,
+     "y": 880,
+     "z": 1.071,
+     "r": 0
+    },
+    {
+     "t": 76.3,
+     "x": 5225,
+     "y": 860,
+     "z": 0.691,
+     "r": 1.3
+    },
+    {
+     "t": 76.71,
+     "x": 5750,
+     "y": 840,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 92.35,
+     "x": 5750,
+     "y": 830,
+     "z": 1.02,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "TANARA, BANTEN (1230 H)",
+     "yearFrom": 1805,
+     "yearTo": 1813,
+     "yearT": 0.65,
+     "yearT2": 1.5
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 1950,
+     "y": 1300,
+     "s": 0.72,
+     "focusT": 4.2,
+     "focusCountry": "Netherlands Indies",
+     "focusRgb": "184,38,43",
+     "markers": [
+      {
+       "lon": 106.35,
+       "lat": -6.02,
+       "label": "TANARA",
+       "t": 4.5,
+       "dx": -10,
+       "dy": -10
+      }
+     ],
+     "labels": [
+      {
+       "lon": 110.2,
+       "lat": -7.3,
+       "text": "PULAU JAWA (1880)",
+       "size": 34
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p04",
+     "src": "syekh-nawawi-al-bantani/04_masjid_tanara_banten.jpg",
+     "aspect": 1.3333,
+     "w": 740,
+     "keys": [
+      {
+       "t": 5.5,
+       "x": 2076.1,
+       "y": 1650.1,
+       "s": 1,
+       "r": -2.2
+      }
+     ],
+     "t0": 5.5,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "KAMPUNG TANARA, SERANG",
+       "t": 6.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p05",
+     "src": "syekh-nawawi-al-bantani/05_keraton_surosowan_banten_ruins.jpg",
+     "aspect": 1.5015,
+     "w": 860,
+     "keys": [
+      {
+       "t": 35.14,
+       "x": 3600,
+       "y": 860,
+       "s": 1,
+       "r": 1.5
+      }
+     ],
+     "t0": 35.14,
+     "from": [
+      180,
+      -100,
+      7
+     ],
+     "labels": [
+      {
+       "text": "KESULTANAN BANTEN DIBUBARKAN",
+       "t": 35.64,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p36",
+     "src": "syekh-nawawi-al-bantani/36_c_dim_oil_lamp_tanara.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 70.46,
+       "x": 4700,
+       "y": 880,
+       "s": 1,
+       "r": -1.6
+      }
+     ],
+     "t0": 70.46,
+     "from": [
+      220,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "BELAJAR SEJAK USIA 5 TAHUN",
+       "t": 70.86,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p06",
+     "src": "syekh-nawawi-al-bantani/06_surau_banten_old_mosque.jpg",
+     "aspect": 1.3089,
+     "w": 840,
+     "keys": [
+      {
+       "t": 76.46,
+       "x": 5750,
+       "y": 840,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 76.46,
+     "from": [
+      -140,
+      -110,
+      6
+     ],
+     "labels": [
+      {
+       "text": "KH. UMAR BIN ARABI & NYAI ZUBAEDAH",
+       "t": 76.96,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Chapter 03 - Langkah Kaki Penuh Peluh di Tanah Jawa",
+   "start": 164.65,
+   "duration": 106.99,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 780,
+     "z": 1.0
+    },
+    {
+     "t": 45.67,
+     "x": 1150,
+     "y": 780,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 46.01,
+     "x": 2807,
+     "y": 1329,
+     "z": 0.749,
+     "r": -1.8
+    },
+    {
+     "t": 46.42,
+     "x": 4463.4,
+     "y": 1878.8,
+     "z": 1.18,
+     "r": 0
+    },
+    {
+     "t": 62.68,
+     "x": 4463.4,
+     "y": 1878.8,
+     "z": 1.269,
+     "r": 0
+    },
+    {
+     "t": 63.02,
+     "x": 4907,
+     "y": 1379,
+     "z": 0.662,
+     "r": 1.4
+    },
+    {
+     "t": 63.43,
+     "x": 5350,
+     "y": 880,
+     "z": 0.92,
+     "r": 0
+    },
+    {
+     "t": 106.99,
+     "x": 5350,
+     "y": 870,
+     "z": 0.97,
+     "r": 0
+    }
+   ],
+   "maps": [
+    {
+     "which": "java",
+     "x": 3400,
+     "y": 1300,
+     "s": 0.72,
+     "focusT": 46.27,
+     "focusCountry": "Netherlands Indies",
+     "focusRgb": "58,108,168",
+     "markers": [
+      {
+       "lon": 106.35,
+       "lat": -6.02,
+       "label": "TANARA",
+       "t": 46.67
+      },
+      {
+       "lon": 107.44,
+       "lat": -6.55,
+       "label": "PURWAKARTA",
+       "t": 48.27,
+       "dy": 12
+      },
+      {
+       "lon": 112.75,
+       "lat": -7.25,
+       "label": "JAWA TIMUR",
+       "t": 50.77
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.35,
+         -6.02
+        ],
+        [
+         107.44,
+         -6.55
+        ],
+        [
+         110.42,
+         -6.97
+        ],
+        [
+         112.75,
+         -7.25
+        ]
+       ],
+       "t": 47.27,
+       "dur": 4.2
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p37",
+     "src": "syekh-nawawi-al-bantani/37_c_dusty_road_sarung_satchel.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 0.2,
+       "x": 1150,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 0.2,
+     "from": [
+      -160,
+      180,
+      6
+     ],
+     "labels": [
+      {
+       "text": "KAKI TELANJANG MENYUSURI JAWA",
+       "t": 1.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p07",
+     "src": "syekh-nawawi-al-bantani/07_west_java_rural_road_1890.jpg",
+     "aspect": 1.2077,
+     "w": 760,
+     "keys": [
+      {
+       "t": 49.27,
+       "x": 4003.3999999999996,
+       "y": 1918.8,
+       "s": 1,
+       "r": -2.0
+      }
+     ],
+     "t0": 49.27,
+     "from": [
+      -140,
+      140,
+      5
+     ],
+     "labels": [
+      {
+       "text": "BERGURU KEPADA KIAI YUSUF",
+       "t": 49.77,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p08",
+     "src": "syekh-nawawi-al-bantani/08_pesantren_santri_java_archival.jpg",
+     "aspect": 1.4388,
+     "w": 940,
+     "keys": [
+      {
+       "t": 63.28,
+       "x": 5350,
+       "y": 880,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 63.28,
+     "from": [
+      200,
+      -90,
+      7
+     ],
+     "labels": [
+      {
+       "text": "MENYALIN KITAB & MENGULANG HAFALAN",
+       "t": 63.78,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p07",
+     "toPrint": "p08",
+     "t": 64.08,
+     "sag": 70
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "title": "Chapter 04 - Ombak Samudra dan Lapar di Negeri Asing",
+   "start": 271.64,
+   "duration": 121.8,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 7.86,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 8.2,
+     "x": 1580,
+     "y": 660,
+     "z": 0.72,
+     "r": -1.7
+    },
+    {
+     "t": 8.61,
+     "x": 2200,
+     "y": 780,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 13.76,
+     "x": 2200,
+     "y": 780,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 14.1,
+     "x": 2825,
+     "y": 800,
+     "z": 0.619,
+     "r": 1.5
+    },
+    {
+     "t": 14.51,
+     "x": 3450,
+     "y": 820,
+     "z": 0.86,
+     "r": 0
+    },
+    {
+     "t": 56.94,
+     "x": 3450,
+     "y": 820,
+     "z": 0.936,
+     "r": 0
+    },
+    {
+     "t": 57.28,
+     "x": 4075,
+     "y": 830,
+     "z": 0.648,
+     "r": -1.4
+    },
+    {
+     "t": 57.69,
+     "x": 4700,
+     "y": 840,
+     "z": 1.02,
+     "r": 0
+    },
+    {
+     "t": 82.58,
+     "x": 4700,
+     "y": 840,
+     "z": 1.092,
+     "r": 0
+    },
+    {
+     "t": 82.92,
+     "x": 5275,
+     "y": 830,
+     "z": 0.677,
+     "r": 1.3
+    },
+    {
+     "t": 83.33,
+     "x": 5850,
+     "y": 820,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 121.8,
+     "x": 5850,
+     "y": 810,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "PELAYARAN PERDANA (15 TAHUN)",
+     "yearFrom": 1815,
+     "yearTo": 1828,
+     "yearT": 0.7,
+     "yearT2": 1.5
+    }
+   ],
+   "prints": [
+    {
+     "id": "p38",
+     "src": "syekh-nawawi-al-bantani/38_c_stormy_wooden_sailing_ship.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 8.26,
+       "x": 2200,
+       "y": 780,
+       "s": 1,
+       "r": -1.6
+      }
+     ],
+     "t0": 8.26,
+     "from": [
+      -140,
+      180,
+      7
+     ],
+     "labels": [
+      {
+       "text": "SAMUDRA HINDIA BERBULAN-BULAN",
+       "t": 8.76,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p09",
+     "src": "syekh-nawawi-al-bantani/09_batavia_harbor_19th_century.jpg",
+     "aspect": 1.4663,
+     "w": 740,
+     "keys": [
+      {
+       "t": 14.26,
+       "x": 3020,
+       "y": 820,
+       "s": 1,
+       "r": -2.0
+      }
+     ],
+     "t0": 14.26,
+     "from": [
+      -120,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "PELABUHAN BATAVIA",
+       "t": 14.66,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p10",
+     "src": "syekh-nawawi-al-bantani/10_jeddah_port_1880s_snouck.jpg",
+     "aspect": 1.6978,
+     "w": 760,
+     "keys": [
+      {
+       "t": 35.74,
+       "x": 3880,
+       "y": 820,
+       "s": 1,
+       "r": 2.0
+      }
+     ],
+     "t0": 35.74,
+     "from": [
+      140,
+      -100,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "PELABUHAN JEDDAH, HIJAZ",
+       "t": 36.14,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p39",
+     "src": "syekh-nawawi-al-bantani/39_c_dates_zamzam_handcopy.jpg",
+     "aspect": 1.4903,
+     "w": 880,
+     "keys": [
+      {
+       "t": 57.44,
+       "x": 4700,
+       "y": 840,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 57.44,
+     "from": [
+      180,
+      160,
+      7
+     ],
+     "labels": [
+      {
+       "text": "KURMA KERING & SALINAN TANGAN",
+       "t": 57.839999999999996,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.5,
+      "cyFrac": 0.52,
+      "rxFrac": 0.34,
+      "ryFrac": 0.25,
+      "t": 58.94,
+      "seed": 4
+     }
+    },
+    {
+     "id": "p11",
+     "src": "syekh-nawawi-al-bantani/11_masjid_nabawi_1900_archive.jpg",
+     "aspect": 1.4245,
+     "w": 900,
+     "keys": [
+      {
+       "t": 83.08,
+       "x": 5850,
+       "y": 820,
+       "s": 1,
+       "r": 1.3
+      }
+     ],
+     "t0": 83.08,
+     "from": [
+      -160,
+      140,
+      6
+     ],
+     "labels": [
+      {
+       "text": "SYEKH AHMAD ZAINI DAHLAN",
+       "t": 83.48,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "SYEKH AHMAD KHATIB SAMBAS",
+       "t": 87.08,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p09",
+     "toPrint": "p10",
+     "t": 36.14,
+     "sag": 55
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "title": "Chapter 05 - Pulang untuk Melawan, Lalu Dikepung Mata-Mata",
+   "start": 393.44,
+   "duration": 120.11,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 20.92,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 21.26,
+     "x": 1580,
+     "y": 660,
+     "z": 0.72,
+     "r": -1.6
+    },
+    {
+     "t": 21.67,
+     "x": 2200,
+     "y": 780,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 59.22,
+     "x": 2200,
+     "y": 780,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 59.56,
+     "x": 2750,
+     "y": 800,
+     "z": 0.706,
+     "r": 1.4
+    },
+    {
+     "t": 59.97,
+     "x": 3300,
+     "y": 820,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 66.68,
+     "x": 3300,
+     "y": 820,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 67.02,
+     "x": 3875,
+     "y": 830,
+     "z": 0.72,
+     "r": -1.4
+    },
+    {
+     "t": 67.43,
+     "x": 4450,
+     "y": 840,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 76.52,
+     "x": 4450,
+     "y": 840,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 76.86,
+     "x": 5025,
+     "y": 840,
+     "z": 0.691,
+     "r": 1.3
+    },
+    {
+     "t": 77.27,
+     "x": 5600,
+     "y": 840,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 120.11,
+     "x": 5600,
+     "y": 830,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    68.18
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "PULANG KE TANARA",
+     "yearFrom": 1828,
+     "yearTo": 1833,
+     "yearT": 0.65,
+     "yearT2": 1.5
+    }
+   ],
+   "prints": [
+    {
+     "id": "p12",
+     "src": "syekh-nawawi-al-bantani/12_diponegoro_java_war_lithograph.jpg",
+     "aspect": 1.4948,
+     "w": 900,
+     "keys": [
+      {
+       "t": 58.77,
+       "x": 2200,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      },
+      {
+       "t": 59.62,
+       "x": 1940,
+       "y": 640,
+       "s": 0.54,
+       "r": -5
+      }
+     ],
+     "t0": 21.42,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "TRAUMA PASCA PERANG DIPONEGORO",
+       "t": 21.82,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p13",
+     "src": "syekh-nawawi-al-bantani/13_dutch_colonial_soldiers_java_19c.jpg",
+     "aspect": 1.3158,
+     "w": 860,
+     "keys": [
+      {
+       "t": 59.72,
+       "x": 3300,
+       "y": 820,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 59.72,
+     "from": [
+      180,
+      -110,
+      7
+     ],
+     "labels": [
+      {
+       "text": "DIAWASI MATA-MATA KOLONIAL",
+       "t": 60.12,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p40",
+     "src": "syekh-nawawi-al-bantani/40_c_shadowed_mosque_ban_order.jpg",
+     "aspect": 1.4903,
+     "w": 860,
+     "keys": [
+      {
+       "t": 67.18,
+       "x": 4450,
+       "y": 840,
+       "s": 1,
+       "r": -1.4
+      }
+     ],
+     "t0": 67.18,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "DAKWAH DIHALANGI PENGUASA",
+       "t": 67.58000000000001,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p14",
+     "src": "syekh-nawawi-al-bantani/14_banten_colonial_resident_office.jpg",
+     "aspect": 1.3333,
+     "w": 860,
+     "keys": [
+      {
+       "t": 77.02,
+       "x": 5600,
+       "y": 840,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 77.02,
+     "from": [
+      180,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "HIJRAH STRATEGIS 1855",
+       "t": 81.02,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "DILARANG KHUTBAH",
+     "t": 68.18,
+     "x": 4680,
+     "y": 980,
+     "rot": -8,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "title": "Chapter 06 - Pengorbanan Keluarga dan Rumah Sederhana di Syi'ib Ali",
+   "start": 513.55,
+   "duration": 89.73,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.8,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 4.14,
+     "x": 1999,
+     "y": 1380,
+     "z": 0.72,
+     "r": -1.9
+    },
+    {
+     "t": 4.55,
+     "x": 3037.5,
+     "y": 2219.6,
+     "z": 1.18,
+     "r": 0
+    },
+    {
+     "t": 46.41,
+     "x": 3037.5,
+     "y": 2219.6,
+     "z": 1.269,
+     "r": 0
+    },
+    {
+     "t": 46.75,
+     "x": 3444,
+     "y": 1540,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 47.16,
+     "x": 3850,
+     "y": 860,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 74.31,
+     "x": 3850,
+     "y": 860,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 74.65,
+     "x": 4500,
+     "y": 850,
+     "z": 0.677,
+     "r": -1.3
+    },
+    {
+     "t": 75.06,
+     "x": 5150,
+     "y": 840,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 89.73,
+     "x": 5150,
+     "y": 830,
+     "z": 0.99,
+     "r": 0
+    }
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "HIJRAH PERMANEN KE MAKKAH",
+     "yearFrom": 1833,
+     "yearTo": 1855,
+     "yearT": 0.65,
+     "yearT2": 1.5
+    }
+   ],
+   "maps": [
+    {
+     "which": "hijaz",
+     "x": 2250,
+     "y": 1250,
+     "s": 0.72,
+     "focusT": 4.2,
+     "focusCountry": "Ottoman Empire",
+     "focusRgb": "58,108,168",
+     "markers": [
+      {
+       "lon": 39.17,
+       "lat": 21.49,
+       "label": "JEDDAH",
+       "t": 4.5,
+       "dx": -115,
+       "dy": 34
+      },
+      {
+       "lon": 39.83,
+       "lat": 21.42,
+       "label": "MAKKAH",
+       "t": 5.2,
+       "dx": 72,
+       "dy": -14
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         39.17,
+         21.49
+        ],
+        [
+         39.83,
+         21.42
+        ]
+       ],
+       "t": 4.8,
+       "dur": 1.5
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p41",
+     "src": "syekh-nawawi-al-bantani/41_c_humble_table_bread_ink.jpg",
+     "aspect": 1.4903,
+     "w": 880,
+     "keys": [
+      {
+       "t": 46.91,
+       "x": 3850,
+       "y": 860,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 46.91,
+     "from": [
+      -140,
+      180,
+      7
+     ],
+     "labels": [
+      {
+       "text": "NYAI NASIMAH · NAFISAH · MARYAM · RUBI'AH",
+       "t": 40.91,
+       "pos": "topStack",
+       "stackIdx": 0,
+       "cps": 24
+      },
+      {
+       "text": "MENOLAK TUNJANGAN PENGUASA",
+       "t": 49.91,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p15",
+     "src": "syekh-nawawi-al-bantani/15_mecca_pilgrims_jawi_snouck_1885.jpg",
+     "aspect": 1.5198,
+     "w": 940,
+     "keys": [
+      {
+       "t": 74.81,
+       "x": 5150,
+       "y": 840,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 74.81,
+     "from": [
+      180,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "MERCUSUAR KOMUNITAS AL-JAWI",
+       "t": 75.31,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "title": "Chapter 07 - Pengakuan Tertinggi: Imam Masjidil Haram",
+   "start": 603.28,
+   "duration": 110.37,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 760,
+     "z": 1.0
+    },
+    {
+     "t": 48.26,
+     "x": 1150,
+     "y": 760,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 48.6,
+     "x": 2025,
+     "y": 790,
+     "z": 0.691,
+     "r": -1.6
+    },
+    {
+     "t": 49.01,
+     "x": 2900,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 76.92,
+     "x": 2900,
+     "y": 820,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 77.26,
+     "x": 3775,
+     "y": 820,
+     "z": 0.684,
+     "r": 1.5
+    },
+    {
+     "t": 77.67,
+     "x": 4650,
+     "y": 820,
+     "z": 0.95,
+     "r": 0
+    },
+    {
+     "t": 110.37,
+     "x": 4650,
+     "y": 815,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    72.02
+   ],
+   "prints": [
+    {
+     "id": "p42",
+     "src": "syekh-nawawi-al-bantani/42_c_nightsleepless_quill_clock.jpg",
+     "aspect": 1.4903,
+     "w": 900,
+     "keys": [
+      {
+       "t": 0.2,
+       "x": 1150,
+       "y": 760,
+       "s": 1,
+       "r": -1.4
+      }
+     ],
+     "t0": 0.2,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "DISIPLIN FAJAR HINGGA LARUT MALAM",
+       "t": 3.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p16",
+     "src": "syekh-nawawi-al-bantani/16_mecca_kaaba_prayer_1889.jpg",
+     "aspect": 0.935,
+     "w": 820,
+     "keys": [
+      {
+       "t": 48.86,
+       "x": 2900,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 48.86,
+     "from": [
+      180,
+      -100,
+      7
+     ],
+     "labels": [
+      {
+       "text": "IMAM MASJIDIL HARAM",
+       "t": 49.36,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p17",
+     "src": "syekh-nawawi-al-bantani/17_syekh_nawawi_tanara_monument.jpg",
+     "aspect": 1.4993,
+     "w": 900,
+     "keys": [
+      {
+       "t": 77.52,
+       "x": 4650,
+       "y": 820,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 77.52,
+     "from": [
+      160,
+      150,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "PENGGANTI SYEKH KHATIB SAMBAS",
+       "t": 78.02,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "SAYYID ULAMA AL-HIJAZ",
+     "t": 72.02,
+     "x": 3180,
+     "y": 980,
+     "rot": -7,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "title": "Chapter 08 - Karamah Cahaya di Kegelapan Gurun",
+   "start": 713.65,
+   "duration": 116.16,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 780,
+     "z": 1.0
+    },
+    {
+     "t": 40.41,
+     "x": 1150,
+     "y": 780,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 40.75,
+     "x": 1850,
+     "y": 800,
+     "z": 0.72,
+     "r": -1.5
+    },
+    {
+     "t": 41.16,
+     "x": 2550,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 77.05,
+     "x": 2550,
+     "y": 820,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 77.39,
+     "x": 3250,
+     "y": 820,
+     "z": 0.749,
+     "r": 1.6
+    },
+    {
+     "t": 77.8,
+     "x": 3950,
+     "y": 820,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 100.54,
+     "x": 3950,
+     "y": 820,
+     "z": 1.102,
+     "r": 0
+    },
+    {
+     "t": 100.88,
+     "x": 4650,
+     "y": 820,
+     "z": 0.691,
+     "r": -1.2
+    },
+    {
+     "t": 101.29,
+     "x": 5350,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 116.16,
+     "x": 5350,
+     "y": 815,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "prints": [
+    {
+     "id": "p43",
+     "src": "syekh-nawawi-al-bantani/43_c_camel_palanquin_dark_desert.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 0.2,
+       "x": 1150,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 0.2,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "SYUQDUF DI ATAS UNTA MALAM",
+       "t": 4.0,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p18",
+     "src": "syekh-nawawi-al-bantani/18_maraqi_al_ubudiyah_kitab.jpg",
+     "aspect": 0.751,
+     "w": 600,
+     "keys": [
+      {
+       "t": 40.91,
+       "x": 2550,
+       "y": 730,
+       "s": 1,
+       "r": 1.6
+      }
+     ],
+     "t0": 40.91,
+     "from": [
+      160,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "MARAQI AL-UBUDIYAH",
+       "t": 41.309999999999995,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p44",
+     "src": "syekh-nawawi-al-bantani/44_c_glowing_finger_miracle_lamp.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 77.55,
+       "x": 3950,
+       "y": 820,
+       "s": 1,
+       "r": -1.0
+      }
+     ],
+     "t0": 77.55,
+     "from": [
+      140,
+      180,
+      -7
+     ],
+     "labels": [
+      {
+       "text": "RIWAYAT PESANTREN: JARI BERCAHAYA",
+       "t": 78.05,
+       "pos": "topRightRed"
+      }
+     ],
+     "ellipse": {
+      "cxFrac": 0.55,
+      "cyFrac": 0.55,
+      "rxFrac": 0.26,
+      "ryFrac": 0.24,
+      "t": 79.55,
+      "seed": 5
+     }
+    }
+   ],
+   "docCards": [
+    {
+     "x": 5350,
+     "y": 820,
+     "t": 101.04,
+     "header": "CATATAN METODOLOGI SEJARAH",
+     "lines": [
+      {
+       "text": "SUMBER TUTUR LISAN PESANTREN & MANAQIB",
+       "t": 101.34
+      },
+      {
+       "text": "SIMBOL KETEKUNAN MENULIS TANPA LELAH",
+       "t": 103.04,
+       "red": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "Chapter 09 - Sebab dan Keajaiban Kitab-Kitab Syarahnya",
+   "start": 829.81,
+   "duration": 146.042,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 780,
+     "z": 1.0
+    },
+    {
+     "t": 45.21,
+     "x": 1150,
+     "y": 780,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 45.55,
+     "x": 1950,
+     "y": 800,
+     "z": 0.677,
+     "r": -1.6
+    },
+    {
+     "t": 45.96,
+     "x": 2750,
+     "y": 820,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 67.33,
+     "x": 2750,
+     "y": 820,
+     "z": 1.019,
+     "r": 0
+    },
+    {
+     "t": 67.67,
+     "x": 3450,
+     "y": 820,
+     "z": 0.691,
+     "r": 1.5
+    },
+    {
+     "t": 68.08,
+     "x": 4150,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 120.75,
+     "x": 4150,
+     "y": 820,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 121.09,
+     "x": 4875,
+     "y": 820,
+     "z": 0.691,
+     "r": -1.3
+    },
+    {
+     "t": 121.5,
+     "x": 5600,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 146.042,
+     "x": 5600,
+     "y": 810,
+     "z": 1.02,
+     "r": 0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 1520,
+     "y": 780,
+     "t": 1.0,
+     "kicker": "KOLOFON NUR AL-ZHALAM",
+     "from": 1,
+     "to": 11,
+     "tRoll": 28.39,
+     "tRoll2": 29.39,
+     "unit": "HARI",
+     "sub": "RAMPUNG DITULIS DI MAKKAH"
+    }
+   ],
+   "prints": [
+    {
+     "id": "p19",
+     "src": "syekh-nawawi-al-bantani/19_nur_al_zhalam_kitab_page.jpg",
+     "aspect": 0.751,
+     "w": 620,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 800,
+       "y": 780,
+       "s": 1,
+       "r": -2.0
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      -120,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "NUR AL-ZHALAM",
+       "t": 1.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p21",
+     "src": "syekh-nawawi-al-bantani/21_nashaihul_ibad_kitab.jpg",
+     "aspect": 0.678,
+     "w": 640,
+     "keys": [
+      {
+       "t": 45.81,
+       "x": 2750,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 45.81,
+     "from": [
+      160,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "NASHA'IHUL IBAD (AMAL JARIYAH)",
+       "t": 46.31,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p20",
+     "src": "syekh-nawawi-al-bantani/20_kasyifatus_saja_kitab_kuning.jpg",
+     "aspect": 0.704,
+     "w": 660,
+     "keys": [
+      {
+       "t": 67.93,
+       "x": 4150,
+       "y": 820,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 67.93,
+     "from": [
+      -140,
+      160,
+      7
+     ],
+     "labels": [
+      {
+       "text": "KASYIFATUS SAJA · UQUD AL-LUJAIN",
+       "t": 68.43,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p45",
+     "src": "syekh-nawawi-al-bantani/45_c_trembling_hand_quran_ink.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 121.35,
+       "x": 5600,
+       "y": 820,
+       "s": 1,
+       "r": 1.2
+      }
+     ],
+     "t0": 121.35,
+     "from": [
+      180,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "TAKUT MENAFSIRKAN DENGAN NAFSU",
+       "t": 121.94999999999999,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p21",
+     "toPrint": "p20",
+     "t": 68.53,
+     "sag": 55
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "title": "Chapter 10 - Gemuruh di Al-Azhar Kairo dan Lahirnya Marah Labid",
+   "start": 975.852,
+   "duration": 108.748,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 780,
+     "z": 0.96
+    },
+    {
+     "t": 42.47,
+     "x": 1150,
+     "y": 780,
+     "z": 1.019,
+     "r": 0
+    },
+    {
+     "t": 42.81,
+     "x": 2278,
+     "y": 1283,
+     "z": 0.706,
+     "r": -1.8
+    },
+    {
+     "t": 43.22,
+     "x": 3406.4,
+     "y": 1786.3,
+     "z": 1.16,
+     "r": 0
+    },
+    {
+     "t": 88.31,
+     "x": 3406.4,
+     "y": 1786.3,
+     "z": 1.248,
+     "r": 0
+    },
+    {
+     "t": 88.65,
+     "x": 3878,
+     "y": 1303,
+     "z": 0.72,
+     "r": 1.4
+    },
+    {
+     "t": 89.06,
+     "x": 4350,
+     "y": 820,
+     "z": 1.0,
+     "r": 0
+    },
+    {
+     "t": 105.17,
+     "x": 4350,
+     "y": 820,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 105.51,
+     "x": 5000,
+     "y": 820,
+     "z": 0.691,
+     "r": -1.2
+    },
+    {
+     "t": 105.92,
+     "x": 5650,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 108.748,
+     "x": 5650,
+     "y": 815,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    89.71
+   ],
+   "numCards": [
+    {
+     "x": 1520,
+     "y": 780,
+     "t": 0.6,
+     "kicker": "TAFSIR MARAH LABID (1305 H / 1887)",
+     "from": 1,
+     "to": 30,
+     "tRoll": 3.0,
+     "tRoll2": 4.2,
+     "unit": "JUZ",
+     "sub": "2 JILID · SELESAI MALAM RABU"
+    }
+   ],
+   "maps": [
+    {
+     "which": "cairo",
+     "x": 2750,
+     "y": 1280,
+     "s": 0.72,
+     "focusT": 43.07,
+     "focusCountry": "Egypt",
+     "focusRgb": "58,108,168",
+     "markers": [
+      {
+       "lon": 31.26,
+       "lat": 30.05,
+       "label": "KAIRO & AL-AZHAR",
+       "t": 43.67
+      },
+      {
+       "lon": 32.3,
+       "lat": 30.6,
+       "label": "TERUSAN SUEZ",
+       "t": 47.07,
+       "dx": 20,
+       "dy": 20
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p22",
+     "src": "syekh-nawawi-al-bantani/22_tafsir_marah_labid_volumes.jpg",
+     "aspect": 0.676,
+     "w": 580,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 760,
+       "y": 730,
+       "s": 1,
+       "r": -1.8
+      }
+     ],
+     "t0": 0.3,
+     "from": [
+      -120,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "TAFSIR AL-MUNIR",
+       "t": 1.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p23",
+     "src": "syekh-nawawi-al-bantani/23_al_azhar_mosque_cairo_1880s.jpg",
+     "aspect": 1.7794,
+     "w": 760,
+     "keys": [
+      {
+       "t": 45.07,
+       "x": 3126.4,
+       "y": 1806.3,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 45.07,
+     "from": [
+      -120,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "FORUM AL-AZHAR 1870 & RUWAQ AL-JAWI",
+       "t": 46.07,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p24",
+     "src": "syekh-nawawi-al-bantani/24_bulaq_printing_press_cairo.jpg",
+     "aspect": 0.796,
+     "w": 680,
+     "keys": [
+      {
+       "t": 88.91,
+       "x": 4350,
+       "y": 820,
+       "s": 1,
+       "r": 1.5
+      }
+     ],
+     "t0": 88.91,
+     "from": [
+      160,
+      -100,
+      7
+     ],
+     "labels": [
+      {
+       "text": "PERCETAKAN BULAQ KAIRO (1888)",
+       "t": 89.41,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p46",
+     "src": "syekh-nawawi-al-bantani/46_c_steamship_books_crates.jpg",
+     "aspect": 1.4903,
+     "w": 920,
+     "keys": [
+      {
+       "t": 105.77,
+       "x": 5650,
+       "y": 820,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 105.77,
+     "from": [
+      160,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "99-115+ KITAB BERLAYAR KE TIMUR",
+       "t": 106.27,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "CETAK MASSAL 1888",
+     "t": 89.71,
+     "x": 4580,
+     "y": 980,
+     "rot": -8,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "title": "Chapter 11 - Mata-Mata Belanda yang Dibuat Terpukau",
+   "start": 1084.6,
+   "duration": 111.58,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1150,
+     "y": 780,
+     "z": 1.0
+    },
+    {
+     "t": 41.54,
+     "x": 1150,
+     "y": 780,
+     "z": 1.082,
+     "r": 0
+    },
+    {
+     "t": 41.88,
+     "x": 2000,
+     "y": 800,
+     "z": 0.677,
+     "r": -1.6
+    },
+    {
+     "t": 42.29,
+     "x": 2850,
+     "y": 820,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 79.0,
+     "x": 2850,
+     "y": 820,
+     "z": 1.019,
+     "r": 0
+    },
+    {
+     "t": 79.34,
+     "x": 3750,
+     "y": 820,
+     "z": 0.691,
+     "r": 1.4
+    },
+    {
+     "t": 79.75,
+     "x": 4650,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 111.58,
+     "x": 4650,
+     "y": 815,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "numCards": [
+    {
+     "x": 3350,
+     "y": 820,
+     "t": 46.14,
+     "kicker": "KESAKSIAN SNOUCK (SYI'IB ALI)",
+     "from": 20,
+     "to": 200,
+     "tRoll": 48.14,
+     "tRoll2": 49.34,
+     "unit": "MURID+",
+     "sub": "BERJEJALAN SETIAP PAGI"
+    }
+   ],
+   "prints": [
+    {
+     "id": "p25",
+     "src": "syekh-nawawi-al-bantani/25_suez_canal_steamship_1880s.jpg",
+     "aspect": 1.3477,
+     "w": 920,
+     "keys": [
+      {
+       "t": 0.3,
+       "x": 1150,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 0.3,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "TERUSAN SUEZ & KAPAL UAP ABAD KE-19",
+       "t": 1.2,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p26",
+     "src": "syekh-nawawi-al-bantani/26_mekka_snouck_book_cover.jpg",
+     "aspect": 1.0,
+     "w": 720,
+     "keys": [
+      {
+       "t": 42.14,
+       "x": 2450,
+       "y": 820,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 42.14,
+     "from": [
+      -140,
+      -100,
+      6
+     ],
+     "labels": [
+      {
+       "text": "MEKKA IN THE 19TH CENTURY",
+       "t": 42.64,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p27",
+     "src": "syekh-nawawi-al-bantani/27_martin_van_bruinessen_book.jpg",
+     "aspect": 0.66,
+     "w": 640,
+     "keys": [
+      {
+       "t": 79.6,
+       "x": 4650,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 79.6,
+     "from": [
+      160,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "RISET MARTIN VAN BRUINESSEN",
+       "t": 80.1,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "BAPAK KITAB KUNING INDONESIA",
+       "t": 82.6,
+       "pos": "topRightRed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "title": "Chapter 12 - Bara Krakatau dan Darah Geger Cilegon 1888",
+   "start": 1196.18,
+   "duration": 90.92,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 14.3,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 14.64,
+     "x": 1605,
+     "y": 660,
+     "z": 0.706,
+     "r": -1.7
+    },
+    {
+     "t": 15.05,
+     "x": 2250,
+     "y": 780,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 49.03,
+     "x": 2250,
+     "y": 780,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 49.37,
+     "x": 2950,
+     "y": 800,
+     "z": 0.691,
+     "r": 1.6
+    },
+    {
+     "t": 49.78,
+     "x": 3650,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 61.39,
+     "x": 3650,
+     "y": 820,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 61.73,
+     "x": 4350,
+     "y": 820,
+     "z": 0.691,
+     "r": -1.3
+    },
+    {
+     "t": 62.14,
+     "x": 5050,
+     "y": 820,
+     "z": 0.96,
+     "r": 0
+    },
+    {
+     "t": 90.92,
+     "x": 5050,
+     "y": 815,
+     "z": 1.0,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    14.8,
+    50.63
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "27 AGUSTUS",
+     "yearFrom": 1875,
+     "yearTo": 1883,
+     "yearT": 0.65,
+     "yearT2": 1.4
+    }
+   ],
+   "prints": [
+    {
+     "id": "p28",
+     "src": "syekh-nawawi-al-bantani/28_krakatau_eruption_1883_archive.jpg",
+     "aspect": 1.7794,
+     "w": 940,
+     "keys": [
+      {
+       "t": 14.8,
+       "x": 2250,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 14.8,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "LETUSAN KRAKATAU & PAJAK KOLONIAL",
+       "t": 15.600000000000001,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p29",
+     "src": "syekh-nawawi-al-bantani/29_banten_peasant_revolt_1888_ki_wasyid.jpg",
+     "aspect": 0.796,
+     "w": 700,
+     "keys": [
+      {
+       "t": 49.63,
+       "x": 3650,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 49.63,
+     "from": [
+      160,
+      -100,
+      7
+     ],
+     "labels": [
+      {
+       "text": "9 JULI 1888 · KI WASYID (HAJI WASID)",
+       "t": 50.13,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p30",
+     "src": "syekh-nawawi-al-bantani/30_sartono_kartodirdjo_photo.jpg",
+     "aspect": 0.707,
+     "w": 620,
+     "keys": [
+      {
+       "t": 61.99,
+       "x": 5050,
+       "y": 820,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 61.99,
+     "from": [
+      140,
+      150,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "PROF. SARTONO KARTODIRDJO",
+       "t": 62.49,
+       "pos": "topStack",
+       "stackIdx": 0
+      },
+      {
+       "text": "JARINGAN ULAMA TANAH SUCI",
+       "t": 64.49000000000001,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p29",
+     "toPrint": "p30",
+     "t": 62.59,
+     "sag": 60
+    }
+   ],
+   "stamps": [
+    {
+     "text": "GEGER CILEGON 1888",
+     "t": 50.63,
+     "x": 3880,
+     "y": 980,
+     "rot": -9,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "title": "Chapter 13 - Pabrik Pendiri Bangsa dan Obor Alam Melayu",
+   "start": 1287.1,
+   "duration": 86.67,
+   "cam": [
+    {
+     "t": 0,
+     "x": 1750,
+     "y": 820,
+     "z": 0.9
+    },
+    {
+     "t": 49.92,
+     "x": 1750,
+     "y": 820,
+     "z": 0.957,
+     "r": 0
+    },
+    {
+     "t": 50.26,
+     "x": 3547,
+     "y": 1503,
+     "z": 0.662,
+     "r": 1.5
+    },
+    {
+     "t": 50.67,
+     "x": 5344.1,
+     "y": 2185.7,
+     "z": 1.05,
+     "r": 0
+    },
+    {
+     "t": 86.67,
+     "x": 5344.1,
+     "y": 2185.7,
+     "z": 1.12,
+     "r": 0
+    }
+   ],
+   "maps": [
+    {
+     "which": "malay",
+     "x": 4200,
+     "y": 1280,
+     "s": 0.72,
+     "focusT": 50.52,
+     "focusCountry": "Netherlands Indies",
+     "focusRgb": "58,108,168",
+     "markers": [
+      {
+       "lon": 106.15,
+       "lat": -6.12,
+       "label": "BANTEN",
+       "t": 50.92
+      },
+      {
+       "lon": 101.25,
+       "lat": 6.87,
+       "label": "PATANI",
+       "t": 51.720000000000006
+      },
+      {
+       "lon": 103.85,
+       "lat": 1.29,
+       "label": "MELAYU",
+       "t": 52.32
+      },
+      {
+       "lon": 114.94,
+       "lat": 4.9,
+       "label": "BRUNEI",
+       "t": 52.92
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         106.15,
+         -6.12
+        ],
+        [
+         103.85,
+         1.29
+        ],
+        [
+         101.25,
+         6.87
+        ]
+       ],
+       "t": 51.32,
+       "dur": 2.2
+      },
+      {
+       "pts": [
+        [
+         103.85,
+         1.29
+        ],
+        [
+         114.94,
+         4.9
+        ]
+       ],
+       "t": 51.92,
+       "dur": 2.0
+      }
+     ]
+    }
+   ],
+   "prints": [
+    {
+     "id": "p31",
+     "src": "syekh-nawawi-al-bantani/31_kh_hasyim_asyari_portrait.jpg",
+     "aspect": 0.782,
+     "w": 540,
+     "keys": [
+      {
+       "t": 0.4,
+       "x": 1150,
+       "y": 820,
+       "s": 1,
+       "r": -2.0
+      }
+     ],
+     "t0": 0.4,
+     "from": [
+      -120,
+      140,
+      5
+     ],
+     "labels": [
+      {
+       "text": "KH. HASYIM ASY'ARI (NU)",
+       "t": 19.12,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p32",
+     "src": "syekh-nawawi-al-bantani/32_kh_kholil_bangkalani_archive.jpg",
+     "aspect": 1.3333,
+     "w": 620,
+     "keys": [
+      {
+       "t": 0.8,
+       "x": 1820,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 0.8,
+     "from": [
+      0,
+      -140,
+      -5
+     ],
+     "labels": [
+      {
+       "text": "SYAIKHONA KHOLIL BANGKALAN",
+       "t": 26.2,
+       "pos": "topStack",
+       "stackIdx": 0
+      }
+     ]
+    },
+    {
+     "id": "p33",
+     "src": "syekh-nawawi-al-bantani/33_kh_ahmad_dahlan_portrait.jpg",
+     "aspect": 0.751,
+     "w": 520,
+     "keys": [
+      {
+       "t": 1.2,
+       "x": 2460,
+       "y": 820,
+       "s": 1,
+       "r": 2.2
+      }
+     ],
+     "t0": 1.2,
+     "from": [
+      120,
+      140,
+      6
+     ],
+     "labels": [
+      {
+       "text": "KH. AHMAD DAHLAN (MUHAMMADIYAH)",
+       "t": 34.62,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "strings": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p31",
+     "toPrint": "p32",
+     "t": 26.599999999999998,
+     "sag": 45
+    },
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "fromPrint": "p32",
+     "toPrint": "p33",
+     "t": 35.019999999999996,
+     "sag": 45
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "title": "Chapter 14 - Jasad Utuh di Jannatul Ma'la: Keagungan Penutup",
+   "start": 1373.77,
+   "duration": 150.252,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 45.5,
+     "x": 960,
+     "y": 540,
+     "z": 1.04,
+     "r": 0
+    },
+    {
+     "t": 45.84,
+     "x": 1805,
+     "y": 660,
+     "z": 0.706,
+     "r": -1.6
+    },
+    {
+     "t": 46.25,
+     "x": 2650,
+     "y": 780,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 93.03,
+     "x": 2650,
+     "y": 780,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 93.37,
+     "x": 3350,
+     "y": 800,
+     "z": 0.706,
+     "r": 1.4
+    },
+    {
+     "t": 93.78,
+     "x": 4050,
+     "y": 820,
+     "z": 0.98,
+     "r": 0
+    },
+    {
+     "t": 105.03,
+     "x": 4050,
+     "y": 820,
+     "z": 1.061,
+     "r": 0
+    },
+    {
+     "t": 105.37,
+     "x": 4800,
+     "y": 820,
+     "z": 0.677,
+     "r": -1.2
+    },
+    {
+     "t": 105.78,
+     "x": 5550,
+     "y": 820,
+     "z": 0.94,
+     "r": 0
+    },
+    {
+     "t": 150.252,
+     "x": 5550,
+     "y": 815,
+     "z": 1.02,
+     "r": 0
+    }
+   ],
+   "shakes": [
+    95.13
+   ],
+   "dateCards": [
+    {
+     "x": 960,
+     "y": 540,
+     "t": 0.15,
+     "day": "25 SYAWAL 1314 H (USIA 84 TAHUN)",
+     "yearFrom": 1813,
+     "yearTo": 1897,
+     "yearT": 0.7,
+     "yearT2": 1.8
+    }
+   ],
+   "prints": [
+    {
+     "id": "p34",
+     "src": "syekh-nawawi-al-bantani/34_jannatul_mala_cemetery_mecca_archive.jpg",
+     "aspect": 1.5015,
+     "w": 900,
+     "keys": [
+      {
+       "t": 46.1,
+       "x": 2650,
+       "y": 780,
+       "s": 1,
+       "r": -1.5
+      }
+     ],
+     "t0": 46.1,
+     "from": [
+      -140,
+      160,
+      6
+     ],
+     "labels": [
+      {
+       "text": "JANNATUL MA'LA, MAKKAH",
+       "t": 46.6,
+       "pos": "bottom"
+      }
+     ]
+    },
+    {
+     "id": "p47",
+     "src": "syekh-nawawi-al-bantani/47_c_mala_earth_tomb_lantern.jpg",
+     "aspect": 1.4903,
+     "w": 900,
+     "keys": [
+      {
+       "t": 87.63,
+       "x": 4050,
+       "y": 820,
+       "s": 1,
+       "r": 1.4
+      }
+     ],
+     "t0": 87.63,
+     "from": [
+      160,
+      -100,
+      7
+     ],
+     "labels": [
+      {
+       "text": "RIWAYAT PESANTREN: JASAD & KAFAN UTUH",
+       "t": 93.63,
+       "pos": "topRightRed"
+      }
+     ]
+    },
+    {
+     "id": "p48",
+     "src": "syekh-nawawi-al-bantani/48_c_pesantren_night_oil_lanterns.jpg",
+     "aspect": 1.4903,
+     "w": 940,
+     "keys": [
+      {
+       "t": 105.63,
+       "x": 5550,
+       "y": 820,
+       "s": 1,
+       "r": -1.2
+      }
+     ],
+     "t0": 105.63,
+     "from": [
+      160,
+      140,
+      -6
+     ],
+     "labels": [
+      {
+       "text": "SYEKH NAWAWI AL-BANTANI (1813-1897)",
+       "t": 106.22999999999999,
+       "pos": "bottom"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "BATAL DIBONGKAR",
+     "t": 95.13,
+     "x": 4300,
+     "y": 980,
+     "rot": -7,
+     "size": 42
+    }
+   ]
+  }
+ ]
+}

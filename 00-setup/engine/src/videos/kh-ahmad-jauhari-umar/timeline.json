@@ -1,0 +1,255 @@
+{
+ "duration": 1487.64,
+ "fps": 15,
+ "ev": {
+  "roll_0": {
+   "kind": "roll",
+   "t": 94.03,
+   "t2": 95.43,
+   "from": 1940,
+   "to": 1945
+  }
+ },
+ "sfx": [
+  {
+   "name": "paper",
+   "t": 0.4,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 30.81,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 61.62,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 92.83,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 113.73,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 135.03,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 156.33,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 178.03,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 205.0,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 232.36,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 260.13,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 272.4,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 285.07,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 297.75,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 310.42,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 323.09,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 335.76,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 348.43,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 361.11,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 373.78,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 386.85,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 433.13,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 480.21,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 513.65,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 547.49,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 581.73,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 614.63,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 647.93,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 681.63,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 716.05,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 750.87,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 786.09,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 829.88,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 874.08,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 918.67,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 956.64,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 995.0,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1033.77,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1080.26,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1127.55,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1157.49,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1187.84,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1218.18,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1248.93,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1302.15,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1356.17,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1399.73,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 1443.68,
+   "gain": -22
+  }
+ ]
+}

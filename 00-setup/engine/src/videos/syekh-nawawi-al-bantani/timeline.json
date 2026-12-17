@@ -1,0 +1,1185 @@
+{
+ "fps": 15,
+ "duration": 1525.02,
+ "ev": {
+  "tp_1": {
+   "kind": "type",
+   "t": 10.48,
+   "text": "500 METER DARI MASJIDIL HARAM",
+   "cps": 24
+  },
+  "tp_2": {
+   "kind": "type",
+   "t": 19.92,
+   "text": "JUBAH USANG & TIKAR SEDERHANA",
+   "cps": 24
+  },
+  "tp_3": {
+   "kind": "type",
+   "t": 32.52,
+   "text": "SNOUCK HURGRONJE",
+   "cps": 24
+  },
+  "tp_4": {
+   "kind": "type",
+   "t": 34.72,
+   "text": "SAMARAN: HAJI ABDUL GHOFAR",
+   "cps": 24
+  },
+  "tp_5": {
+   "kind": "type",
+   "t": 38.72,
+   "text": "SYEKH NAWAWI AL-BANTANI",
+   "cps": 24
+  },
+  "tp_6": {
+   "kind": "type",
+   "t": 0.25,
+   "text": "SYI'IB ALI, MAKKAH",
+   "cps": 16
+  },
+  "rl_7": {
+   "kind": "roll",
+   "t": 0.7,
+   "t2": 1.6,
+   "from": 1880,
+   "to": 1885
+  },
+  "tp_8": {
+   "kind": "type",
+   "t": 78.3,
+   "text": "KAMPUNG TANARA, SERANG",
+   "cps": 24
+  },
+  "tp_9": {
+   "kind": "type",
+   "t": 107.94,
+   "text": "KESULTANAN BANTEN DIBUBARKAN",
+   "cps": 24
+  },
+  "tp_10": {
+   "kind": "type",
+   "t": 143.16,
+   "text": "BELAJAR SEJAK USIA 5 TAHUN",
+   "cps": 24
+  },
+  "tp_11": {
+   "kind": "type",
+   "t": 149.26,
+   "text": "KH. UMAR BIN ARABI & NYAI ZUBAEDAH",
+   "cps": 24
+  },
+  "tp_12": {
+   "kind": "type",
+   "t": 72.55,
+   "text": "TANARA, BANTEN (1230 H)",
+   "cps": 16
+  },
+  "rl_13": {
+   "kind": "roll",
+   "t": 72.95,
+   "t2": 73.8,
+   "from": 1805,
+   "to": 1813
+  },
+  "tp_14": {
+   "kind": "type",
+   "t": 165.85,
+   "text": "KAKI TELANJANG MENYUSURI JAWA",
+   "cps": 24
+  },
+  "tp_15": {
+   "kind": "type",
+   "t": 214.42,
+   "text": "BERGURU KEPADA KIAI YUSUF",
+   "cps": 24
+  },
+  "tp_16": {
+   "kind": "type",
+   "t": 228.43,
+   "text": "MENYALIN KITAB & MENGULANG HAFALAN",
+   "cps": 24
+  },
+  "tp_17": {
+   "kind": "type",
+   "t": 280.4,
+   "text": "SAMUDRA HINDIA BERBULAN-BULAN",
+   "cps": 24
+  },
+  "tp_18": {
+   "kind": "type",
+   "t": 286.3,
+   "text": "PELABUHAN BATAVIA",
+   "cps": 24
+  },
+  "tp_19": {
+   "kind": "type",
+   "t": 307.78,
+   "text": "PELABUHAN JEDDAH, HIJAZ",
+   "cps": 24
+  },
+  "tp_20": {
+   "kind": "type",
+   "t": 329.48,
+   "text": "KURMA KERING & SALINAN TANGAN",
+   "cps": 24
+  },
+  "tp_21": {
+   "kind": "type",
+   "t": 355.12,
+   "text": "SYEKH AHMAD ZAINI DAHLAN",
+   "cps": 24
+  },
+  "tp_22": {
+   "kind": "type",
+   "t": 358.72,
+   "text": "SYEKH AHMAD KHATIB SAMBAS",
+   "cps": 24
+  },
+  "tp_23": {
+   "kind": "type",
+   "t": 271.89,
+   "text": "PELAYARAN PERDANA (15 TAHUN)",
+   "cps": 16
+  },
+  "rl_24": {
+   "kind": "roll",
+   "t": 272.34,
+   "t2": 273.14,
+   "from": 1815,
+   "to": 1828
+  },
+  "tp_25": {
+   "kind": "type",
+   "t": 415.26,
+   "text": "TRAUMA PASCA PERANG DIPONEGORO",
+   "cps": 24
+  },
+  "tp_26": {
+   "kind": "type",
+   "t": 453.56,
+   "text": "DIAWASI MATA-MATA KOLONIAL",
+   "cps": 24
+  },
+  "tp_27": {
+   "kind": "type",
+   "t": 461.02,
+   "text": "DAKWAH DIHALANGI PENGUASA",
+   "cps": 24
+  },
+  "tp_28": {
+   "kind": "type",
+   "t": 474.46,
+   "text": "HIJRAH STRATEGIS 1855",
+   "cps": 24
+  },
+  "tp_29": {
+   "kind": "type",
+   "t": 393.69,
+   "text": "PULANG KE TANARA",
+   "cps": 16
+  },
+  "rl_30": {
+   "kind": "roll",
+   "t": 394.09,
+   "t2": 394.94,
+   "from": 1828,
+   "to": 1833
+  },
+  "tp_31": {
+   "kind": "type",
+   "t": 554.46,
+   "text": "NYAI NASIMAH \u00b7 NAFISAH \u00b7 MARYAM \u00b7 RUBI'AH",
+   "cps": 24
+  },
+  "tp_32": {
+   "kind": "type",
+   "t": 563.46,
+   "text": "MENOLAK TUNJANGAN PENGUASA",
+   "cps": 24
+  },
+  "tp_33": {
+   "kind": "type",
+   "t": 588.86,
+   "text": "MERCUSUAR KOMUNITAS AL-JAWI",
+   "cps": 24
+  },
+  "tp_34": {
+   "kind": "type",
+   "t": 513.8,
+   "text": "HIJRAH PERMANEN KE MAKKAH",
+   "cps": 16
+  },
+  "rl_35": {
+   "kind": "roll",
+   "t": 514.2,
+   "t2": 515.05,
+   "from": 1833,
+   "to": 1855
+  },
+  "tp_36": {
+   "kind": "type",
+   "t": 606.28,
+   "text": "DISIPLIN FAJAR HINGGA LARUT MALAM",
+   "cps": 24
+  },
+  "tp_37": {
+   "kind": "type",
+   "t": 652.64,
+   "text": "IMAM MASJIDIL HARAM",
+   "cps": 24
+  },
+  "tp_38": {
+   "kind": "type",
+   "t": 681.3,
+   "text": "PENGGANTI SYEKH KHATIB SAMBAS",
+   "cps": 24
+  },
+  "tp_39": {
+   "kind": "type",
+   "t": 717.65,
+   "text": "SYUQDUF DI ATAS UNTA MALAM",
+   "cps": 24
+  },
+  "tp_40": {
+   "kind": "type",
+   "t": 754.96,
+   "text": "MARAQI AL-UBUDIYAH",
+   "cps": 24
+  },
+  "tp_41": {
+   "kind": "type",
+   "t": 791.7,
+   "text": "RIWAYAT PESANTREN: JARI BERCAHAYA",
+   "cps": 24
+  },
+  "tp_42": {
+   "kind": "type",
+   "t": 814.79,
+   "text": "CATATAN METODOLOGI SEJARAH",
+   "cps": 24
+  },
+  "tp_43": {
+   "kind": "type",
+   "t": 814.99,
+   "text": "SUMBER TUTUR LISAN PESANTREN & MANAQIB",
+   "cps": 28
+  },
+  "tp_44": {
+   "kind": "type",
+   "t": 816.69,
+   "text": "SIMBOL KETEKUNAN MENULIS TANPA LELAH",
+   "cps": 28
+  },
+  "tp_45": {
+   "kind": "type",
+   "t": 831.01,
+   "text": "NUR AL-ZHALAM",
+   "cps": 24
+  },
+  "tp_46": {
+   "kind": "type",
+   "t": 876.12,
+   "text": "NASHA'IHUL IBAD (AMAL JARIYAH)",
+   "cps": 24
+  },
+  "tp_47": {
+   "kind": "type",
+   "t": 898.24,
+   "text": "KASYIFATUS SAJA \u00b7 UQUD AL-LUJAIN",
+   "cps": 24
+  },
+  "tp_48": {
+   "kind": "type",
+   "t": 951.76,
+   "text": "TAKUT MENAFSIRKAN DENGAN NAFSU",
+   "cps": 24
+  },
+  "tp_49": {
+   "kind": "type",
+   "t": 830.96,
+   "text": "KOLOFON NUR AL-ZHALAM",
+   "cps": 22
+  },
+  "rl_50": {
+   "kind": "roll",
+   "t": 858.2,
+   "t2": 859.2,
+   "from": 1,
+   "to": 11
+  },
+  "tp_51": {
+   "kind": "type",
+   "t": 977.05,
+   "text": "TAFSIR AL-MUNIR",
+   "cps": 24
+  },
+  "tp_52": {
+   "kind": "type",
+   "t": 1021.92,
+   "text": "FORUM AL-AZHAR 1870 & RUWAQ AL-JAWI",
+   "cps": 24
+  },
+  "tp_53": {
+   "kind": "type",
+   "t": 1065.26,
+   "text": "PERCETAKAN BULAQ KAIRO (1888)",
+   "cps": 24
+  },
+  "tp_54": {
+   "kind": "type",
+   "t": 1082.12,
+   "text": "99-115+ KITAB BERLAYAR KE TIMUR",
+   "cps": 24
+  },
+  "tp_55": {
+   "kind": "type",
+   "t": 976.6,
+   "text": "TAFSIR MARAH LABID (1305 H / 1887)",
+   "cps": 22
+  },
+  "rl_56": {
+   "kind": "roll",
+   "t": 978.85,
+   "t2": 980.05,
+   "from": 1,
+   "to": 30
+  },
+  "tp_57": {
+   "kind": "type",
+   "t": 1085.8,
+   "text": "TERUSAN SUEZ & KAPAL UAP ABAD KE-19",
+   "cps": 24
+  },
+  "tp_58": {
+   "kind": "type",
+   "t": 1127.24,
+   "text": "MEKKA IN THE 19TH CENTURY",
+   "cps": 24
+  },
+  "tp_59": {
+   "kind": "type",
+   "t": 1164.7,
+   "text": "RISET MARTIN VAN BRUINESSEN",
+   "cps": 24
+  },
+  "tp_60": {
+   "kind": "type",
+   "t": 1167.2,
+   "text": "BAPAK KITAB KUNING INDONESIA",
+   "cps": 24
+  },
+  "tp_61": {
+   "kind": "type",
+   "t": 1130.89,
+   "text": "KESAKSIAN SNOUCK (SYI'IB ALI)",
+   "cps": 22
+  },
+  "rl_62": {
+   "kind": "roll",
+   "t": 1132.74,
+   "t2": 1133.94,
+   "from": 20,
+   "to": 200
+  },
+  "tp_63": {
+   "kind": "type",
+   "t": 1211.78,
+   "text": "LETUSAN KRAKATAU & PAJAK KOLONIAL",
+   "cps": 24
+  },
+  "tp_64": {
+   "kind": "type",
+   "t": 1246.31,
+   "text": "9 JULI 1888 \u00b7 KI WASYID (HAJI WASID)",
+   "cps": 24
+  },
+  "tp_65": {
+   "kind": "type",
+   "t": 1258.67,
+   "text": "PROF. SARTONO KARTODIRDJO",
+   "cps": 24
+  },
+  "tp_66": {
+   "kind": "type",
+   "t": 1260.67,
+   "text": "JARINGAN ULAMA TANAH SUCI",
+   "cps": 24
+  },
+  "tp_67": {
+   "kind": "type",
+   "t": 1196.43,
+   "text": "27 AGUSTUS",
+   "cps": 16
+  },
+  "rl_68": {
+   "kind": "roll",
+   "t": 1196.83,
+   "t2": 1197.58,
+   "from": 1875,
+   "to": 1883
+  },
+  "tp_69": {
+   "kind": "type",
+   "t": 1306.22,
+   "text": "KH. HASYIM ASY'ARI (NU)",
+   "cps": 24
+  },
+  "tp_70": {
+   "kind": "type",
+   "t": 1313.3,
+   "text": "SYAIKHONA KHOLIL BANGKALAN",
+   "cps": 24
+  },
+  "tp_71": {
+   "kind": "type",
+   "t": 1321.72,
+   "text": "KH. AHMAD DAHLAN (MUHAMMADIYAH)",
+   "cps": 24
+  },
+  "tp_72": {
+   "kind": "type",
+   "t": 1420.37,
+   "text": "JANNATUL MA'LA, MAKKAH",
+   "cps": 24
+  },
+  "tp_73": {
+   "kind": "type",
+   "t": 1467.4,
+   "text": "RIWAYAT PESANTREN: JASAD & KAFAN UTUH",
+   "cps": 24
+  },
+  "tp_74": {
+   "kind": "type",
+   "t": 1480.0,
+   "text": "SYEKH NAWAWI AL-BANTANI (1813-1897)",
+   "cps": 24
+  },
+  "tp_75": {
+   "kind": "type",
+   "t": 1374.02,
+   "text": "25 SYAWAL 1314 H (USIA 84 TAHUN)",
+   "cps": 16
+  },
+  "rl_76": {
+   "kind": "roll",
+   "t": 1374.47,
+   "t2": 1375.57,
+   "from": 1813,
+   "to": 1897
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 9.63,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 18.97,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 31.67,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 37.67,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 10.14,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 19.48,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 32.18,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 35.22,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 38.18,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 38.82,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 38.87,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 72.3,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 75.85,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 106.89,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 142.21,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 148.21,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 77.76,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 107.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 142.72,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 148.72,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 76.8,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 164.65,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 210.27,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 227.28,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 164.81,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 213.88,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 227.89,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 228.73,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 228.78,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 211.32,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 212.92,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 215.42,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 271.64,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 279.45,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 285.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 328.53,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 354.17,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 279.86,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 285.86,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 307.34,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 329.04,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 330.58,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 354.68,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 307.78,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 307.83,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 393.44,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 414.31,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 452.61,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 460.07,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 469.91,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 414.82,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 453.12,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 460.58,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 470.42,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 461.62,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 513.55,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 517.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 559.91,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 587.81,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 560.42,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 588.32,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 518.05,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 518.75,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 603.28,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 651.49,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 680.15,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 603.44,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 652.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 680.76,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 675.3,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 713.65,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 754.01,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 790.65,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 814.14,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 713.81,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 754.52,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 791.16,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 793.2,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 814.69,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 829.81,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 874.97,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 897.09,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 950.51,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 830.17,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 875.58,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 897.7,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 951.12,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 830.81,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 898.34,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 898.39,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 975.85,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1018.27,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1064.11,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1080.97,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 976.11,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1020.88,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1064.72,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1081.58,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 976.45,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1065.56,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 1019.52,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1022.92,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1084.6,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1126.09,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1163.55,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1084.86,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1126.7,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1164.16,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1130.74,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 1196.18,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1210.43,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1245.16,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1257.52,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1210.94,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1245.77,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1258.13,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1258.77,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1258.82,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 1246.81,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 1287.1,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1336.97,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1287.46,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1287.86,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1288.26,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1313.7,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1313.75,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 1322.12,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1322.17,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 1338.02,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1338.82,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1339.42,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1340.02,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 1373.77,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 1419.22,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1466.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1478.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 1419.83,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1461.36,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1479.36,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 1468.9,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 1210.98,
+   "name": "boom",
+   "gain": -9
+  }
+ ]
+}
