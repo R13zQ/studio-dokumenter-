@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cloud render orchestrator for RANAsVFX Documentary Studio (GitHub Actions / Linux).
 
-Syncs project assets from Google Drive ('Anti Gravity Cloud') via rclone,
+Syncs project assets from Google Drive ('Antigravity Cloud') via rclone,
 prepares VO/audio mix if missing, isolates Root.tsx to the target composition,
 runs render_standard.sh (<= 20 MB, 15 fps, stereo AAC), and uploads final
 deliverables back to Google Drive.
@@ -237,7 +237,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Cloud render worker for RANAsVFX studio")
     ap.add_argument("--slug", required=True, help="Video slug, misal: kh-abdurrahman-wahid-gusdur")
     ap.add_argument("--comp-id", default="", help="Opsional Composition ID Remotion (default: PascalCase slug)")
-    ap.add_argument("--gdrive-root", default=os.environ.get("GDRIVE_ROOT", "Anti Gravity Cloud"))
+    ap.add_argument("--gdrive-root", default=os.environ.get("GDRIVE_ROOT", "Antigravity Cloud"))
     ap.add_argument("--gdrive-folder", default="", help="Subfolder di dalam Google Drive root (default: <slug>)")
     ap.add_argument("--target-mib", type=float, default=18.6, help="Target ukuran MP4 dalam MiB (default: 18.6)")
     ap.add_argument("--skip-rclone", action="store_true", help="Lewati sync Google Drive")

@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       gdrive_folder:
-        description: "Nama folder di Google Drive 'Anti Gravity Cloud' (kosongkan = sama dengan slug)"
+        description: "Nama folder di Google Drive 'Antigravity Cloud' (kosongkan = sama dengan slug)"
         required: false
         default: ""
         type: string
@@ -64,10 +64,10 @@ jobs:
           cd ../..
           python -m pip install --no-cache-dir -r 00-setup/tools/cloud/requirements-cloud.txt
 
-      - name: Run Cloud Documentary Render & Sync to Anti Gravity Cloud
+      - name: Run Cloud Documentary Render & Sync to Antigravity Cloud
         env:
           RCLONE_CONF_B64: ${{ secrets.RCLONE_CONF_B64 }}
-          GDRIVE_ROOT: "Anti Gravity Cloud"
+          GDRIVE_ROOT: "Antigravity Cloud"
         run: |
           python 00-setup/tools/cloud/run_cloud_job.py \
             --slug "${{ inputs.slug }}" \

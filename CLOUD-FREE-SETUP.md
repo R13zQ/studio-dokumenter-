@@ -1,12 +1,12 @@
-# Cloud Render Studio 100% Gratis (GitHub Actions + Google Drive `Anti Gravity Cloud`)
+# Cloud Render Studio 100% Gratis (GitHub Actions + Google Drive `Antigravity Cloud`)
 
-Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ekspor MP4 (`<= 20 MB`)** ke cloud **tanpa biaya (`$0`, tanpa kartu kredit)** sehingga **laptop Windows Anda boleh mati/offline**, dan hasil video otomatis masuk ke folder Google Drive **`Anti Gravity Cloud`** agar bisa langsung diunduh dari HP.
+Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ekspor MP4 (`<= 20 MB`)** ke cloud **tanpa biaya (`$0`, tanpa kartu kredit)** sehingga **laptop Windows Anda boleh mati/offline**, dan hasil video otomatis masuk ke folder Google Drive **`Antigravity Cloud`** agar bisa langsung diunduh dari HP.
 
 ---
 
 ## Arsitektur Gratis (`$0`)
 
-1. **Google Drive (`Anti Gravity Cloud`)** — Penyimpanan bahan (`VO`, aset, komposisi proyek) & hasil ekspor final (`.mp4`, `-voiceover-trimmed.mp3`, `-credits.txt`).
+1. **Google Drive (`Antigravity Cloud`)** — Penyimpanan bahan (`VO`, aset, komposisi proyek) & hasil ekspor final (`.mp4`, `-voiceover-trimmed.mp3`, `-credits.txt`).
 2. **GitHub Actions (`ubuntu-latest`)** — Mesin render cloud gratis:
    - **Repo Private (Gratis)**: jatah **2.000 menit/bulan** (2 vCPU, 8 GB RAM, batas 6 jam/job).
    - **Repo Public (Gratis)**: menit **unlimited** (4 vCPU, 16 GB RAM, batas 6 jam/job). *(Jangan pernah taruh kunci/token di dalam isi repo — semua token wajib di GitHub Secrets.)*
@@ -19,8 +19,8 @@ Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ek
 - [`.gitignore`](.gitignore) — Menjaga repo tetap ringan (mengabaikan `00-setup/bin/`, `node_modules/`, `99-exports/`, audio/print berat, dan BGM yang dilarang).
 - [`.gitattributes`](.gitattributes) — Memastikan file `.sh`, `.py`, dan `.yml` memakai line-ending Linux (`LF`) agar mulus di runner Ubuntu.
 - [`.github/workflows/render-cloud.yml`](.github/workflows/render-cloud.yml) — Tombol **Run workflow** di HP/browser untuk merender video di cloud.
-- [`00-setup/tools/cloud/run_cloud_job.py`](00-setup/tools/cloud/run_cloud_job.py) — Skrip orkestrasi cloud (`rclone pull` -> `master_audio.py` -> isolasi `Root.tsx` -> `render_standard.sh` -> `rclone push` ke `Anti Gravity Cloud`).
-- [`00-setup/tools/cloud/sync_project.py`](00-setup/tools/cloud/sync_project.py) — Skrip bantu upload folder proyek (`src/`, `public/`, opsional `02-videos/`) ke Google Drive `Anti Gravity Cloud`.
+- [`00-setup/tools/cloud/run_cloud_job.py`](00-setup/tools/cloud/run_cloud_job.py) — Skrip orkestrasi cloud (`rclone pull` -> `master_audio.py` -> isolasi `Root.tsx` -> `render_standard.sh` -> `rclone push` ke `Antigravity Cloud`).
+- [`00-setup/tools/cloud/sync_project.py`](00-setup/tools/cloud/sync_project.py) — Skrip bantu upload folder proyek (`src/`, `public/`, opsional `02-videos/`) ke Google Drive `Antigravity Cloud`.
 
 ---
 
@@ -36,10 +36,10 @@ Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ek
    - Pilih **`drive`** (Google Drive).
    - `client_id` & `client_secret`: tekan **Enter** (kosongkan agar memakai default gratis).
    - `scope`: pilih **`1`** (Full access).
-   - Login ke akun Google yang memiliki folder **`Anti Gravity Cloud`** di browser.
-3. Uji apakah folder `Anti Gravity Cloud` terbaca:
+   - Login ke akun Google yang memiliki folder **`Antigravity Cloud`** di browser.
+3. Uji apakah folder `Antigravity Cloud` terbaca:
    ```powershell
-   rclone lsd "gdrive:Anti Gravity Cloud"
+   rclone lsd "gdrive:Antigravity Cloud"
    ```
 4. Ubah file `rclone.conf` menjadi teks Base64 satu baris (untuk disimpan aman di GitHub Secrets):
    ```powershell
@@ -71,7 +71,7 @@ Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ek
 
 1. **Upload bahan proyek** (atau jalankan sekali `python 00-setup/tools/cloud/sync_project.py --slug <slug>` dari laptop/Codespaces) ke folder Google Drive:
    ```text
-   Anti Gravity Cloud/<slug>/
+   Antigravity Cloud/<slug>/
    ├── src/        (Video.tsx, ChapterWorld.tsx, RunningText.tsx, story.json, timeline.json, captions.json, map.json)
    ├── public/     (p01.jpg, ..., mix.wav)
    └── 02-videos/  (opsional: vo/, bgm/ non-Content-ID, credits.txt)
@@ -80,5 +80,5 @@ Panduan ini memindahkan proses **build, render Remotion, audio mastering, dan ek
 3. Buka aplikasi **GitHub Mobile** (Android/iOS) atau browser HP -> masuk ke repo -> tab **Actions** -> pilih **`Render Documentary Cloud (Gratis)`** -> tap **Run workflow**.
 4. Isi **`slug`** (misalnya `kh-abdurrahman-wahid-gusdur`) -> tap **Run workflow**.
 5. Setelah selesai:
-   - Buka Google Drive di HP -> **`Anti Gravity Cloud/99-exports/`** (dan **`Anti Gravity Cloud/<slug>/exports/`**) untuk mengunduh `<slug>.mp4`, `<slug>-voiceover-trimmed.mp3`, dan `<slug>-credits.txt`.
+   - Buka Google Drive di HP -> **`Antigravity Cloud/99-exports/`** (dan **`Antigravity Cloud/<slug>/exports/`**) untuk mengunduh `<slug>.mp4`, `<slug>-voiceover-trimmed.mp3`, dan `<slug>-credits.txt`.
    - Cadangan file juga tersimpan 30 hari di **Artifacts** pada halaman workflow GitHub tersebut.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Helper untuk mengunggah folder proyek 1 video ke Google Drive ('Anti Gravity Cloud')."""
+"""Helper untuk mengunggah folder proyek 1 video ke Google Drive ('Antigravity Cloud')."""
 from __future__ import annotations
 
 import argparse
@@ -19,10 +19,10 @@ def run_copy(src: Path, dst: str, dry_run: bool) -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Upload proyek dokumenter ke Anti Gravity Cloud (Google Drive)")
+    ap = argparse.ArgumentParser(description="Upload proyek dokumenter ke Antigravity Cloud (Google Drive)")
     ap.add_argument("--slug", required=True, help="Slug proyek, misal: kh-abdurrahman-wahid-gusdur")
     ap.add_argument("--remote", default=os.environ.get("RCLONE_REMOTE", "gdrive"))
-    ap.add_argument("--gdrive-root", default=os.environ.get("GDRIVE_ROOT", "Anti Gravity Cloud"))
+    ap.add_argument("--gdrive-root", default=os.environ.get("GDRIVE_ROOT", "Antigravity Cloud"))
     ap.add_argument("--gdrive-folder", default="")
     ap.add_argument("--include-raw", action="store_true", help="Ikut unggah 02-videos/<slug> (VO/BGM/assets_raw)")
     ap.add_argument("--dry-run", action="store_true")

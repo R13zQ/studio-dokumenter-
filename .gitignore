@@ -18,7 +18,7 @@
 00-setup/engine/public/*/
 !00-setup/engine/public/sfx/
 
-# Keep shared sfx WAVs, ignore all other media/exports synced via Anti Gravity Cloud
+# Keep shared sfx WAVs, ignore all other media/exports synced via Antigravity Cloud
 *.mp4
 *.mkv
 *.mov
@@ -28,7 +28,7 @@
 *.mp3
 *.m4a
 
-# Final exports & raw project binaries live in Google Drive (Anti Gravity Cloud)
+# Final exports & raw project binaries live in Google Drive (Antigravity Cloud)
 99-exports/
 01-assets/bgm/
 02-videos/*/assets_raw/
